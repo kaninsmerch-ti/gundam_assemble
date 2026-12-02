@@ -1,0 +1,22 @@
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Large raw video footage / CapCut exports (keep repo lightweight!)
+*.mp4
+*.mov
+*.mkv
+*.avi
+exports/
+raw-footage/
+
+# Keep small reusable PNG/JPG/WebP assets & project docs tracked
+!assets/backgrounds/*.jpg
+!assets/backgrounds/*.png
+!assets/photos/*.jpg
+!assets/photos/*.jpeg
+!assets/photos/*.png
+!assets/photos/*.webp

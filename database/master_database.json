@@ -1,0 +1,3415 @@
+{
+    "database_version": "2026-12-01",
+    "summary_counts": {
+        "sets": 10,
+        "units": 51,
+        "tactics_cards": 61,
+        "remotes_and_tokens": 17,
+        "glossary_terms": 73
+    },
+    "sets": [
+        {
+            "code": "ST01",
+            "name": "Starter Set 01",
+            "release_window": "October 2026 (Released)",
+            "theme": "Cross-Era Core Skirmish (MSG, Wing EW, IBO)",
+            "contents_summary": "6 Miniatures, 6 Unit Cards, 18 Tactics Cards, Hex Map, Terrain, D10 Dice, Tokens"
+        },
+        {
+            "code": "PA01",
+            "name": "Paint Pack 01",
+            "release_window": "October 2026 (Released)",
+            "theme": "Earth Federation Operation V + Hobby Paint Set",
+            "contents_summary": "3 Miniatures (Gundam EMS, Guncannon, Guntank), 3 Unit Cards, 9 Tactics Cards, Hobby Paints \u0026 Brush"
+        },
+        {
+            "code": "EX01",
+            "name": "Expansion Pack 01",
+            "release_window": "October 2026 (Released)",
+            "theme": "Mobile Suit Gundam Unicorn (Londo Bell / Civilian)",
+            "contents_summary": "3 Miniatures (Unicorn Destroy Mode, Torohachi, Delta Plus), 3 Unit Cards, 9 Tactics Cards, Tokens"
+        },
+        {
+            "code": "EX02",
+            "name": "Expansion Pack 02",
+            "release_window": "October 2026 (Released)",
+            "theme": "Mobile Suit Gundam: The Witch from Mercury (Asticassia \u0026 RWS)",
+            "contents_summary": "3 Miniatures (Aerial, Pharact, Darilbalde), 3 Unit Cards, 3 RWS Cards, 9 Tactics Cards, Tokens"
+        },
+        {
+            "code": "DX01",
+            "name": "Deluxe Set 01",
+            "release_window": "Upcoming (Not Yet Released)",
+            "theme": "Mobile Suit Gundam: Battle of A Baoa Qu (5v5 \u0026 Battleships)",
+            "contents_summary": "13 Miniatures (incl. White Base, Musai, Zeong + Zeong Head), 13 Unit Cards, 36 Tactics Cards, 2 Maps, Scenarios"
+        },
+        {
+            "code": "EX03",
+            "name": "Expansion Pack 03",
+            "release_window": "January 2027 (Upcoming - Official FAQ Previewed)",
+            "theme": "Principality of Zeon Ground Forces (Gouf \u0026 Magella)",
+            "contents_summary": "3 Miniatures (Gouf, Magella Attack, Magella Top), 3 Unit Cards, 9 Tactics Cards, Tokens"
+        },
+        {
+            "code": "EX04",
+            "name": "Expansion Pack 04",
+            "release_window": "January 2027 (Upcoming - Official FAQ Previewed)",
+            "theme": "Mobile Suit Gundam Wing (Operation Meteor)",
+            "contents_summary": "3 Miniatures (Wing Gundam, Deathscythe, Heavyarms), 3 Unit Cards, 9 Tactics Cards, Ammo Tokens"
+        },
+        {
+            "code": "EX05",
+            "name": "Expansion Pack 05",
+            "release_window": "February 2027 (Upcoming)",
+            "theme": "Mobile Suit Gundam Wing (OZ Forces)",
+            "contents_summary": "3 Miniatures (Tallgeese, 2x Leo variants), 3 Unit Cards, 9 Tactics Cards, Tokens"
+        },
+        {
+            "code": "DX02",
+            "name": "Deluxe Set 02",
+            "release_window": "March 2027 (Upcoming - Official FAQ Previewed)",
+            "theme": "Mobile Suit Gundam SEED (Earth Alliance vs ZAFT)",
+            "contents_summary": "14 Miniatures (Strike + 3 Striker Packs, Archangel, 4 ZAFT Gundams, etc.), Unit/Weapon/Tactics Cards"
+        },
+        {
+            "code": "PR",
+            "name": "Promotional \u0026 Organized Play Cards",
+            "release_window": "Nov 2026 - Feb 2027 (Active)",
+            "theme": "Learn to Play \u0026 Friendly Battle Season 1 Promos",
+            "contents_summary": "Alt-art participation Unit \u0026 Tactics promos"
+        }
+    ],
+    "units": [
+        {
+            "id": "ST01-U01",
+            "set": "ST01",
+            "name": "Gundam",
+            "subtitle": "Legendary Hero",
+            "model_number": "RX-78-2",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Amuro Ray",
+                "Earth Federation"
+            ],
+            "hp": 15,
+            "vp": 8,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Vulcan Guns",
+                    "tl_cost": 2,
+                    "range": "2",
+                    "strength": 3,
+                    "effects": "Critical: Roll 2 additional dice."
+                },
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 3,
+                    "range": "1",
+                    "strength": 6,
+                    "effects": "After Attack Roll: Deactivate all Shield Upgrades on the target. Critical: Damage +2."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Frenzied Charge",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Move 2. Beam Saber gains Strength +1 this activation for each Garrison you\u0027ve Rescued."
+                },
+                {
+                    "name": "Escape from Side 7",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After this unit Rescues a Garrison: Gain Energy 1."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Epic Shot (ST01-T01)."
+        },
+        {
+            "id": "ST01-U02",
+            "set": "ST01",
+            "name": "Wing Gundam Zero (EW)",
+            "subtitle": "Wing of Destruction",
+            "model_number": "XXXG-00W0",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Heero Yuy",
+                "G Team"
+            ],
+            "hp": 12,
+            "vp": 9,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 4,
+                    "effects": "After Combat Damage: This unit Moves 2, ignoring Engagement."
+                },
+                {
+                    "name": "Twin Buster Rifle",
+                    "tl_cost": 4,
+                    "range": "SP",
+                    "strength": 6,
+                    "effects": "Area of Effect (9-hex wedge: 3 hexes in a line ahead of the attacker, then staggered columns of 3, 2, and 1 to the right; every enemy in a red hex with Line of Sight is hit). Critical: Damage +1 for each Critical rolled (max. +4)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Full Power",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "This unit gains Strength +3 this activation."
+                },
+                {
+                    "name": "Zero System",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit\u0027s attacks count 7\u0027s and 8\u0027s as Critical."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "AoE_MultiTarget",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Sacrificial Overload (ST01-T02)."
+        },
+        {
+            "id": "ST01-U03",
+            "set": "ST01",
+            "name": "Gundam Barbatos Lupus Rex",
+            "subtitle": "Final Stand",
+            "model_number": "ASW-G-08",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Mikazuki Augus",
+                "Tekkadan"
+            ],
+            "hp": 17,
+            "vp": 10,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Rex Claws",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "Critical: Slow the target."
+                },
+                {
+                    "name": "Tail Blade",
+                    "tl_cost": 4,
+                    "range": "2",
+                    "strength": 7,
+                    "effects": "Before Attack Roll: Pull 1 the target. Critical: Damage +1."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Annihilate",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "If this unit made a Tail Blade attack this activation, it makes an additional Rex Claws attack at Timeline 0."
+                },
+                {
+                    "name": "Alaya-Vijnana Exertion",
+                    "type": "COMMAND",
+                    "cost": "None",
+                    "effect": "Deal Damage 3 to this unit. Move 2."
+                },
+                {
+                    "name": "Fight to the End",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "While this unit has 6 or more Damage: Its attacks gain Strength +1. While this unit has 12 or more Damage: Its attacks gain an additional Strength +1."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Push_Pull_Reposition",
+                "Extra_Action_TL0",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Iron-Blooded Tenacity (ST01-T03)."
+        },
+        {
+            "id": "ST01-U04",
+            "set": "ST01",
+            "name": "Char\u0027s Zaku II",
+            "subtitle": "Fast Encounter",
+            "model_number": "MS-06S",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Char Aznable",
+                "Zeon"
+            ],
+            "hp": 12,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Heat Hawk",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 4,
+                    "effects": "After Combat Damage: Fracture the target."
+                },
+                {
+                    "name": "Zaku Bazooka",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 7,
+                    "effects": "After Combat Damage: Make an additional Dash at Timeline 0. Critical: Damage +2."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Checkmate",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "This unit\u0027s attacks gain Accuracy +2 and \"After Attack Roll: Destroy 1 Upgrade on the target\" this activation."
+                },
+                {
+                    "name": "Three-Times Faster",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit Moves 1 additional hex when Dashing."
+                },
+                {
+                    "name": "Char Kick",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After this unit Dashes: It deals Damage 1 to an adjacent enemy."
+                }
+            ],
+            "mechanic_tags": [
+                "Fracture",
+                "Extra_Action_TL0",
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Crimson Execution (ST01-T10)."
+        },
+        {
+            "id": "ST01-U05",
+            "set": "ST01",
+            "name": "Gundam Epyon (EW)",
+            "subtitle": "Crimson Cataclysm",
+            "model_number": "OZ-13MS",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zechs Merquise",
+                "White Fang",
+                "OZ"
+            ],
+            "hp": 15,
+            "vp": 9,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Heat Rod",
+                    "tl_cost": 2,
+                    "range": "2",
+                    "strength": 3,
+                    "effects": "Before Attack Roll: Pull 1 the target. Critical: Disarm the target."
+                },
+                {
+                    "name": "Beam Sword",
+                    "tl_cost": 3,
+                    "range": "1",
+                    "strength": 7,
+                    "effects": "Critical: Damage +1."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "No Escape",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Slow an enemy unit within Range 2."
+                },
+                {
+                    "name": "Exploit Weakness",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit\u0027s attacks gain Strength +2 against enemies with status effects."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Disarm",
+                "Push_Pull_Reposition",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: War Edge (ST01-T11)."
+        },
+        {
+            "id": "ST01-U06",
+            "set": "ST01",
+            "name": "Gundam Vidar",
+            "subtitle": "Cold Justice",
+            "model_number": "ASW-G-XX",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Vidar",
+                "Gjallarhorn"
+            ],
+            "hp": 13,
+            "vp": 7,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Handguns",
+                    "tl_cost": 3,
+                    "range": "2",
+                    "strength": 3,
+                    "effects": "After Combat Damage: Repeat this attack at Timeline 0 without this ability."
+                },
+                {
+                    "name": "Burst Saber",
+                    "tl_cost": 4,
+                    "range": "1",
+                    "strength": 8,
+                    "effects": "Critical: Damage +2."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Hunter\u0027s Edge",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Push 2 an adjacent enemy and deal Damage 1 to it."
+                },
+                {
+                    "name": "Alaya-Vijnana Type-E System",
+                    "type": "COMMAND",
+                    "cost": "None",
+                    "effect": "If you control 2 or more Objectives, Move 2 and this unit gains Strength +1 this activation."
+                }
+            ],
+            "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "Extra_Action_TL0",
+                "Direct_Or_Chip_Dmg",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Claiming Vengeance (ST01-T12)."
+        },
+        {
+            "id": "PA01-U01",
+            "set": "PA01",
+            "name": "Gundam",
+            "subtitle": "Elite Mobile Suit",
+            "model_number": "RX-78-2",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Amuro Ray",
+                "Earth Federation"
+            ],
+            "hp": 17,
+            "vp": 10,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "After Combat Damage: Fracture the target."
+                },
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 3,
+                    "range": "3",
+                    "strength": 5,
+                    "effects": "Critical: Disarm the target."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Toss Away",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Attack Roll: If this unit is attacking, it Pushes 2 the target."
+                },
+                {
+                    "name": "Inspiring Presence",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After Attack Roll: If another allied unit within Range 2 is attacking, reroll up to 3 misses."
+                },
+                {
+                    "name": "Challenge",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender."
+                }
+            ],
+            "mechanic_tags": [
+                "Fracture",
+                "Disarm",
+                "Challenge_Guard"
+            ],
+            "verification_status": "verified",
+            "notes": "Paint Pack 01 variant of RX-78-2 Gundam. Signature Tactics: Protective Shot (PA01-T01)."
+        },
+        {
+            "id": "PA01-U02",
+            "set": "PA01",
+            "name": "Guncannon",
+            "subtitle": "In Position",
+            "model_number": "RX-77-2",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Kai Shiden",
+                "Earth Federation"
+            ],
+            "hp": 12,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "240mm Low-Recoil Cannon",
+                    "tl_cost": 2,
+                    "range": "SP",
+                    "strength": 3,
+                    "effects": "Area of Effect (4 hexes: 2 in a straight line ahead of the attacker, with 1 hex on each side between them; every enemy in a red hex with Line of Sight is hit). After Combat Damage: Fracture the targets."
+                },
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 7,
+                    "effects": "This attack also targets each enemy adjacent to the target. Critical: Damage +1."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Stunning Shot",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Combat Damage: If this unit attacked, each target moves up 1 Timeline."
+                },
+                {
+                    "name": "Firing Line",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "If this unit hasn\u0027t moved this activation, its attacks gain Accuracy +1 and Strength +1."
+                }
+            ],
+            "mechanic_tags": [
+                "Fracture",
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: All In (PA01-T02)."
+        },
+        {
+            "id": "PA01-U03",
+            "set": "PA01",
+            "name": "Guntank",
+            "subtitle": "Battlefield Bombarder",
+            "model_number": "RX-75",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Hayato Kobayashi",
+                "Earth Federation"
+            ],
+            "hp": 13,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "120mm Low-Recoil Cannons",
+                    "tl_cost": 2,
+                    "range": "4",
+                    "strength": 2,
+                    "effects": "This attack ignores Line of Sight. Critical: Disarm the target."
+                },
+                {
+                    "name": "Quadruple Bop Missile",
+                    "tl_cost": 3,
+                    "range": "SP",
+                    "strength": 5,
+                    "effects": "Area of Effect (7-hex cluster: a central hex and all 6 surrounding hexes; every enemy in a red hex with Line of Sight is hit). Critical: Damage +1."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Coordinated Payload",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "Before Attack Roll: If this unit is attacking, it gains Strength +2 this attack for each other allied unit within Range 3."
+                },
+                {
+                    "name": "Crowd Control",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After Combat Damage: If this unit dealt Damage to 2 or more enemies this attack, draw 1 card."
+                }
+            ],
+            "mechanic_tags": [
+                "Disarm",
+                "AoE_MultiTarget",
+                "Ignore_LoS"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Bulwark Siege (PA01-T03)."
+        },
+        {
+            "id": "EX01-U01",
+            "set": "EX01",
+            "name": "Unicorn Gundam (Destroy Mode)",
+            "subtitle": "Laplace\u0027s Guardian",
+            "model_number": "RX-0",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Banagher Links",
+                "Civilian",
+                "Earth Federation",
+                "Londo Bell"
+            ],
+            "hp": 14,
+            "vp": 10,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 4,
+                    "effects": "Critical / After Combat Damage: Gain 1 Strength Upgrade."
+                },
+                {
+                    "name": "Beam Magnum",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 8,
+                    "effects": "Critical: Damage +1 for each Upgrade on this unit (max. +4)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Psycho-Frame Synchrony",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "Before Attack Roll: Another attacker within Range 3 gets Strength +1 this attack for each Strength Upgrade on this unit."
+                },
+                {
+                    "name": "Newtype Destroyer",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "Enemies can\u0027t use RESPONSE abilities while this unit is attacking or being attacked."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified",
+            "notes": "Standalone Destroy Mode unit card in EX01; no separate Unicorn Mode unit card or token exists in EX01. Signature Tactics: Psycho-Frame Overload (EX01-T01)."
+        },
+        {
+            "id": "EX01-U02",
+            "set": "EX01",
+            "name": "Torohachi",
+            "subtitle": "Petite Mobile Suit",
+            "model_number": "TOLRO-800",
+            "unit_class": "Petite Mobile Suit",
+            "traits": [
+                "Civilian",
+                "Earth Federation",
+                "Mass Produced"
+            ],
+            "hp": 8,
+            "vp": 5,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Armored Frame",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "Critical: Damage +1 for each Shield Upgrade on this unit (max. +4)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Rescue Maneuver",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Rescue an allied Garrison within Range 3."
+                },
+                {
+                    "name": "Supply",
+                    "type": "RESPONSE",
+                    "cost": null,
+                    "effect": "After this unit Rescues a Garrison: Gain 1 Shield Upgrade."
+                },
+                {
+                    "name": "Material Transfer",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Redistribute Upgrades among this unit and another allied unit within Range 3."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Swarm_MassProduced",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified",
+            "notes": "Has the Mass Produced trait. Signature Tactics: Critical Rescue (EX01-T02)."
+        },
+        {
+            "id": "EX01-U03",
+            "set": "EX01",
+            "name": "Delta Plus",
+            "subtitle": "Rapid Response",
+            "model_number": "MSN-001A1",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Riddhe Marcenas",
+                "Earth Federation",
+                "Londo Bell"
+            ],
+            "hp": 11,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Twin-Barreled Grenade Launcher",
+                    "tl_cost": 2,
+                    "range": "3",
+                    "strength": 3,
+                    "effects": "Critical: Slow the target."
+                },
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 4,
+                    "range": "5",
+                    "strength": 6,
+                    "effects": "Strength +1 for each Speed Upgrade on this unit. Critical: Gain 1 Speed Upgrade."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Blitzing Slash",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After this unit ends its movement: It deals Damage 1 to each enemy it moved adjacent to."
+                },
+                {
+                    "name": "Jet Through",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "While this unit has at least 1 Speed Upgrade, it has Hover."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Upgrade_Synergy",
+                "AoE_MultiTarget",
+                "Direct_Or_Chip_Dmg",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Swift Appropriation (EX01-T03)."
+        },
+        {
+            "id": "EX02-U01",
+            "set": "EX02",
+            "name": "Gundam Aerial",
+            "subtitle": "Protective Heroine",
+            "model_number": "XVX-016",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Suletta Mercury",
+                "Asticassia"
+            ],
+            "hp": 16,
+            "vp": 10,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Beam Sabers",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "Critical / After Combat Damage: Repeat this attack at Timeline 0 without this ability."
+                },
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 6,
+                    "effects": "Strength +1 for each allied RWS adjacent to the target. Critical: Damage +2."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Permet Burst",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Attack Roll: If this unit or another allied unit within Range 3 is attacking, set 1 die to a Crit."
+                },
+                {
+                    "name": "BIT Stave Direct",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Deploy or reposition this unit\u0027s BIT Stave on an empty hex within Range 3."
+                },
+                {
+                    "name": "Challenge",
+                    "type": "RESPONSE",
+                    "cost": null,
+                    "effect": "Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender."
+                }
+            ],
+            "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "Extra_Action_TL0",
+                "RWS_Drone",
+                "AoE_MultiTarget",
+                "Challenge_Guard",
+                "Crit_Engine"
+            ],
+            "verification_status": "verified",
+            "notes": "Paired with Remote Weapon System: BIT Stave (EX02-U01A). Signature Tactics: Bit Assault (EX02-T01)."
+        },
+        {
+            "id": "EX02-U02",
+            "set": "EX02",
+            "name": "Gundam Pharact",
+            "subtitle": "Silent Hunter",
+            "model_number": "FP/A-77",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Elan Ceres",
+                "Asticassia"
+            ],
+            "hp": 12,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Beak Foot",
+                    "tl_cost": 2,
+                    "range": "3",
+                    "strength": 3,
+                    "effects": "Critical: Roll 2 additional dice."
+                },
+                {
+                    "name": "Beam Arquebus",
+                    "tl_cost": 4,
+                    "range": "5",
+                    "strength": 6,
+                    "effects": "After Attack Roll: Deactivate all Shield Upgrades on the target. Critical / After Combat Damage: This unit Moves 2, ignoring Engagement."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Lockdown",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Combat Damage: If this unit attacked an enemy adjacent to this unit\u0027s Corax, Slow that enemy."
+                },
+                {
+                    "name": "Corax Direct",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Deploy or reposition this unit\u0027s Corax on an empty hex within Range 4."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Push_Pull_Reposition",
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
+                "RWS_Drone",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Paired with Remote Weapon System: Corax (EX02-U02A). Signature Tactics: Cold Silence (EX02-T02). Corax Direct range is verified as Range 4 on gundam-rules.com."
+        },
+        {
+            "id": "EX02-U03",
+            "set": "EX02",
+            "name": "Darilbalde",
+            "subtitle": "Frontline Duelist",
+            "model_number": "MD-0064",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Guel Jeturk",
+                "Asticassia"
+            ],
+            "hp": 13,
+            "vp": 8,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Shackle Claw",
+                    "tl_cost": 2,
+                    "range": "2",
+                    "strength": 4,
+                    "effects": "After Attack Roll: Move 1 towards the target ignoring terrain penalties. Critical: Disarm the target."
+                },
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 3,
+                    "range": "1",
+                    "strength": 7,
+                    "effects": "Critical: Deal Damage 2 to each enemy adjacent to this unit\u0027s Ísvara B Type."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Sundering Strike",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Fracture an adjacent enemy unit."
+                },
+                {
+                    "name": "Ísvara B Type Direct",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Deploy or reposition this unit\u0027s Ísvara B Type on an empty hex within Range 2."
+                }
+            ],
+            "mechanic_tags": [
+                "Fracture",
+                "Disarm",
+                "Push_Pull_Reposition",
+                "RWS_Drone",
+                "AoE_MultiTarget",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified",
+            "notes": "Paired with Remote Weapon System: Ísvara B Type (EX02-U03A). Signature Tactics: Ísvara Assault (EX02-T03)."
+        },
+        {
+            "id": "DX01-U01",
+            "set": "DX01",
+            "name": "Gundam",
+            "subtitle": "Committed to the End",
+            "model_number": "RX-78-2",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Earth Federation",
+                "Amuro Ray"
+            ],
+            "hp": 12,
+            "vp": 8,
+            "tl": 4,
+            "attacks": [
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 3,
+                    "range": "3",
+                    "strength": 4,
+                    "effects": null
+                },
+                {
+                    "name": "Hyper Bazooka",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 7,
+                    "effects": "Deals bonus effect / scales against enemy units worth 9+ VP (exact printed wording unverified)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Federation Icon",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Grants a nearby allied Earth Federation unit a free move (exact range and Energy cost unverified)."
+                },
+                {
+                    "name": "Newtype Reflexes",
+                    "type": "RESPONSE",
+                    "cost": "1 Energy",
+                    "effect": "[After Attack Roll] When this unit is attacking, turn 2 of your attack dice into Criticals."
+                }
+            ],
+            "mechanic_tags": [
+                "Crit_Engine"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U01, HP 12, VP 8, TL 4, weapons, and ability names/core mechanics via AlphaSide codex and DX01 competitive breakdown. Note: one compact Pilot Training view on AlphaSide lists Beam Rifle as Range 2, while main codex lists Range 3."
+        },
+        {
+            "id": "DX01-U02",
+            "set": "DX01",
+            "name": "Guncannon",
+            "subtitle": "Bastion of Fire",
+            "model_number": "RX-77-2",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Earth Federation",
+                "Kai Shiden"
+            ],
+            "hp": 14,
+            "vp": 8,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "240mm Low-Recoil Cannon",
+                    "tl_cost": 2,
+                    "range": "3",
+                    "strength": 3,
+                    "effects": "Critical: [Disarm] the target."
+                },
+                {
+                    "name": "Beam Rifle",
+                    "tl_cost": 3,
+                    "range": "3",
+                    "strength": 4,
+                    "effects": "After attack: Push 2 the target. Critical: Gain [Energy 1]."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Reactive Fire",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After an enemy ends its movement adjacent to this unit (including via Push or Pull, per FAQ Q.41), deal 2 [Damage] to that enemy."
+                },
+                {
+                    "name": "Cowardly Shot",
+                    "type": "RESPONSE",
+                    "cost": "1 Energy",
+                    "effect": "[After Combat Damage] When this unit is attacked, inflict [Slow] on the attacker."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Disarm",
+                "Push_Pull_Reposition"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U02, HP 14, VP 8, TL 2, weapons, FAQ Q.41 ruling on Reactive Fire, and DX01 video review breakdown. One AlphaSide summary listed 240mm Low-Recoil Cannon as TL 3 while video review states TL 2."
+        },
+        {
+            "id": "DX01-U03",
+            "set": "DX01",
+            "name": "Guntank",
+            "subtitle": "Long-Range Support",
+            "model_number": "RX-75",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Earth Federation",
+                "Hayato Kobayashi"
+            ],
+            "hp": 11,
+            "vp": 7,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Quadruple Bop Missile",
+                    "tl_cost": null,
+                    "range": "SP",
+                    "strength": 3,
+                    "effects": "Area of Effect (7-hex cluster: target hex plus 6 surrounding hexes). Critical: [Damage +1]."
+                },
+                {
+                    "name": "120mm Low-Recoil Cannons",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 7,
+                    "effects": "Ignores Line of Sight. Critical: [Disarm] the target."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Entrenched",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "While this unit is on or adjacent to an Objective, it gains [Strength +2] and cannot be moved by enemies."
+                }
+            ],
+            "mechanic_tags": [
+                "Disarm",
+                "AoE_MultiTarget",
+                "Ignore_LoS",
+                "Objective_Garrison"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U03, HP 11, VP 7, TL 3, weapon Range/Strength, and Entrenched ability via AlphaSide codex/drill and DX01 review. Exact DX01 TL cost for Quadruple Bop Missile and any secondary ability unverified."
+        },
+        {
+            "id": "DX01-U04",
+            "set": "DX01",
+            "name": "GM",
+            "subtitle": "Federation Backbone",
+            "model_number": "RGM-79",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Earth Federation",
+                "Mass Produced"
+            ],
+            "hp": 10,
+            "vp": 6,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Beam Spray Gun",
+                    "tl_cost": null,
+                    "range": "3",
+                    "strength": 2,
+                    "effects": null
+                },
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": null,
+                    "range": "1",
+                    "strength": 6,
+                    "effects": null
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Basic Model",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48)."
+                }
+            ],
+            "mechanic_tags": [
+                "Challenge_Guard",
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U04, HP 10, VP 6, TL 1, weapon names/range/strength via AlphaSide codex, and Basic Model ability via gundam-rules.com FAQ Q.48. Weapon TL costs, critical effects, and any additional printed ability (noted in reviews for Challenge/Earth Federation coordination) unverified."
+        },
+        {
+            "id": "DX01-U05",
+            "set": "DX01",
+            "name": "Ball",
+            "subtitle": "Tactical Pod",
+            "model_number": "RB-79",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Earth Federation",
+                "Mass Produced"
+            ],
+            "hp": 10,
+            "vp": 5,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "180mm Cannon",
+                    "tl_cost": null,
+                    "range": "3",
+                    "strength": 3,
+                    "effects": null
+                }
+            ],
+            "abilities": [],
+            "mechanic_tags": [
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U05, HP 10, VP 5, TL 2, and 180mm Cannon (Range 3, Strength 3) via AlphaSide codex. Exact weapon TL cost, critical effect, and unit abilities unverified."
+        },
+        {
+            "id": "DX01-U06",
+            "set": "DX01",
+            "name": "White Base",
+            "subtitle": "Trojan Horse",
+            "model_number": "SCV-70",
+            "unit_class": "Battleship",
+            "traits": [
+                "Earth Federation",
+                "Bright Noa",
+                "Carrier"
+            ],
+            "hp": 30,
+            "vp": 15,
+            "tl": 5,
+            "attacks": [
+                {
+                    "name": "2-Barrel Main Guns",
+                    "tl_cost": null,
+                    "range": "5",
+                    "strength": 10,
+                    "effects": "Critical: +1 [Damage] for each [Crit] rolled (+4 max)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Battlefield Assistance",
+                    "type": "COMMAND",
+                    "cost": "1 Energy",
+                    "effect": "Another allied unit within 4 hexes Repairs 2 [Damage]."
+                },
+                {
+                    "name": "Carrier",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties and enemies while moving, and cannot be moved by other effects. Allied units may deploy adjacent to this Carrier\u0027s middle hex and activate immediately."
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U06, HP 30, VP 15, TL 5, and verbatim abilities via AlphaSide codex, Field Manual Carrier rules, and r/gundamassemble card transcription. Note: AlphaSide codex lists 2-Barrel Main Guns as rng:5 str:10, whereas one Reddit comment transposed TL cost/Strength as Range 5, Strength 5, TL Cost 10; tl_cost left null due to discrepancy."
+        },
+        {
+            "id": "DX01-U07",
+            "set": "DX01",
+            "name": "Zaku I",
+            "subtitle": "Early Prototype",
+            "model_number": "MS-05B",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zeon",
+                "Mass Produced"
+            ],
+            "hp": 9,
+            "vp": 5,
+            "tl": 1,
+            "attacks": [
+                {
+                    "name": "Knuckle Shield",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "Critical: Push 2 the target."
+                },
+                {
+                    "name": "Zaku Bazooka",
+                    "tl_cost": 3,
+                    "range": "3",
+                    "strength": 5,
+                    "effects": "Critical: [Damage +1]."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Push Through",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Allows this unit to move and push an adjacent enemy back (exact cost/wording unverified)."
+                },
+                {
+                    "name": "Basic Model",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48)."
+                }
+            ],
+            "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U07, HP 9, VP 5, TL 1, and both weapons (including TL costs and critical effects) via AlphaSide match render and DX01 video review; Basic Model confirmed in FAQ Q.48; exact cost/wording of Push Through partial."
+        },
+        {
+            "id": "DX01-U08",
+            "set": "DX01",
+            "name": "Rick Dom",
+            "subtitle": "Charging Bulwark",
+            "model_number": "MS-09R",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zeon",
+                "Mass Produced"
+            ],
+            "hp": 12,
+            "vp": 6,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Heat Saber",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 4,
+                    "effects": "Critical: [Slow] the target."
+                },
+                {
+                    "name": "Giant Bazooka",
+                    "tl_cost": 4,
+                    "range": "4",
+                    "strength": 7,
+                    "effects": "[After Attack Roll] Destroy 1 Upgrade on the target."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Tri-Star Assault",
+                    "type": "RESPONSE",
+                    "cost": "1 Energy",
+                    "effect": "[After Combat Damage] When an enemy within [Range 4] attacks another ally, deal 3 [Damage] to that enemy."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
+                "Hover",
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "verified",
+            "notes": "Fully verified across AlphaSide match render and DX01 competitive breakdown."
+        },
+        {
+            "id": "DX01-U09",
+            "set": "DX01",
+            "name": "Zeong",
+            "subtitle": "Zeon\u0027s Final Weapon",
+            "model_number": "MSN-02",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zeon",
+                "Char Aznable"
+            ],
+            "hp": 13,
+            "vp": 9,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Waist Mega Particle Cannon",
+                    "tl_cost": 2,
+                    "range": "2",
+                    "strength": 4,
+                    "effects": "Critical: [Slow] the target."
+                },
+                {
+                    "name": "Arm Mega Particle Cannon",
+                    "tl_cost": 4,
+                    "range": "SP",
+                    "strength": 6,
+                    "effects": "[Before Attack Roll] Once per attack, this unit may spend up to [Energy 1] to gain [Strength +2] this attack. Critical: [Damage +1]."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Emergency Escape",
+                    "type": "RESPONSE",
+                    "cost": "1 Energy",
+                    "effect": "When this unit would be defeated: Remove all [Damage] from it and it Transforms into Zeong Head instead. (Not considered defeated, takes no Timeline penalty, awards no VP, and retains all Upgrades, Energy, and status effects per FAQ Q.42.)"
+                },
+                {
+                    "name": "Judgement of Zeon",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "Increase the non-combat [Damage] dealt to enemies by this unit and other allied Zeon units within 4 hexes of it by 1."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "Slow",
+                "Upgrade_Synergy",
+                "Direct_Or_Chip_Dmg",
+                "Hover",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "verified",
+            "notes": "Verbatim card text verified from AlphaSide match interface and gundam-rules.com / redcomet.dev FAQ Q.42."
+        },
+        {
+            "id": "DX01-U09A",
+            "set": "DX01",
+            "name": "Zeong Head",
+            "subtitle": "Zeon\u0027s Final Weapon",
+            "model_number": "MSN-02",
+            "unit_class": "Transforming Sub-Unit",
+            "traits": [
+                "Zeon",
+                "Char Aznable"
+            ],
+            "hp": 3,
+            "vp": 9,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Head Mega Particle Cannon",
+                    "tl_cost": 2,
+                    "range": "3",
+                    "strength": 4,
+                    "effects": "Accuracy +1. Critical: [Damage +2]."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Vengeful Echoes",
+                    "type": "PASSIVE",
+                    "cost": "None",
+                    "effect": "When Zeong Head is defeated, remove its miniature from the board, apply a Timeline penalty, award the opponent with victory points, replace the Zeong Head miniature with the Zeong miniature, and place the Zeong miniature in your Reserve (FAQ Q.42)."
+                },
+                {
+                    "name": "Judgement of Zeon",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "Increase the non-combat [Damage] dealt to enemies by this unit and other allied Zeon units within 4 hexes of it by 1."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
+            ],
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Separate miniature and sub-unit card entered via Zeong\u0027s Emergency Escape ability. Stats and weapon verified via DX01 review and AlphaSide; Vengeful Echoes ruling verified verbatim via FAQ Q.42."
+        },
+        {
+            "id": "DX01-U10",
+            "set": "DX01",
+            "name": "Zaku Minelayer",
+            "subtitle": "Minefield Architect",
+            "model_number": "MS-06F",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zeon"
+            ],
+            "hp": 12,
+            "vp": 7,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "Heat Hawk",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 3,
+                    "effects": "Critical: [Disarm] the target."
+                },
+                {
+                    "name": "Machine Gun",
+                    "tl_cost": 3,
+                    "range": "3",
+                    "strength": 5,
+                    "effects": "Critical: Push 2 the target."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Mine Pack Thrusters",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Move 1 towards or away from an allied Space Mine within [Range 3]. Add any number of allied Space Mines this unit is on or adjacent to to its supply."
+                },
+                {
+                    "name": "Deploy Space Mines (exact ability title unverified)",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Places up to 2 Space Mine tokens from this unit\u0027s finite supply onto the battlefield. Triggered mines deal 2 non-combat [Damage] attributed to Zaku Minelayer and are removed."
+                }
+            ],
+            "mechanic_tags": [
+                "Disarm",
+                "Push_Pull_Reposition",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "partial",
+            "notes": "Also referred to in FAQ Q.11 as \u0027Zaku II: Minelayer\u0027. Verified ID DX01-U10, HP 12, VP 7, TL 2, exact weapon stats/TL costs/crits, and verbatim Mine Pack Thrusters text via AlphaSide; exact title/cost of mine-deployment ability unverified."
+        },
+        {
+            "id": "DX01-U11",
+            "set": "DX01",
+            "name": "Oggo",
+            "subtitle": "Last Reserves",
+            "model_number": "MP-02A",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Zeon",
+                "Mass Produced"
+            ],
+            "hp": 8,
+            "vp": 5,
+            "tl": 2,
+            "attacks": [
+                {
+                    "name": "120mm Machine Gun",
+                    "tl_cost": 2,
+                    "range": "3",
+                    "strength": 3,
+                    "effects": "Critical: [Disarm] the target."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Saturated Fire",
+                    "type": "COMMAND",
+                    "cost": "1 Energy",
+                    "effect": "120mm Machine Gun targets an additional enemy within [Range 3] this activation."
+                },
+                {
+                    "name": "Artillery Support",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "[After Combat Damage] Deal [Damage 1] to each enemy within [Range 3] that was attacked by another ally. (Requires Line of Sight to the enemy unit attacked, not to the attacking ally, per Field Manual.)"
+                }
+            ],
+            "mechanic_tags": [
+                "Disarm",
+                "AoE_MultiTarget",
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "verified",
+            "notes": "Verbatim text verified from AlphaSide match interface render and redcomet.dev Field Manual rulings."
+        },
+        {
+            "id": "DX01-U12",
+            "set": "DX01",
+            "name": "Musai",
+            "subtitle": "Light Cruiser",
+            "model_number": null,
+            "unit_class": "Battleship",
+            "traits": [
+                "Zeon",
+                "Carrier"
+            ],
+            "hp": 20,
+            "vp": 12,
+            "tl": 5,
+            "attacks": [
+                {
+                    "name": "Twin Mega Particle Gun",
+                    "tl_cost": null,
+                    "range": "5",
+                    "strength": 13,
+                    "effects": null
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Carrier",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties and enemies while moving, and cannot be moved by other effects. Allied units may deploy adjacent to this Carrier\u0027s middle hex and activate immediately."
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Verified ID DX01-U12, HP 20, VP 12, TL 5, Twin Mega Particle Gun (Range 5, Strength 13), and Carrier rules via AlphaSide codex and redcomet.dev Field Manual. Exact weapon TL cost, critical effect, and ship-specific Command ability unverified."
+        },
+        {
+            "id": "DX02-UNNUMBERED-STRIKE-LG",
+            "set": "DX02",
+            "name": "Strike Gundam",
+            "subtitle": "Lone Guardian",
+            "model_number": "GAT-X105",
+            "unit_class": "Transforming Mobile Suit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Striker Pack Inbound",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Transforms into any other Strike Gundam unit with the \u0027Striker Pack Inbound\u0027 ability (Aile, Launcher, or Sword Strike Gundam). Replace the miniature on the board; HP, Upgrades, Energy, and status effects remain unchanged. Transforming is not considered moving (FAQ Q.54, Q.55)."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed via gundam-rules.com / redcomet.dev FAQ Q.54-Q.56. Only Strike Gundam (Lone Guardian) may be deployed when first commanding the Strike Gundam; if defeated in any mode, it redeploys in the mode it was in when defeated. Numeric stats not yet publicly released ahead of March 2027 DX02 launch."
+        },
+        {
+            "id": "DX02-UNNUMBERED-AILE-STRIKE",
+            "set": "DX02",
+            "name": "Aile Strike Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X105+AQM/E-X01",
+            "unit_class": "Transforming Mobile Suit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Striker Pack Inbound",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Transforms into any other Strike Gundam unit with the \u0027Striker Pack Inbound\u0027 ability, retaining HP, Upgrades, Energy, and status effects (FAQ Q.54, Q.55)."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed miniature and unit card in DX02 via FAQ Q.54-Q.56. Cannot be deployed initially; must be entered via Striker Pack Inbound from Strike Gundam (Lone Guardian). Numeric stats unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-LAUNCHER-STRIKE",
+            "set": "DX02",
+            "name": "Launcher Strike Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X105+AQM/E-X03",
+            "unit_class": "Transforming Mobile Suit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Striker Pack Inbound",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Transforms into any other Strike Gundam unit with the \u0027Striker Pack Inbound\u0027 ability, retaining HP, Upgrades, Energy, and status effects (FAQ Q.54, Q.55)."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed miniature and unit card in DX02 via FAQ Q.54-Q.56. Cannot be deployed initially; must be entered via Striker Pack Inbound from Strike Gundam (Lone Guardian). Numeric stats unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-SWORD-STRIKE",
+            "set": "DX02",
+            "name": "Sword Strike Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X105+AQM/E-X02",
+            "unit_class": "Transforming Mobile Suit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Striker Pack Inbound",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Transforms into any other Strike Gundam unit with the \u0027Striker Pack Inbound\u0027 ability, retaining HP, Upgrades, Energy, and status effects (FAQ Q.54, Q.55)."
+                }
+            ],
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed miniature and unit card in DX02 via FAQ Q.54-Q.56. Cannot be deployed initially; must be entered via Striker Pack Inbound from Strike Gundam (Lone Guardian). Numeric stats unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-BUSTER",
+            "set": "DX02",
+            "name": "Buster Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X103",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [
+                {
+                    "name": "Anti-Armor Shotgun (Weapon Card)",
+                    "tl_cost": null,
+                    "range": null,
+                    "strength": null,
+                    "effects": "Separate Weapon card; Buster Gundam begins the game with either this or Hyper Impulse Long-Range Sniper Rifle in play as though printed on its unit card (FAQ Q.57)."
+                },
+                {
+                    "name": "Hyper Impulse Long-Range Sniper Rifle (Weapon Card)",
+                    "tl_cost": null,
+                    "range": null,
+                    "strength": null,
+                    "effects": "Separate Weapon card; swapped into play via Buster Gundam\u0027s Recombine ability (FAQ Q.57)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Recombine",
+                    "type": "COMMAND",
+                    "cost": null,
+                    "effect": "Replaces Buster Gundam\u0027s current Weapon card in play with whichever of its two Weapon cards (\u0027Anti-Armor Shotgun\u0027 or \u0027Hyper Impulse Long-Range Sniper Rifle\u0027) is not currently in play (FAQ Q.57)."
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in DX02 miniature lineup and FAQ Q.57 on gundam-rules.com / redcomet.dev. Numeric stats unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-BLITZ",
+            "set": "DX02",
+            "name": "Blitz Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X207",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Stealth Infiltration",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "Allows Blitz Gundam to ignore an enemy unit when the Blitz Gundam itself is contesting an Objective (when Blitz ends its activation on or adjacent to the Objective). Does not ignore Blitz or enemy units when the opponent contests the Objective (FAQ Q.58)."
+                }
+            ],
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in DX02 miniature lineup and FAQ Q.58-Q.59 (also paired with Signature Tactics card \u0027Going Dark\u0027). Numeric stats unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-AEGIS",
+            "set": "DX02",
+            "name": "Aegis Gundam",
+            "subtitle": null,
+            "model_number": "GAT-X303",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in official DX02 14-miniature product roster. Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-DUEL",
+            "set": "DX02",
+            "name": "Duel Gundam Assault Shroud",
+            "subtitle": null,
+            "model_number": "GAT-X102",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in official DX02 14-miniature product roster (listed as Duel Gundam / Duel Gundam Assault Shroud). Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-SKYGRASPER",
+            "set": "DX02",
+            "name": "Skygrasper",
+            "subtitle": null,
+            "model_number": "FX-550",
+            "unit_class": "Support Fighter / Unit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [
+                {
+                    "name": "Discharge",
+                    "type": "RESPONSE",
+                    "cost": null,
+                    "effect": "Triggers when you use an ability on a unit that spends Energy. (Per FAQ Q.60, spending Energy as part of an attack—such as Zeong\u0027s Arm Mega Particle Cannon—is not considered using an ability and does not trigger Discharge.)"
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in DX02 14-miniature roster and FAQ Q.60 on gundam-rules.com. Numeric stats and full Discharge reward text unrevealed."
+        },
+        {
+            "id": "DX02-UNNUMBERED-MOEBIUS-ZERO",
+            "set": "DX02",
+            "name": "Moebius Zero",
+            "subtitle": null,
+            "model_number": "TS-MA2mod.00",
+            "unit_class": "Mobile Armor / Support Unit",
+            "traits": [
+                "Earth Alliance"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in official DX02 14-miniature product roster. Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-ARCHANGEL",
+            "set": "DX02",
+            "name": "Archangel",
+            "subtitle": null,
+            "model_number": "LCAM-01XA",
+            "unit_class": "Battleship",
+            "traits": [
+                "Earth Alliance",
+                "Carrier"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed Battleship/Carrier-class miniature and unit card in DX02 (used in asymmetric 5-vs-3 fleet scenarios). Exact card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-CGUE",
+            "set": "DX02",
+            "name": "CGUE",
+            "subtitle": null,
+            "model_number": "ZGMF-515",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in official DX02 14-miniature product roster (identified in community previews as Rau Le Creuset\u0027s CGUE). Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-ZNO",
+            "set": "DX02",
+            "name": "ZnO",
+            "subtitle": null,
+            "model_number": "UMF-5",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed in official DX02 14-miniature product roster (UMF-5 ZnO; occasionally mistranslated as ZuOOT in some overseas retail listings). Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "DX02-UNNUMBERED-LAGOWE",
+            "set": "DX02",
+            "name": "LaGOWE",
+            "subtitle": null,
+            "model_number": "TMF/A-803",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "ZAFT"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Official card number unverified (placeholder ID assigned). Confirmed quadruped ZAFT unit in official DX02 14-miniature product roster (occasionally mislabeled as BuCUE in machine-translated retail listings). Card text and numeric stats not yet publicly released."
+        },
+        {
+            "id": "EX03-PREVIEW-U01",
+            "set": "EX03",
+            "name": "Gouf",
+            "subtitle": null,
+            "model_number": "MS-07B",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Principality of Zeon"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed miniature (MS-07B Gouf with Heat Rod) and Unit Card in Expansion Pack 03 [EX03] via Bandai Hobby and retail listings. EX03 was rescheduled from November 2026 to January 2027; full stat card text and exact card number (expected EX03-U01..U03) are not yet published on gundam-rules.com, redcomet.dev, gundamahk.com, or alphaside.tech as of December 2026."
+        },
+        {
+            "id": "EX03-PREVIEW-U02",
+            "set": "EX03",
+            "name": "Magella Attack",
+            "subtitle": null,
+            "model_number": "HT-01B",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Principality of Zeon",
+                "Mass Produced"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial",
+            "notes": "Confirmed tank miniature and Unit Card in Expansion Pack 03 [EX03] alongside Gouf and Magella Top. Features mass-produced squad-building and separation synergy with Magella Top. Note: GM and Zaku I mentioned in EX03 FAQ Q.48 (\u0027Basic Model\u0027 interaction with \u0027They Just Keep Coming!\u0027) belong to Deluxe Set 01 [DX01], not EX03. Full numerical stats pending January 2027 release."
+        },
+        {
+            "id": "EX03-PREVIEW-U03",
+            "set": "EX03",
+            "name": "Magella Top",
+            "subtitle": null,
+            "model_number": "HT-01B",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Principality of Zeon"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed detachable flying turret miniature and 3rd Unit Card in Expansion Pack 03 [EX03] alongside Gouf and Magella Attack. Full numerical stats and exact separation wording pending January 2027 release."
+        },
+        {
+            "id": "EX04-PREVIEW-U01",
+            "set": "EX04",
+            "name": "Wing Gundam",
+            "subtitle": null,
+            "model_number": "XXXG-01W",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "G Team"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed miniature and Unit Card in Expansion Pack 04 [EX04] (Mobile Suit Gundam Wing series). EX04 was rescheduled from November 2026 to January 2027; full stat card text and exact card number (expected EX04-U01..U03) are not yet published on gundam-rules.com or redcomet.dev as of December 2026."
+        },
+        {
+            "id": "EX04-PREVIEW-U02",
+            "set": "EX04",
+            "name": "Gundam Deathscythe",
+            "subtitle": null,
+            "model_number": "XXXG-01D",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "G Team"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [
+                {
+                    "name": "Beam Scythe",
+                    "tl_cost": null,
+                    "range": null,
+                    "strength": null,
+                    "effects": "Prevents Response abilities during the attack, including Response abilities that trigger After Combat Damage (verified via Official Field Manual FAQ Q.50)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Death\u0027s Edge",
+                    "type": null,
+                    "cost": null,
+                    "effect": "Does not deal damage, and therefore cannot be prevented by Shields or other damage mitigation abilities (verified via Official Field Manual FAQ Q.52)."
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed miniature and Unit Card in Expansion Pack 04 [EX04]. \u0027Beam Scythe\u0027 attack and \u0027Death\u0027s Edge\u0027 ability are verified via Official Field Manual FAQs Q.50 and Q.52 on redcomet.dev and gundam-rules.com; numerical HP/VP/TL and weapon stats pending January 2027 release."
+        },
+        {
+            "id": "EX04-PREVIEW-U03",
+            "set": "EX04",
+            "name": "Gundam Heavyarms",
+            "subtitle": null,
+            "model_number": "XXXG-01H",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "G Team"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [
+                {
+                    "name": "Beam Gatling",
+                    "tl_cost": null,
+                    "range": null,
+                    "strength": null,
+                    "effects": "Must spend 1 Ammo token from Heavyarms\u0027 unit card for each target it wishes to attack. Spent Ammo tokens are removed from Heavyarms\u0027 unit card and cannot be used again until reloaded (verified via Official Field Manual FAQ Q.51)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Ammo Supply (Setup)",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "Heavyarms begins the game with 3 Ammo tokens on its unit card (verified via Official Field Manual FAQ Q.51)."
+                },
+                {
+                    "name": "Tactical Reload",
+                    "type": null,
+                    "cost": null,
+                    "effect": "Reloads spent Ammo tokens by placing them back onto Heavyarms\u0027 unit card for future use (verified via Official Field Manual FAQ Q.51)."
+                },
+                {
+                    "name": "Spiral Slash",
+                    "type": null,
+                    "cost": null,
+                    "effect": "Reloads spent Ammo tokens by placing them back onto Heavyarms\u0027 unit card for future use (verified via Official Field Manual FAQ Q.51)."
+                }
+            ],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed miniature and Unit Card in Expansion Pack 04 [EX04] with included Ammo tokens. \u0027Beam Gatling\u0027, 3 starting Ammo tokens, \u0027Tactical Reload\u0027, and \u0027Spiral Slash\u0027 are verified via Official Field Manual FAQ Q.51 on redcomet.dev and gundam-rules.com; numerical HP/VP/TL and weapon stats pending January 2027 release."
+        },
+        {
+            "id": "EX05-PREVIEW-U01",
+            "set": "EX05",
+            "name": "Tallgeese",
+            "subtitle": null,
+            "model_number": "OZ-00MS",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "OZ"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [],
+            "verification_status": "partial",
+            "notes": "Confirmed miniature and Unit Card in Expansion Pack 05 [EX05] (Mobile Suit Gundam Wing series). EX05 was rescheduled from December 2026 to February 2027 and is listed as COMING SOON on gundamahk.com, gundam-rules.com, and redcomet.dev with no published stats or FAQs yet."
+        },
+        {
+            "id": "EX05-PREVIEW-U02",
+            "set": "EX05",
+            "name": "Leo",
+            "subtitle": null,
+            "model_number": "OZ-06MS",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "OZ",
+                "Mass Produced"
+            ],
+            "hp": null,
+            "vp": null,
+            "tl": null,
+            "attacks": [],
+            "abilities": [],
+            "mechanic_tags": [
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial",
+            "notes": "Confirmed in Expansion Pack 05 [EX05], which includes 1x Tallgeese miniature and 2x Leo miniatures (standard/ground and space/variant loadouts) plus 3 Unit Cards total. Exact subtitles for the two Leo Unit Cards and numerical stats are unverified pending February 2027 release."
+        },
+        {
+            "id": "ST01-U02 (Promo / ST1-U002)",
+            "set": "PR",
+            "name": "Wing Gundam Zero (EW)",
+            "subtitle": "Wing of Destruction (Limited / Exclusive Design Ver.)",
+            "model_number": "XXXG-00W0",
+            "unit_class": "Mobile Suit",
+            "traits": [
+                "Heero Yuy",
+                "G Team"
+            ],
+            "hp": 12,
+            "vp": 9,
+            "tl": 3,
+            "attacks": [
+                {
+                    "name": "Beam Saber",
+                    "tl_cost": 2,
+                    "range": "1",
+                    "strength": 4,
+                    "effects": "After Combat Damage: This unit Moves 2, ignoring Engagement."
+                },
+                {
+                    "name": "Twin Buster Rifle",
+                    "tl_cost": 4,
+                    "range": "SP",
+                    "strength": 6,
+                    "effects": "Critical: Damage +1 for each Critical rolled (max. +4). Area of Effect: Nine affected hexes forming a wedge (three hexes in a line ahead of the attacker, then staggered columns of three, two, and one)."
+                }
+            ],
+            "abilities": [
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "This unit ignores terrain movement penalties."
+                },
+                {
+                    "name": "Full Power",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "This unit gains Strength +3 this activation."
+                },
+                {
+                    "name": "Zero System",
+                    "type": "ONGOING",
+                    "cost": null,
+                    "effect": "Critical hits also trigger on rolls of 7 or 8."
+                }
+            ],
+            "mechanic_tags": [
+                "AoE_MultiTarget",
+                "Hover",
+                "Crit_Engine"
+            ],
+            "verification_status": "verified",
+            "notes": "Official promotional participation Unit Card distributed at Bandai Tabletop Games \u0027Gundam Assemble Learn to Play\u0027 demo events (listed on bandai-tabletop-games.com and bandai-hobby.net as ST1-U002 / ST01-U02 Limited Design Ver.). Mechanically identical to ST01-U02 from Starter Set 01. Note: Gundam Card Game crossover sets PC01A (IBO) and PC02A (GQuuuuuuX) include ~50mm Assemble miniatures with TCG alt-art/token cards rather than Gundam Assemble tabletop Unit Cards."
+        }
+    ],
+    "remotes_and_tokens": [
+        {
+            "id": "EX02-U01A",
+            "set": "EX02",
+            "name": "BIT Stave",
+            "category": "Remote Weapon System / Reference",
+            "associated_unit": "Gundam Aerial (EX02-U01) | Trait: Asticassia",
+            "rules_text": "Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Blocking BIT (ONGOING): Allies adjacent to this are dealt Damage -1 from enemy attacks. RWS Return (ONGOING): Return this RWS to Gundam Aerial\u0027s supply when this RWS or Gundam Aerial is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit\u0027s Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP)."
+        },
+        {
+            "id": "EX02-U02A",
+            "set": "EX02",
+            "name": "Corax",
+            "category": "Remote Weapon System / Reference",
+            "associated_unit": "Gundam Pharact (EX02-U02) | Trait: Asticassia",
+            "rules_text": "Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Hold In Position (ONGOING): Allies gain Accuracy +1 while attacking enemies adjacent to this. RWS Return (ONGOING): Return this RWS to Gundam Pharact\u0027s supply when this RWS or Gundam Pharact is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit\u0027s Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP)."
+        },
+        {
+            "id": "EX02-U03A",
+            "set": "EX02",
+            "name": "Ísvara B Type",
+            "category": "Remote Weapon System / Reference",
+            "associated_unit": "Darilbalde (EX02-U03) | Trait: Asticassia",
+            "rules_text": "Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Beam Saber Drones (RESPONSE): After this is deployed or repositioned: Deal Damage 1 to an adjacent enemy unit. RWS Return (ONGOING): Return this RWS to Darilbalde\u0027s supply when this RWS or Darilbalde is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit\u0027s Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP)."
+        },
+        {
+            "id": "EX02-RWS-RULES",
+            "set": "EX02",
+            "name": "Remote Weapon System (Rules Reference)",
+            "category": "Remote Weapon System / Reference",
+            "associated_unit": "System Mechanic / Rules Reference Card",
+            "rules_text": "Note: EX02 contains exactly 9 Tactics cards (EX02-T01 through EX02-T09); \u0027Remote Weapon System\u0027 is the rules reference / card type introduced in EX02 rather than a 10th Tactics card. General RWS Rules: (1) RWS start in their parent unit\u0027s supply and are deployed/repositioned onto empty hexes via Direct abilities or Tactics cards. (2) RWS do not block Line of Sight or movement, but units cannot end movement in an RWS hex. (3) RWS do not count as standard units for Engagement or Objective control. (4) Enemy units can target and destroy RWS (each EX02 RWS has HP 1 and yields VP 2 when defeated, returning to its owner\u0027s supply so it can be redeployed later; it also returns to supply if its parent unit is defeated)."
+        },
+        {
+            "id": "DX01-TOKEN-SPACE-MINE",
+            "set": "DX01",
+            "name": "Space Mine",
+            "category": "Unit Token",
+            "associated_unit": "DX01-U10 Zaku Minelayer [Minefield Architect]",
+            "rules_text": "Finite specialized hazard token accompanying Zaku Minelayer (substitutes may not be used if supply runs out, per FAQ Q.11). Deals 2 non-combat [Damage] attributed to Zaku Minelayer when triggered by enemy movement and is removed; can be returned to supply via Mine Pack Thrusters or triggered via Minefield Cascade."
+        },
+        {
+            "id": "DX01-A01",
+            "set": "DX01",
+            "name": "Fusion Charge",
+            "category": "Scenario / Objective Token",
+            "associated_unit": "Scenario: Operation Gravedigger",
+            "rules_text": "Units moving onto munition cache interaction points gain 2 Fusion Charge tokens (Red or Blue). Units holding Fusion Charges can use a Command ability to place up to 2 Fusion Charge tokens onto empty hexes within [Range 3]."
+        },
+        {
+            "id": "DX02-WEAPON-ANTI-ARMOR-SHOTGUN",
+            "set": "DX02",
+            "name": "Anti-Armor Shotgun",
+            "category": "Weapon Card",
+            "associated_unit": "Buster Gundam",
+            "rules_text": "One of Buster Gundam\u0027s two specialized Weapon cards. Buster Gundam begins the game with either this card or \u0027Hyper Impulse Long-Range Sniper Rifle\u0027 in play, usable for attacks as though printed on Buster Gundam\u0027s unit card, and swaps between them using \u0027Recombine\u0027 (FAQ Q.57)."
+        },
+        {
+            "id": "DX02-WEAPON-HYPER-IMPULSE-SNIPER",
+            "set": "DX02",
+            "name": "Hyper Impulse Long-Range Sniper Rifle",
+            "category": "Weapon Card",
+            "associated_unit": "Buster Gundam",
+            "rules_text": "One of Buster Gundam\u0027s two specialized Weapon cards. Buster Gundam begins the game with either this card or \u0027Anti-Armor Shotgun\u0027 in play, usable for attacks as though printed on Buster Gundam\u0027s unit card, and swaps between them using \u0027Recombine\u0027 (FAQ Q.57)."
+        },
+        {
+            "id": "EX04-TOKEN-AMMO",
+            "set": "EX04",
+            "name": "Ammo Token",
+            "category": "Unit Resource Token",
+            "associated_unit": "Gundam Heavyarms",
+            "rules_text": "Gundam Heavyarms begins the game with 3 Ammo tokens on its unit card. When making an attack with \u0027Beam Gatling\u0027, Heavyarms must spend 1 Ammo token for each target it wishes to attack. Spent Ammo tokens are removed from Heavyarms\u0027 unit card and cannot be used again while spent. Using \u0027Tactical Reload\u0027 or \u0027Spiral Slash\u0027 places spent Ammo tokens back onto Heavyarms\u0027 unit card."
+        },
+        {
+            "id": "CORE-TOKEN-SHIELD",
+            "set": "CORE",
+            "name": "Shield Upgrade Token",
+            "category": "Upgrade Token",
+            "associated_unit": "Any Unit",
+            "rules_text": "Collected by ending a movement action on a hex containing the token or granted by abilities. Whenever a unit would take damage, if it has an active (face-up) Shield, prevent 1 damage for each active Shield (applied after damage-reduction effects) and flip those Shield Upgrade tokens face down (deactivated). At the start of that unit\u0027s next activation—or if transferred to another unit—flip deactivated Shield Upgrade tokens face up to reactivate them."
+        },
+        {
+            "id": "CORE-TOKEN-SPEED",
+            "set": "CORE",
+            "name": "Speed Upgrade Token",
+            "category": "Upgrade Token",
+            "associated_unit": "Any Unit",
+            "rules_text": "Collected by ending a movement action on a hex containing the token or granted by abilities. Improves a unit\u0027s Advance action: when Advancing, the unit may move 1 additional hex for each Speed Upgrade token on its unit card."
+        },
+        {
+            "id": "CORE-TOKEN-STRENGTH",
+            "set": "CORE",
+            "name": "Strength Upgrade Token",
+            "category": "Upgrade Token",
+            "associated_unit": "Any Unit",
+            "rules_text": "Collected by ending a movement action on a hex containing the token or granted by abilities. Increases a unit\u0027s Strength for the remainder of the game: any attack made by the unit receives +1 attack die for each Strength Upgrade token on its unit card."
+        },
+        {
+            "id": "CORE-TOKEN-ENERGY",
+            "set": "CORE",
+            "name": "Energy Token",
+            "category": "Resource Token",
+            "associated_unit": "Any Unit",
+            "rules_text": "Gained via the Energize primary action (2 Timeline for +1 Energy), ending a movement action on an Energy hex on the map, or abilities such as \u0027Fueled\u0027 (+1 Energy each time the unit deploys). Spent to pay Energy costs on unit abilities or weapon effects."
+        },
+        {
+            "id": "CORE-TOKEN-DISARM",
+            "set": "CORE",
+            "name": "Disarm Token",
+            "category": "Status Effect Token",
+            "associated_unit": "Units Only",
+            "rules_text": "The next time a Disarmed unit makes an attack, it must re-roll all attack dice that result in a hit and cannot trigger critical hit effects during that attack. Triggers during the [After Attack Roll] step after the attacker resolves other abilities, and is removed immediately after re-rolling."
+        },
+        {
+            "id": "CORE-TOKEN-FRACTURE",
+            "set": "CORE",
+            "name": "Fracture Token",
+            "category": "Status Effect Token",
+            "associated_unit": "Units Only",
+            "rules_text": "The next time a Fractured unit would take 3 or more combat damage from a single attack, it takes an additional 3 combat damage. Removed after the additional damage is dealt. Direct/non-combat damage from abilities does not trigger Fracture."
+        },
+        {
+            "id": "CORE-TOKEN-SLOW",
+            "set": "CORE",
+            "name": "Slow Token",
+            "category": "Status Effect Token",
+            "associated_unit": "Units Only",
+            "rules_text": "The next time a Slowed unit Advances, it moves 0 hexes instead."
+        },
+        {
+            "id": "CORE-TOKEN-REINFORCEMENT",
+            "set": "CORE",
+            "name": "Reinforcement Token",
+            "category": "Unit / Timeline Token",
+            "associated_unit": "Deploying Unit",
+            "rules_text": "Placed both on the battlefield and on the Timeline track when an ability deploys a Reinforcement. Reinforcements count as units, but when defeated they are removed from the game board and Timeline completely, take no Timeline penalty, and cannot be redeployed."
+        }
+    ],
+    "tactics_cards": [
+        {
+            "id": "ST01-T01",
+            "set": "ST01",
+            "name": "Epic Shot",
+            "type": "Attack",
+            "requirements": "Signature: Gundam (Legendary Hero)",
+            "cost": "TL 3",
+            "effect": "Beam Rifle (TL 3 | Range 5 | Strength 7). Strength +2 for each other allied unit within Range 3. Critical: Damage +2.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T02",
+            "set": "ST01",
+            "name": "Sacrificial Overload",
+            "type": "Response",
+            "requirements": "Signature: Wing Gundam Zero (EW) (Wing of Destruction)",
+            "cost": "None",
+            "effect": "After Combat Damage: If Wing Gundam Zero (EW) attacked, deal Damage 2 to it and to each target.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T03",
+            "set": "ST01",
+            "name": "Iron-Blooded Tenacity",
+            "type": "Response",
+            "requirements": "Signature: Gundam Barbatos Lupus Rex (Final Stand)",
+            "cost": "None",
+            "effect": "When Gundam Barbatos Lupus Rex would be defeated: Set its HP to 1 instead. It Moves 2 and makes a Rex Claws attack at Timeline 0.",
+            "mechanic_tags": [
+                "Extra_Action_TL0",
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T04",
+            "set": "ST01",
+            "name": "Armor Shatter",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit Fractures an adjacent enemy unit.",
+            "mechanic_tags": [
+                "Fracture"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T05",
+            "set": "ST01",
+            "name": "Field Engineers",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit Repairs Damage 4.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T06",
+            "set": "ST01",
+            "name": "Hero\u0027s Might",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "If you\u0027ve Rescued 3 or more Garrisons, your active unit gains Energy 2.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T07",
+            "set": "ST01",
+            "name": "Thrust Boosters",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit gains 1 Speed Upgrade.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T08",
+            "set": "ST01",
+            "name": "Breaking Blow",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Before Attack Roll: The attacker gains Strength +2 this attack. Destroy 1 Upgrade on each of the targets.",
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Anti_Upgrade"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T09",
+            "set": "ST01",
+            "name": "Quick Block",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "After Attack Roll: A defender is dealt Damage -3 this attack.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T10",
+            "set": "ST01",
+            "name": "Crimson Execution",
+            "type": "Command",
+            "requirements": "Signature: Char\u0027s Zaku II (Fast Encounter)",
+            "cost": "None",
+            "effect": "Char\u0027s Zaku II makes an additional Dash at Timeline 0. Then, it makes an additional Heat Hawk attack at Timeline 0.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T11",
+            "set": "ST01",
+            "name": "War Edge",
+            "type": "Attack",
+            "requirements": "Signature: Gundam Epyon (EW) (Crimson Cataclysm)",
+            "cost": "TL 3",
+            "effect": "Beam Sword (TL 3 | Range SP | Strength 8). Area of Effect (5-hex wedge: 2 hexes in a line ahead of the attacker, then staggered columns of 2 and 1 to the right; every enemy in a red hex with Line of Sight is hit). Critical: Damage +1.",
+            "mechanic_tags": [
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T12",
+            "set": "ST01",
+            "name": "Claiming Vengeance",
+            "type": "Attack",
+            "requirements": "Signature: Gundam Vidar (Cold Justice)",
+            "cost": "TL 2",
+            "effect": "110mm Rifle (TL 2 | Range 3 | Strength 4). After Attack Roll: Capture an Objective the target is on or adjacent to. Critical: Disarm the target.",
+            "mechanic_tags": [
+                "Disarm",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T13",
+            "set": "ST01",
+            "name": "Armor Upgrade",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit gains 1 Shield Upgrade.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T14",
+            "set": "ST01",
+            "name": "Ghost Step",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit Moves 2.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T15",
+            "set": "ST01",
+            "name": "Renewed Power",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit gains 1 Strength Upgrade.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T16",
+            "set": "ST01",
+            "name": "Limiter Release",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Before Attack Roll: The attacker gains Strength +3 this attack.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T17",
+            "set": "ST01",
+            "name": "Neutralize",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Before Attack Roll: A defender is dealt Damage -2 this attack and destroys 1 Upgrade on the attacker. (Official errata updated timing from After Attack Roll to Before Attack Roll.)",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "ST01-T18",
+            "set": "ST01",
+            "name": "Strikethrough",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "After Attack Roll: This attack deals Damage +1.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T01",
+            "set": "PA01",
+            "name": "Protective Shot",
+            "type": "Response",
+            "requirements": "Signature: Gundam (Elite Mobile Suit)",
+            "cost": "None",
+            "effect": "After an enemy ends its movement within Range 3 of Gundam: Gundam immediately makes a Beam Rifle attack at Timeline 1 against it.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T02",
+            "set": "PA01",
+            "name": "All In",
+            "type": "Command",
+            "requirements": "Signature: Guncannon (In Position)",
+            "cost": "None",
+            "effect": "Guncannon makes an additional 240mm Low-Recoil Cannon attack at Timeline 0.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T03",
+            "set": "PA01",
+            "name": "Bulwark Siege",
+            "type": "Command",
+            "requirements": "Signature: Guntank (Battlefield Bombarder)",
+            "cost": "None",
+            "effect": "Guntank Moves 2. Then, Fracture each enemy unit within Range 2.",
+            "mechanic_tags": [
+                "Fracture",
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T04",
+            "set": "PA01",
+            "name": "Formative Strength",
+            "type": "Response",
+            "requirements": "Requires Earth Federation",
+            "cost": "None",
+            "effect": "Before Attack Roll: The attacker gains Accuracy +2 and Strength +2 this attack if it is within Range 3 of another allied unit.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T05",
+            "set": "PA01",
+            "name": "Sayla\u0027s Encouragement",
+            "type": "Response",
+            "requirements": "Requires Earth Federation",
+            "cost": "None",
+            "effect": "After an allied unit is dealt Damage: It gains Energy 2.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T06",
+            "set": "PA01",
+            "name": "Breaker Sweep",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit destroys up to 2 Upgrades on an enemy unit within Range 2.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T07",
+            "set": "PA01",
+            "name": "Systematic Elimination",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Before Attack Roll: If you\u0027ve defeated 3 or more Garrisons, the attacker gains Strength +4 this attack.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T08",
+            "set": "PA01",
+            "name": "Counter Attack",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "After Combat Damage: If the allied defender survives, it makes an attack against the attacking enemy unit at Timeline -1.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PA01-T09",
+            "set": "PA01",
+            "name": "Interference",
+            "type": "Response",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Before Attack Roll: The attacker gets Accuracy -2 this attack.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T01",
+            "set": "EX01",
+            "name": "Psycho-Frame Overload",
+            "type": "Command",
+            "requirements": "Signature: Laplace\u0027s Guardian (Unicorn Gundam)",
+            "cost": "None",
+            "effect": "Unicorn Gundam deals Damage equal to the number of Upgrades on it to an enemy within Range 2.",
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T02",
+            "set": "EX01",
+            "name": "Critical Rescue",
+            "type": "Command",
+            "requirements": "Signature: Petite Mobile Suit (Torohachi)",
+            "cost": "None",
+            "effect": "Torohachi Moves 5. After it ends its movement, it Rescues each allied Garrison it moved adjacent to.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T03",
+            "set": "EX01",
+            "name": "Swift Appropriation",
+            "type": "Command",
+            "requirements": "Signature: Rapid Response (Delta Plus)",
+            "cost": "None",
+            "effect": "Delta Plus takes Energy 1 and 1 Upgrade from a unit within Range 3.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T04",
+            "set": "EX01",
+            "name": "Full System Burn",
+            "type": "Command",
+            "requirements": "Requires Londo Bell",
+            "cost": "None",
+            "effect": "Your active Londo Bell unit gains Speed +3 and Hover this activation.",
+            "mechanic_tags": [
+                "Hover"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T05",
+            "set": "EX01",
+            "name": "On-Site Integration",
+            "type": "Command",
+            "requirements": "Requires Londo Bell",
+            "cost": "None",
+            "effect": "Your active unit gains 1 Upgrade of your choice.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T06",
+            "set": "EX01",
+            "name": "Salvage Systems",
+            "type": "Command",
+            "requirements": "Requires Londo Bell",
+            "cost": "None",
+            "effect": "Your active unit Repairs Damage 3. Then, if it has full HP, it gains Energy 1.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T07",
+            "set": "EX01",
+            "name": "Special Ops",
+            "type": "Command",
+            "requirements": "Requires Londo Bell",
+            "cost": "None",
+            "effect": "Up to three of your Londo Bell units on the battlefield gain 1 different Upgrade of your choice.",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T08",
+            "set": "EX01",
+            "name": "Target Reacquisition",
+            "type": "Response",
+            "requirements": "Requires Londo Bell",
+            "cost": "None",
+            "effect": "After Attack Roll: Reroll any number of misses. If you reroll 3 or more misses, draw 1 card.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX01-T09",
+            "set": "EX01",
+            "name": "Grunt\u0027s Guard",
+            "type": "Response",
+            "requirements": "None (Generic / Any squad)",
+            "cost": "None",
+            "effect": "After Attack Roll: A defender is dealt Damage -4 this attack if it is worth less VP than the attacker.",
+            "mechanic_tags": [],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T01",
+            "set": "EX02",
+            "name": "Bit Assault",
+            "type": "Command",
+            "requirements": "Signature: Protective Heroine (Gundam Aerial)",
+            "cost": "None",
+            "effect": "Gundam Aerial repositions all ally and enemy RWS onto any empty hexes on the battlefield. Each RWS deals Damage 1 to an enemy unit adjacent to it.",
+            "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "RWS_Drone",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T02",
+            "set": "EX02",
+            "name": "Cold Silence",
+            "type": "Command",
+            "requirements": "Signature: Silent Hunter (Gundam Pharact)",
+            "cost": "None",
+            "effect": "All enemy units adjacent to Gundam Pharact\u0027s Corax move up 1 Timeline.",
+            "mechanic_tags": [
+                "RWS_Drone"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T03",
+            "set": "EX02",
+            "name": "Ísvara Assault",
+            "type": "Command",
+            "requirements": "Signature: Frontline Duelist (Darilbalde)",
+            "cost": "None",
+            "effect": "Reposition Darilbalde to a hex adjacent to its Ísvara B Type. Darilbalde\u0027s attacks deal Damage +2 this activation.",
+            "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "RWS_Drone",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T04",
+            "set": "EX02",
+            "name": "Dismantle",
+            "type": "Command",
+            "requirements": "Requires Asticassia",
+            "cost": "None",
+            "effect": "Your active unit destroys all Upgrades on an enemy unit adjacent to an allied RWS.",
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
+                "RWS_Drone"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T05",
+            "set": "EX02",
+            "name": "Drone Assault",
+            "type": "Command",
+            "requirements": "Requires Asticassia",
+            "cost": "None",
+            "effect": "Each allied RWS deals Damage 1 to an adjacent enemy.",
+            "mechanic_tags": [
+                "RWS_Drone",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T06",
+            "set": "EX02",
+            "name": "Interference Pattern",
+            "type": "Command",
+            "requirements": "Requires Asticassia",
+            "cost": "None",
+            "effect": "Your active Asticassia unit applies Disarm to each enemy unit within Range 3.",
+            "mechanic_tags": [
+                "Disarm",
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T07",
+            "set": "EX02",
+            "name": "BIT Shield",
+            "type": "Response",
+            "requirements": "Requires Asticassia",
+            "cost": "None",
+            "effect": "After Attack Roll: A defender is dealt Damage -3 this attack and an additional Damage -1 for each allied RWS within Range 2.",
+            "mechanic_tags": [
+                "RWS_Drone"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T08",
+            "set": "EX02",
+            "name": "Linked Strike",
+            "type": "Response",
+            "requirements": "Requires Asticassia",
+            "cost": "None",
+            "effect": "Before Attack Roll: The attacker gains Strength +3 this attack and an additional Strength +1 for each allied RWS adjacent to the target.",
+            "mechanic_tags": [
+                "RWS_Drone",
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "EX02-T09",
+            "set": "EX02",
+            "name": "Interception",
+            "type": "Response",
+            "requirements": "None (Generic / Any squad)",
+            "cost": "None",
+            "effect": "Before Attack Roll: An allied unit gains Challenge this attack (If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender).",
+            "mechanic_tags": [
+                "Challenge_Guard"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-LONG-RANGE-ASSAULT",
+            "set": "DX01",
+            "name": "Long Range Assault",
+            "type": "Command",
+            "requirements": "Earth Federation / Guntank (exact tag unverified)",
+            "cost": "None",
+            "effect": "Grants the unit\u0027s weapons [Range +3] and ignores Line of Sight for this activation.",
+            "mechanic_tags": [
+                "Ignore_LoS"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-FOCUS",
+            "set": "DX01",
+            "name": "Focus",
+            "type": "Command",
+            "requirements": "None (Generic / Neutral)",
+            "cost": "None",
+            "effect": "Active unit gains [Energy 1].",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-CONTEST-GROUND",
+            "set": "DX01",
+            "name": "Contest Ground",
+            "type": "Command",
+            "requirements": "None (Generic / Neutral)",
+            "cost": "None",
+            "effect": "Neutral objective-control Tactics card interacting with contesting/securing Objectives (exact printed wording unverified; part of DX01\u0027s 36-card Tactics pool).",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-FORMATION-DEFENSE",
+            "set": "DX01",
+            "name": "Formation Defense",
+            "type": "Response",
+            "requirements": "None (Generic / Neutral)",
+            "cost": "None",
+            "effect": "Defensive Tactics card that mitigates damage / protects clustered allied formations, including against Area of Effect (AoE) attacks (exact printed wording unverified; part of DX01\u0027s 36-card Tactics pool).",
+            "mechanic_tags": [
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-FEDERATION-SHIELD",
+            "set": "DX01",
+            "name": "Federation Shield",
+            "type": "Command",
+            "requirements": "Earth Federation",
+            "cost": "None",
+            "effect": "Defensive/Challenge support Tactics card for Earth Federation units (exact printed wording unverified; part of DX01\u0027s 36-card Tactics pool).",
+            "mechanic_tags": [
+                "Challenge_Guard"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-COWARDLY-REFLEX",
+            "set": "DX01",
+            "name": "Cowardly Reflex",
+            "type": "Response",
+            "requirements": "Guncannon [Bastion of Fire] (Signature)",
+            "cost": "None",
+            "effect": "After an enemy unit ends its movement within [Range 3] of Guncannon, Guncannon moves up to 3 hexes.",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-MINEFIELD-CASCADE",
+            "set": "DX01",
+            "name": "Minefield Cascade",
+            "type": "Command",
+            "requirements": "Zaku Minelayer [Minefield Architect] (Signature)",
+            "cost": "None",
+            "effect": "Choose any number of allied Space Mines to trigger/resolve their effects.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX01-T-UNNUMBERED-GUNDAM-DEFEAT-RETALIATION",
+            "set": "DX01",
+            "name": "Gundam [Committed to the End] Defeat Retaliation Card (exact title unverified, e.g. Last Shooting)",
+            "type": "Response",
+            "requirements": "Gundam [Committed to the End] (Signature)",
+            "cost": "4 TL",
+            "effect": "When Gundam [Committed to the End] would be defeated by an attacker, before returning it to your Reserve, make a retaliatory attack (Range 5, +5 [Damage] on a Critical hit).",
+            "mechanic_tags": [
+                "Transform_Or_CheatDeath"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX02-T-UNNUMBERED-STRIKER-PACK-BARRAGE",
+            "set": "DX02",
+            "name": "Striker Pack Barrage",
+            "type": "Attack",
+            "requirements": "Any Strike Gundam variant (playable by Strike Gundam [Lone Guardian], Aile Strike Gundam, Launcher Strike Gundam, or Sword Strike Gundam per FAQ Q.56)",
+            "cost": "None",
+            "effect": "Signature Tactics card usable by any Strike Gundam variant (exact printed damage/dice effect unrevealed; confirmed in official FAQ Q.56).",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "DX02-T-UNNUMBERED-GOING-DARK",
+            "set": "DX02",
+            "name": "Going Dark",
+            "type": "Command",
+            "requirements": "Blitz Gundam (Signature)",
+            "cost": "None",
+            "effect": "Attaches/activates on Blitz Gundam (per FAQ Q.59 \u0026 Q.61). While \u0027Going Dark\u0027 is active, Blitz Gundam cannot be targeted by enemy attacks (including Area of Effect attacks), cannot be Engaged, does not cause Engagement, does not block movement or Line of Sight, and cannot be affected by enemy abilities.",
+            "mechanic_tags": [
+                "AoE_MultiTarget"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "EX03-PREVIEW-T01",
+            "set": "EX03",
+            "name": "They Just Keep Coming!",
+            "type": "Response",
+            "requirements": "Unverified / Any",
+            "cost": "None",
+            "effect": "Reduces the Timeline penalty a defeated unit takes by 1. Cannot be played on a Reinforcement (since Reinforcements are removed from the game when defeated, take no Timeline penalty, and cannot be redeployed). When combined with \u0027Basic Model\u0027 (which also reduces the defeated unit\u0027s Timeline penalty by 1), the unit takes 0 Timeline penalty and instead moves to the end of the round on which its Timeline token is currently placed.",
+            "mechanic_tags": [
+                "Swarm_MassProduced"
+            ],
+            "verification_status": "partial"
+        },
+        {
+            "id": "EX03-PREVIEW-T02",
+            "set": "EX03",
+            "name": "Garma\u0027s Funeral",
+            "type": "Response",
+            "requirements": "Unverified / Any",
+            "cost": "None",
+            "effect": "Triggers when a unit is defeated. Cannot be played when using abilities that prevent the unit from being defeated (such as Zeong\u0027s \u0027Emergency Escape\u0027 or Gundam Barbatos Lupus Rex\u0027s \u0027Iron-Blooded Tenacity\u0027). Exact reward/buff text and card number (among EX03\u0027s 9 Tactics cards) pending January 2027 release.",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "EX04-PREVIEW-T03",
+            "set": "EX04",
+            "name": "Orbital Bombardment",
+            "type": null,
+            "requirements": "Unverified / Any",
+            "cost": "None",
+            "effect": "Targets a unit and moves the targeted unit 1 hex in a direction chosen by the player who played \u0027Orbital Bombardment\u0027 (verified via Official Field Manual FAQ Q.53). Full damage/range/cost text and card number (among EX04\u0027s 9 Tactics cards) pending January 2027 release.",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "ST01-T15 (Promo)",
+            "set": "PR",
+            "name": "Renewed Power",
+            "type": "Command",
+            "requirements": "Any squad",
+            "cost": "None",
+            "effect": "Your active unit gains 1 Strength Upgrade. (Special alternate-art promotional Tactics card distributed in Friendly Battle Season 1 Promotion Card Pack Vol. 1, Nov 14, 2026 – Feb 5, 2027.)",
+            "mechanic_tags": [
+                "Upgrade_Synergy"
+            ],
+            "verification_status": "verified"
+        },
+        {
+            "id": "PR-PREVIEW-T04",
+            "set": "PR",
+            "name": "Locked On",
+            "type": null,
+            "requirements": "Unverified / Any",
+            "cost": "None",
+            "effect": "Promotional preview/alternate-art Tactics card from Deluxe Set 02 [DX02], distributed randomly to participants in Bandai Tabletop Games Friendly Battle Season 1 (Nov 14, 2026 – Feb 5, 2027) and legal in official events from Nov 14, 2026. Exact card text not yet indexed on gundam-rules.com or redcomet.dev.",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        },
+        {
+            "id": "PR-PREVIEW-T05",
+            "set": "PR",
+            "name": "Turn of Fortune",
+            "type": null,
+            "requirements": "Unverified / Any",
+            "cost": "None",
+            "effect": "Promotional preview/alternate-art Tactics card from Deluxe Set 02 [DX02], distributed randomly to participants in Bandai Tabletop Games Friendly Battle Season 1 (Nov 14, 2026 – Feb 5, 2027) and legal in official events from Nov 14, 2026. Exact card text not yet indexed on gundam-rules.com or redcomet.dev.",
+            "mechanic_tags": [],
+            "verification_status": "partial"
+        }
+    ],
+    "glossary": [
+        {
+            "term": "Disarm",
+            "category": "Status Effect",
+            "rule_text": "The next time a Disarmed unit makes an attack, it must re-roll all attack dice that result in a hit and cannot trigger critical hit effects during that attack. Disarm is triggered during the [After Attack Roll] resolution step, after the attacker resolves any other abilities they wish to use during that timeframe. Remove this status effect immediately after re-rolling attack dice."
+        },
+        {
+            "term": "Fracture",
+            "category": "Status Effect",
+            "rule_text": "The next time a Fractured unit would take three or more combat damage from a single attack, it takes an additional three damage instead. The additional damage from Fracture is triggered immediately when damage is dealt by the attack and is considered part of the combat damage. Remove this status effect after the additional damage is dealt. Direct/non-combat damage dealt by abilities does not trigger Fracture."
+        },
+        {
+            "term": "Slow",
+            "category": "Status Effect",
+            "rule_text": "The next time a Slowed unit Advances, it moves 0 hexes instead."
+        },
+        {
+            "term": "Status Effects",
+            "category": "Status Effect",
+            "rule_text": "Many cards and abilities apply status effects (Disarm, Fracture, Slow) to their target, represented by corresponding status effect tokens. Status effects may only affect units; they do not affect Garrisons or Remote Weapon Systems (RWS), and units in Reserve cannot gain status effects."
+        },
+        {
+            "term": "Upgrade",
+            "category": "Upgrade",
+            "rule_text": "Scenarios place Upgrades in hexes on the game board, and abilities may also grant Upgrades, represented by placing an Upgrade token on the unit\u0027s card. When a unit ends any movement action in a hex containing an Upgrade (or Energy), immediately place that token on that unit\u0027s card; merely moving through the hex does not collect it."
+        },
+        {
+            "term": "Shield Upgrade (Shield)",
+            "category": "Upgrade",
+            "rule_text": "Provides a unit with Shields to deflect incoming damage. Whenever a unit would take damage from an attack or ability, if it has an active (face-up) Shield, prevent 1 damage for each active Shield and flip the corresponding Shield Upgrade tokens face down (deactivated). Shields are applied after damage-reduction effects. Face-down (deactivated) Shields do not prevent damage and flip face up to reactivate at the start of the unit\u0027s next activation (or immediately if transferred to another unit)."
+        },
+        {
+            "term": "Speed Upgrade (Speed)",
+            "category": "Upgrade",
+            "rule_text": "Improves a unit\u0027s Advance action. When Advancing, a unit may move 1 additional hex for each Speed Upgrade (or point of Speed) on that unit."
+        },
+        {
+            "term": "Strength Upgrade (Strength)",
+            "category": "Upgrade",
+            "rule_text": "Increases a unit\u0027s Strength for the remainder of the game. Each weapon has a base Strength value indicating the number of d10 attack dice rolled; any attack made by a unit with Strength Upgrades receives +1 additional attack die for each Strength Upgrade it possesses."
+        },
+        {
+            "term": "Energy",
+            "category": "Upgrade",
+            "rule_text": "Resource token collected by ending a movement action on an Energy hex, performing the Energize primary action (2 Timeline for +1 Energy), or via abilities like Fueled. Spent to pay Energy costs on unit abilities and attacks."
+        },
+        {
+            "term": "Elevation (Ground Level, High Ground, \u0026 Falling)",
+            "category": "Terrain",
+            "rule_text": "The lowest level on a map is ground level (height 0), with higher levels numbered height 1, height 2, etc. Moving to a higher elevation costs +1 additional hex of movement per elevation level ascended. In combat, attacking a target at a lower elevation grants +1 Accuracy; attacking a target at a higher elevation imposes -1 Accuracy. Units cannot be Pushed or Pulled onto a higher elevation; if Pushed or Pulled into a lower elevation hex, they drop down without taking falling damage."
+        },
+        {
+            "term": "Terrain Movement Penalties",
+            "category": "Terrain",
+            "rule_text": "Refers collectively to both the +1 hex movement cost per level of elevation ascended and movement penalties caused by special terrain types such as Water."
+        },
+        {
+            "term": "Water",
+            "category": "Terrain",
+            "rule_text": "Special Terrain (typically on land maps). Moving into or starting movement in Water imposes a -1 hex movement penalty. In combat, an attacker in Water suffers -1 Accuracy and a target in Water imposes -1 Accuracy (-2 Accuracy total if both attacker and target are in Water)."
+        },
+        {
+            "term": "Debris Field",
+            "category": "Terrain",
+            "rule_text": "Special Terrain (typically on space maps, analogous to Water). Imposes terrain movement penalties and applies -1 Accuracy if the attacker is in a Debris Field and -1 Accuracy if the target is in a Debris Field (-2 Accuracy total if both are in Debris)."
+        },
+        {
+            "term": "Minovsky Particles",
+            "category": "Terrain",
+            "rule_text": "Special Terrain overlay that sits on top of underlying terrain. Imposes a -2 Accuracy penalty on non-adjacent attacks if either the attacker or the target is inside Minovsky Particles. Not cumulative: the penalty remains -2 even if both attacker and target are inside Minovsky Particles."
+        },
+        {
+            "term": "Impassable Terrain",
+            "category": "Terrain",
+            "rule_text": "Units cannot move through Impassable Terrain unless they have Hover, and no unit may ever end its movement in a hex containing Impassable Terrain."
+        },
+        {
+            "term": "Structure \u0026 Base",
+            "category": "Terrain",
+            "rule_text": "Stationary scenario installations such as Bases (from which units Deploy and Redeploy) or scenario-specific structures. Enemy structures block both movement and Line of Sight unless otherwise specified. Colliding with a structure or piece of terrain via Push or Pull deals 2 non-combat collision damage."
+        },
+        {
+            "term": "Garrison",
+            "category": "Terrain",
+            "rule_text": "Scenario tokens placed on the map representing auxiliary forces (soldiers, tanks, planes, etc.) with their own Hit Points. Allied Garrisons can be Rescued (Primary Action, 2 Timeline) for Victory Points; enemy Garrisons can be attacked and defeated for Victory Points. Garrisons block movement, block Line of Sight (enemy Garrisons at matching elevation), cause Engagement at the same elevation, and cannot gain Status Effects."
+        },
+        {
+            "term": "Carrier",
+            "category": "Terrain",
+            "rule_text": "Multi-hex support/deployment vessels included in certain scenarios as part of a player\u0027s squad. Carriers are considered units (with Hit Points) and allow allied units to Deploy/Redeploy adjacent to them, but measure Range and Line of Sight exclusively from their front hex. When partially inside special terrain (e.g., Water or Minovsky Particles), terrain effects apply only to the specific hexes of the Carrier inside that terrain."
+        },
+        {
+            "term": "Objective (Contest \u0026 Capture)",
+            "category": "Terrain",
+            "rule_text": "Strategic map markers that award Victory Points. When a unit ends its activation on or adjacent to an Objective (contesting it) and successfully contests a neutral or opposing Objective, the player Captures it and marks control with an Objective control token. Remote Weapon Systems do not count when contesting Objectives."
+        },
+        {
+            "term": "Battlefield \u0026 Empty Hex",
+            "category": "Terrain",
+            "rule_text": "The Battlefield consists of all hexes printed on the game board (excluding Reserve). An Empty Hex is a hex containing no units, Garrisons, Remote Weapon Systems, structures, or other tokens of any kind."
+        },
+        {
+            "term": "Ability",
+            "category": "Keyword",
+            "rule_text": "Rules effects printed on a unit card (such as Setup, Ongoing, Command, or Response abilities) or granted by Tactics cards. Some abilities require spending Energy. Abilities with a stated range require Line of Sight unless otherwise specified."
+        },
+        {
+            "term": "Accuracy \u0026 Attack Roll",
+            "category": "Keyword",
+            "rule_text": "Attacks roll d10 dice equal to the weapon\u0027s Strength. By default, a modified result of 4+ is a hit. Accuracy modifiers add to or subtract from each die roll, excluding natural rolls of 1, 9, or 10: a natural 1 always misses, and natural 9s or 10s are always Critical Hits regardless of Accuracy modifiers (Accuracy can never turn a roll into a Critical Hit)."
+        },
+        {
+            "term": "Activation",
+            "category": "Keyword",
+            "rule_text": "When a player activates a unit on the current Timeline space, they may perform its Advance and Primary Action(s) plus applicable abilities/Tactics card (1 Tactics card from hand per unit activation). The span from beginning to finishing that unit\u0027s actions is one activation."
+        },
+        {
+            "term": "Additional",
+            "category": "Keyword",
+            "rule_text": "Allows a unit to take an extra action (such as Advancing, Attacking, Dashing, or Rescuing) in addition to its normal Advance and Primary Action during its activation."
+        },
+        {
+            "term": "Advance",
+            "category": "Keyword",
+            "rule_text": "A unit\u0027s standard movement action during its activation, allowing it to move up to 3 hexes (plus +1 hex per Speed Upgrade, modified by terrain/Engagement penalties). Must be completed in full before taking another action."
+        },
+        {
+            "term": "Ally (Allied) \u0026 Enemy",
+            "category": "Keyword",
+            "rule_text": "An Ally is a unit, Garrison, Remote Weapon System, or structure belonging to you (players cannot damage allies, even with Area of Effect attacks). An Enemy is a unit, Garrison, Remote Weapon System, or structure belonging to the opposing player."
+        },
+        {
+            "term": "Ammo",
+            "category": "Keyword",
+            "rule_text": "Unit-specific resource token mechanic introduced in EX04 (Gundam Heavyarms). Heavyarms starts with 3 Ammo tokens, spends 1 Ammo token per target attacked with \u0027Beam Gatling\u0027, and recovers spent Ammo tokens onto its unit card via reload abilities (\u0027Tactical Reload\u0027, \u0027Spiral Slash\u0027)."
+        },
+        {
+            "term": "Area of Effect (SP Range)",
+            "category": "Keyword",
+            "rule_text": "Weapons and abilities with Range \u0027SP\u0027 (Special) or an Area of Effect include a hex diagram showing the acting unit\u0027s position and all affected hexes. Targets all enemies within the pattern simultaneously and never damages allies."
+        },
+        {
+            "term": "Attack",
+            "category": "Keyword",
+            "rule_text": "One of the Primary Actions a unit can take during its activation (paying the chosen weapon\u0027s Timeline cost). Sequential resolution steps include declaration, Range/LoS check, paying Timeline/Ammo/Energy costs, pre-roll responses, rolling d10 attack dice, [After Attack Roll] abilities/Disarm, combat damage calculation (hits minus active Shields, plus Fracture), and [After Combat Damage] abilities."
+        },
+        {
+            "term": "Attach",
+            "category": "Keyword",
+            "rule_text": "Introduced on Tactics cards (e.g., Deluxe Set 02 [DX02]): place the Tactics card in play near the corresponding unit card. Its effects remain active while attached and end at the time specified on the card."
+        },
+        {
+            "term": "Away",
+            "category": "Keyword",
+            "rule_text": "When an effect moves a unit \u0027away\u0027 from another unit or object, each hex entered must increase the hex distance between the moving unit and that reference unit or object compared to the previous hex."
+        },
+        {
+            "term": "Basic Model",
+            "category": "Keyword",
+            "rule_text": "Ongoing unit ability found on mass-produced grunt suits (such as the GM and Zaku I) that reduces the Timeline penalty the unit takes when defeated by 1 (from 2 spaces down to 1 space; or to 0 spaces when stacked with EX03\u0027s \u0027They Just Keep Coming!\u0027)."
+        },
+        {
+            "term": "Challenge",
+            "category": "Keyword",
+            "rule_text": "Ability that allows a unit to swap positions with an ally in order to become the target of an incoming attack instead."
+        },
+        {
+            "term": "Collision (Collision Damage)",
+            "category": "Keyword",
+            "rule_text": "Triggered when a Push or Pull forces a unit, Garrison, or Remote Weapon System into another unit, Garrison, RWS, Carrier, structure, or blocking terrain. Colliding with a structure or terrain deals 2 non-combat damage to the pushed/pulled object; colliding with another unit/Garrison/RWS deals 2 non-combat damage to both parties involved. Reaching the edge of the board does not cause collision damage."
+        },
+        {
+            "term": "Combat Damage \u0026 Non-Combat Damage",
+            "category": "Keyword",
+            "rule_text": "Combat Damage is all damage dealt by resolving hits from attack dice, critical hit effects that modify attack damage, and Fracture. Non-Combat Damage is all damage dealt outside an attack or not resulting from attack hits/crit damage modifiers/Fracture (including direct ability damage and collision damage)."
+        },
+        {
+            "term": "Command",
+            "category": "Keyword",
+            "rule_text": "Category of unit abilities and Tactics cards activated voluntarily during a unit\u0027s activation (often paying an Energy or Timeline cost)."
+        },
+        {
+            "term": "Critical Hit",
+            "category": "Keyword",
+            "rule_text": "Scored whenever an attack die rolls a natural 9 or 10 (or 7–8 with abilities like \u0027Zero System\u0027). Always hits regardless of negative Accuracy modifiers and triggers the weapon\u0027s \u0027Critical:\u0027 effect (unless prevented by Disarm). Some weapons require or scale with multiple Critical Hits."
+        },
+        {
+            "term": "Dash",
+            "category": "Keyword",
+            "rule_text": "One of the Primary Actions a unit can take during its activation, allowing it to move up to 2 hexes for a cost of 2 Timeline."
+        },
+        {
+            "term": "Deactivated",
+            "category": "Keyword",
+            "rule_text": "State of a Shield Upgrade token after it prevents 1 damage or is flipped face down by an ability. Deactivated Shields cannot prevent damage until reactivated at the start of the unit\u0027s next activation (or when transferred to another unit)."
+        },
+        {
+            "term": "Defending",
+            "category": "Keyword",
+            "rule_text": "Any unit targeted by an enemy attack is considered defending."
+        },
+        {
+            "term": "Deploy \u0026 Redeploy",
+            "category": "Keyword",
+            "rule_text": "Units begin in Reserve. On a unit\u0027s first activation of the game, it must Deploy from an allied Base or Carrier. On its first activation after being defeated, it must Redeploy from an allied Base or Carrier. If no legal deployment and Advance hex exists, the unit spends 2 Timeline to Energize and stays in Reserve."
+        },
+        {
+            "term": "Energize",
+            "category": "Keyword",
+            "rule_text": "One of the Primary Actions a unit can take during its activation, allowing it to gain +1 Energy token on its unit card for a cost of 2 Timeline."
+        },
+        {
+            "term": "Engaged (Engagement)",
+            "category": "Keyword",
+            "rule_text": "An allied unit adjacent to an enemy unit or enemy Garrison at the exact same elevation is Engaged. Engaged units suffer a -1 hex penalty to any movement action initiated while Engaged, and when making an attack must target at least one enemy with which they are Engaged."
+        },
+        {
+            "term": "Fueled",
+            "category": "Keyword",
+            "rule_text": "Unit keyword/ability: each time a Fueled unit deploys, it gains 1 Energy."
+        },
+        {
+            "term": "Hit Points (HP)",
+            "category": "Keyword",
+            "rule_text": "Health pool of a unit, Garrison, Remote Weapon System, or Carrier. Depleted by damage; when reduced to 0 HP, the entity is defeated."
+        },
+        {
+            "term": "Hover",
+            "category": "Keyword",
+            "rule_text": "Ongoing movement keyword: units with Hover ignore terrain and elevation movement penalties while moving, and may move through (though never end movement on) Impassable Terrain."
+        },
+        {
+            "term": "Jump",
+            "category": "Keyword",
+            "rule_text": "When a unit begins a move on elevated terrain, it may Jump, allowing it to bypass intervening terrain and enemies at lower elevations."
+        },
+        {
+            "term": "Line of Sight (LoS)",
+            "category": "Keyword",
+            "rule_text": "Required for attacks and abilities with a defined range unless specified otherwise. Traced from the center of the acting unit\u0027s hex (or front hex for a Carrier) to the center of the target\u0027s hex. Allied units/Garrisons/structures and all RWS do not block LoS; enemy units, Garrisons, and structures block LoS when at the same elevation as both attacker and target. If a line passes directly along the border between two hexes where only one blocks LoS, the active player chooses which hex applies."
+        },
+        {
+            "term": "Mass Produced",
+            "category": "Keyword",
+            "rule_text": "Squad-building keyword: players may include multiple copies of a Mass Produced unit with the same unit card number in their squad, up to the scenario\u0027s unit limit."
+        },
+        {
+            "term": "Move \u0026 Movement Types",
+            "category": "Keyword",
+            "rule_text": "\u0027Move X\u0027 abilities are optional movement actions affected by terrain and Engagement penalties, distinct from Advance and Dash. Official Movement Types that trigger movement-dependent abilities are: Advance, Dash, Move, Pull, Push, Reposition, and Swap (Transforming is NOT considered moving)."
+        },
+        {
+            "term": "Ongoing",
+            "category": "Keyword",
+            "rule_text": "Ability type that is continuously active from the start of the game until the game ends (though some unit abilities are inactive while the unit is in Reserve)."
+        },
+        {
+            "term": "Phase \u0026 Round",
+            "category": "Keyword",
+            "rule_text": "A standard game of Gundam Assemble consists of 2 Phases, and each Phase consists of 10 Rounds (spaces on the Timeline track). Resolving one space on the Timeline track is 1 Round; Victory Points are scored at the end of each Phase per the scenario."
+        },
+        {
+            "term": "Pierce / Shield-Bypass Clarification",
+            "category": "Keyword",
+            "rule_text": "\u0027Pierce\u0027 (alongside \u0027Breach\u0027, \u0027First Strike\u0027, and \u0027High-Maneuver\u0027) is a keyword in the Gundam Card Game TCG rather than a standalone core keyword in Gundam Assemble. In Gundam Assemble, bypassing Shields is handled via explicit card text—such as deactivating Shields before damage or non-damage effects like Gundam Deathscythe\u0027s \u0027Death\u0027s Edge\u0027, which cannot be mitigated by Shields (FAQ Q.52)."
+        },
+        {
+            "term": "Primary Action",
+            "category": "Keyword",
+            "rule_text": "During its activation, in addition to Advancing, a unit may perform a Primary Action by paying its Timeline cost: Attack (weapon\u0027s TL cost), Dash (2 TL), Energize (2 TL), or Rescue an adjacent allied Garrison (2 TL)."
+        },
+        {
+            "term": "Pull",
+            "category": "Keyword",
+            "rule_text": "Forced movement that moves a target toward the source up to X hexes. Ignores standard terrain and Engagement movement penalties, cannot move a unit onto higher elevation, cannot Pull an enemy already adjacent at the same elevation, and can cause Collision Damage."
+        },
+        {
+            "term": "Push",
+            "category": "Keyword",
+            "rule_text": "Forced movement (knockback) that moves a target away from the source up to X hexes. Ignores standard terrain and Engagement movement penalties, cannot move a unit onto higher elevation, and can cause Collision Damage."
+        },
+        {
+            "term": "Range",
+            "category": "Keyword",
+            "rule_text": "Maximum distance in hexes at which a weapon or ability can target. Attacks and abilities with a stated numeric range also require Line of Sight unless explicitly stated otherwise."
+        },
+        {
+            "term": "Reinforcements",
+            "category": "Keyword",
+            "rule_text": "Units deployed mid-battle via abilities using a board token and Timeline token. Reinforcements count as units while on the battlefield, but when defeated they are permanently removed from the board and Timeline, take no Timeline penalty, and cannot be redeployed."
+        },
+        {
+            "term": "Remote Weapon System (RWS)",
+            "category": "Keyword",
+            "rule_text": "Deployable drone/funnel/bit assets (e.g., BIT Stave, Corax, Ísvara B Type) governed by separate RWS cards. RWS deploy/reposition only to empty hexes; do not block LoS or movement (though units cannot end movement on an RWS hex); do not count as units, cause Engagement, take Status Effects, or contest Objectives; can be attacked, destroyed, Pushed, or Pulled (causing Collision Damage); and return to their owner\u0027s supply when destroyed to be deployed again later."
+        },
+        {
+            "term": "Repair",
+            "category": "Keyword",
+            "rule_text": "Restores Hit Points to a unit up to the specified amount, capped at the unit\u0027s printed maximum HP."
+        },
+        {
+            "term": "Reposition",
+            "category": "Keyword",
+            "rule_text": "Removes a unit, Garrison, or Remote Weapon System from its current hex and places it directly onto a new hex as specified by the ability. Counts as a movement action."
+        },
+        {
+            "term": "Rescue",
+            "category": "Keyword",
+            "rule_text": "One of the Primary Actions (costing 2 Timeline), allowing an adjacent unit to rescue an allied Garrison token to score Victory Points as specified by the scenario."
+        },
+        {
+            "term": "Reserve",
+            "category": "Keyword",
+            "rule_text": "Off-board staging area where units start the game and return when defeated. Units in Reserve cannot be targeted by attacks or gain Status Effects."
+        },
+        {
+            "term": "Response",
+            "category": "Keyword",
+            "rule_text": "Abilities or Tactics cards that can only be triggered in reaction to a specific timing window or event (e.g., [After Attack Roll], [After Combat Damage], or when defeated). Resolve a Response ability completely before resuming the interrupted sequence."
+        },
+        {
+            "term": "Setup",
+            "category": "Keyword",
+            "rule_text": "Abilities that resolve during the pre-game Setup phase, resolved in player turn order starting with the first player."
+        },
+        {
+            "term": "Signature Tactics Cards",
+            "category": "Keyword",
+            "rule_text": "Unit-specific Tactics cards that can only be included for and played by the named unit; that unit is treated as the source of all effects produced by the card."
+        },
+        {
+            "term": "Squad \u0026 Trait",
+            "category": "Keyword",
+            "rule_text": "A player\u0027s Squad comprises all units and Carriers brought to a match. Every unit has printed Traits (pilot, faction, team, or special designation) referenced by abilities and used to validate Tactics card deck-building requirements."
+        },
+        {
+            "term": "Swap",
+            "category": "Keyword",
+            "rule_text": "Exchanges the board hex positions of two miniatures/objects simultaneously. Counts as a movement action."
+        },
+        {
+            "term": "Timeline (TL) \u0026 Timeline Penalty",
+            "category": "Keyword",
+            "rule_text": "Action-order track governing unit activations across 10-round Phases. Each unit has a starting TL value and advances along the Timeline by the TL cost of actions taken. When a unit is defeated, it suffers a standard Timeline Penalty of moving 2 spaces forward/up on the Timeline track before it can Redeploy (unless reduced by abilities like \u0027Basic Model\u0027 or EX03\u0027s \u0027They Just Keep Coming!\u0027)."
+        },
+        {
+            "term": "Transform",
+            "category": "Keyword",
+            "rule_text": "Replaces a unit\u0027s current miniature and unit profile with another linked mode/variant miniature (e.g., Strike Gundam\u0027s \u0027Striker Pack Inbound\u0027 between Lone Guardian, Aile, Launcher, and Sword Strike). Hit Points, Upgrades, Energy, and Status Effects carry over unchanged. Transforming is NOT considered moving. If defeated, the unit redeploys in the mode it was in when defeated."
+        },
+        {
+            "term": "Unit",
+            "category": "Keyword",
+            "rule_text": "Specifically refers to a Mobile Suit, Carrier, Reinforcement, or other combatant represented by a Unit Card (or Reinforcement token). Does NOT include Garrisons or Remote Weapon Systems (RWS)."
+        },
+        {
+            "term": "Victory Points (VP)",
+            "category": "Keyword",
+            "rule_text": "Points earned by defeating enemy units (equal to their printed VP value) and enemy Garrisons, Rescuing allied Garrisons, controlling Objectives, and completing Scenario Goals. Highest VP total at game end wins."
+        },
+        {
+            "term": "Weapon Card",
+            "category": "Keyword",
+            "rule_text": "Auxiliary armament cards introduced for modular units (e.g., Buster Gundam in DX02 starting with either \u0027Anti-Armor Shotgun\u0027 or \u0027Hyper Impulse Long-Range Sniper Rifle\u0027 in play and swapping via \u0027Recombine\u0027), treated as though printed on the unit\u0027s card while in play."
+        }
+    ]
+}
