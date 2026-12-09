@@ -1,0 +1,356 @@
+{
+  "episode": "EP 01 V2",
+  "title": "สายต่อกันพลาเคยเป็นปะ? ลองเปิดใจให้ Gundam Assemble (V2)",
+  "voice": "th-TH-NiwatNeural",
+  "rate": "+10%",
+  "pitch": "-3Hz",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.14,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep01_v2_scenes",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP01/EP01-V2-Gundam-Assemble-POLISHED-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP01/EP01-V2-Gundam-Assemble-POLISHED-FINAL.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubBox",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [480, 1215]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s01.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "voice_text": "สายต่อกันพลาเคยเป็นปะ, ต่อเสร็จสวยๆ, สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.55,
+          "anim": "frame0",
+          "chunks": [
+            "สายต่อกันพลา",
+            "เคยเป็นปะ…",
+            "\\Nต่อเสร็จสวยๆ"
+          ],
+          "ass_text": "สายต่อกันพลาเคยเป็นปะ…\\Nต่อเสร็จสวยๆ",
+          "text": "สายต่อกันพลาเคยเป็นปะ… ต่อเสร็จสวยๆ"
+        },
+        {
+          "start": 2.55,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "สุดท้ายก็ตั้งตู้",
+            "ฝุ่นเกาะ",
+            "\\Nไม่ได้จับอีกเลย"
+          ],
+          "ass_text": "สุดท้ายก็ตั้งตู้ฝุ่นเกาะ\\Nไม่ได้จับอีกเลย",
+          "text": "สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย"
+        }
+      ],
+      "caption": "สายต่อกันพลาเคยเป็นปะ… ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s02.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s02.png",
+      "overlay_mode": "slide_up",
+      "voice_text": "จนผมไปลองจัดกล่องนี้,มาครับ... — กันดั้ม แอสเซมเบิล, บอร์ดเกมกันพลาตัวจิ๋วจากบันได ที่เอาหุ่นมาลงสนามสู้กันได้จริง",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.92,
+          "anim": "slide_up",
+          "chunks": [
+            "จนผมไปลองจัด",
+            "\\Nกล่องนี้มาครับ"
+          ],
+          "ass_text": "จนผมไปลองจัด\\Nกล่องนี้มาครับ",
+          "text": "จนผมไปลองจัดกล่องนี้มาครับ"
+        },
+        {
+          "start": 1.92,
+          "end": 5.15,
+          "anim": "pop",
+          "chunks": [
+            "Gundam Assemble",
+            "\\Nบอร์ดเกมกันพลาจิ๋ว",
+            "จาก Bandai"
+          ],
+          "ass_text": "Gundam Assemble\\Nบอร์ดเกมกันพลาจิ๋วจาก Bandai",
+          "text": "Gundam Assemble บอร์ดเกมกันพลาจิ๋วจาก Bandai"
+        },
+        {
+          "start": 5.15,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ที่เอาหุ่น",
+            "\\Nมาลงสนาม",
+            "สู้กันได้จริง"
+          ],
+          "ass_text": "ที่เอาหุ่น\\Nมาลงสนามสู้กันได้จริง",
+          "text": "ที่เอาหุ่นมาลงสนามสู้กันได้จริง"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.13
+        }
+      ],
+      "caption": "จนผมไปลองจัดกล่องนี้มาครับ — Gundam Assemble บอร์ดเกมกันพลาตัวจิ๋วจาก Bandai ที่เอาหุ่นมาลงสนามสู้กันได้จริง",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s03.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s03.png",
+      "overlay_mode": "slide_up",
+      "voice_text": "เอาจริงตอนแรกก็แอบลังเลนะ... หุ่นมันจิ๋วประมาณห้าเซน, ฉากในกล่องก็เป็นกระดาษ, แถมแกะมาเป็นพลาสติกสีเทา, ต้องมาตัดเส้นหรือทำสีเอง",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.25,
+          "anim": "slide_up",
+          "chunks": [
+            "เอาจริงตอนแรก",
+            "\\Nก็แอบลังเลนะ"
+          ],
+          "ass_text": "เอาจริงตอนแรก\\Nก็แอบลังเลนะ",
+          "text": "เอาจริงตอนแรกก็แอบลังเลนะ"
+        },
+        {
+          "start": 2.25,
+          "end": 4.82,
+          "anim": "pop",
+          "chunks": [
+            "หุ่นจิ๋วประมาณ 5 ซม.",
+            "\\Nฉากในกล่อง",
+            "ก็เป็นกระดาษ"
+          ],
+          "ass_text": "หุ่นจิ๋วประมาณ 5 ซม.\\Nฉากในกล่องก็เป็นกระดาษ",
+          "text": "หุ่นจิ๋วประมาณ 5 ซม. ฉากในกล่องก็เป็นกระดาษ"
+        },
+        {
+          "start": 4.82,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แถมเป็นพลาสติกสีเทา",
+            "\\Nต้องตัดเส้น",
+            "หรือทำสีเอง"
+          ],
+          "ass_text": "แถมเป็นพลาสติกสีเทา\\Nต้องตัดเส้นหรือทำสีเอง",
+          "text": "แถมเป็นพลาสติกสีเทา ต้องตัดเส้นหรือทำสีเอง"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.12
+        }
+      ],
+      "caption": "เอาจริงตอนแรกก็แอบลังเลนะ หุ่นมันจิ๋วประมาณ 5 ซม. ฉากในกล่องก็เป็นกระดาษ แถมแกะมาเป็นพลาสติกสีเทา ต้องมาตัดเส้นหรือทำสีเอง",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s04.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s04_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s04.png",
+      "overlay_mode": "slide_up",
+      "voice_text": "แต่พอลองไปเล่น... เออ มันส์กว่าที่คิดเยอะ!... ฟีลเหมือนวอร์แฮมเมอร์ย่อส่วน แต่ไม่ต้องวัดตลับเมตร, เดินตามช่องหกเหลี่ยม แล้วทอยเต๋าดีสิบสู้กันเลย",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 0.85,
+          "anim": "slide_up",
+          "chunks": [
+            "แต่พอลองไปเล่น…"
+          ],
+          "ass_text": "แต่พอลองไปเล่น…",
+          "text": "แต่พอลองไปเล่น…"
+        },
+        {
+          "start": 0.85,
+          "end": 2.15,
+          "display_mode": "rapid_pop",
+          "style": "SubClimax",
+          "anim": "climax",
+          "chunks": [
+            "เออ… {\\c&H0041B8F5&}มันส์กว่าที่คิดเยอะ!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "เออ… {\\c&H0041B8F5&}มันส์กว่าที่คิดเยอะ!{\\c&H00FFFFFF&}",
+          "text": "เออ… มันส์กว่าที่คิดเยอะ!"
+        },
+        {
+          "start": 2.15,
+          "end": 4.68,
+          "anim": "pop",
+          "chunks": [
+            "เหมือน Warhammer ย่อส่วน",
+            "\\Nไม่ต้องวัดตลับเมตร"
+          ],
+          "ass_text": "เหมือน Warhammer ย่อส่วน\\Nไม่ต้องวัดตลับเมตร",
+          "text": "เหมือน Warhammer ย่อส่วน ไม่ต้องวัดตลับเมตร"
+        },
+        {
+          "start": 4.68,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เดินตามช่อง 6 เหลี่ยม",
+            "\\Nทอยเต๋า D10 ",
+            "สู้กันเลย"
+          ],
+          "ass_text": "เดินตามช่อง 6 เหลี่ยม\\Nทอยเต๋า D10 สู้กันเลย",
+          "text": "เดินตามช่อง 6 เหลี่ยม ทอยเต๋า D10 สู้กันเลย"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.12
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.85,
+          "volume": 0.13
+        }
+      ],
+      "caption": "แต่พอลองไปเล่น… เออ มันส์กว่าที่คิดเยอะ! ฟีลเหมือน Warhammer ย่อส่วน แต่ไม่ต้องวัดตลับเมตร เดินตามช่องหกเหลี่ยม แล้วทอยเต๋า D10 สู้กันเลย",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s05.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s05.png",
+      "overlay_mode": "slide_up",
+      "voice_text": "แถมงบแค่พันต้นๆ, กล่องเอสทีศูนย์หนึ่งได้หุ่นครบหกตัว แถมอุปกรณ์ครบครัน, พร้อมเล่นได้สองคนเลย",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.35,
+          "display_mode": "rapid_pop",
+          "style": "SubClimax",
+          "anim": "climax",
+          "chunks": [
+            "{\\c&H0041B8F5&}งบแค่พันต้นๆ!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "{\\c&H0041B8F5&}งบแค่พันต้นๆ!{\\c&H00FFFFFF&}",
+          "text": "งบแค่พันต้นๆ!"
+        },
+        {
+          "start": 1.35,
+          "end": 2.78,
+          "anim": "pop",
+          "chunks": [
+            "กล่อง ST01",
+            "\\Nได้หุ่นครบ 6 ตัว"
+          ],
+          "ass_text": "กล่อง ST01\\Nได้หุ่นครบ 6 ตัว",
+          "text": "กล่อง ST01 ได้หุ่นครบ 6 ตัว"
+        },
+        {
+          "start": 2.78,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แถมอุปกรณ์ครบครัน",
+            "\\Nพร้อมเล่นได้ 2 คนเลย"
+          ],
+          "ass_text": "แถมอุปกรณ์ครบครัน\\Nพร้อมเล่นได้ 2 คนเลย",
+          "text": "แถมอุปกรณ์ครบครัน พร้อมเล่นได้ 2 คนเลย"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.14
+        }
+      ],
+      "caption": "แถมงบแค่พันต้นๆ กล่อง ST01 ได้หุ่นครบ 6 ตัว แถมอุปกรณ์ครบครัน พร้อมเล่นได้ 2 คนเลย",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep01-v2-visuals/clips/ep01-v2-s06.mp4",
+      "audio_file": "assets/audio/ep01_v2_scenes/trimmed/s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP01/overlays_v2_top/ep01-v2-top-s06.png",
+      "overlay_mode": "slide_up",
+      "voice_text": "เอาเป็นว่าใครสายต่อหุ่น แต่อยากขยับมาลองเล่นจริงกับเพื่อน, กล่องนี้เริ่มง่ายสุดละ... อยากรู้เรื่องไหนเพิ่ม ไม่ว่าจะวิธีเล่นหรือการทำสี, เมนต์ไว้ได้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.22,
+          "anim": "blur_snap",
+          "chunks": [
+            "เอาเป็นว่าใครสายต่อหุ่น",
+            "\\Nอยากลองเล่นจริงกับเพื่อน"
+          ],
+          "ass_text": "เอาเป็นว่าใครสายต่อหุ่น\\Nอยากลองเล่นจริงกับเพื่อน",
+          "text": "เอาเป็นว่าใครสายต่อหุ่น อยากลองเล่นจริงกับเพื่อน"
+        },
+        {
+          "start": 3.22,
+          "end": 5.2,
+          "anim": "pop",
+          "chunks": [
+            "กล่องนี้",
+            "เริ่มง่ายสุดละ"
+          ],
+          "ass_text": "กล่องนี้เริ่มง่ายสุดละ",
+          "text": "กล่องนี้เริ่มง่ายสุดละ"
+        },
+        {
+          "start": 5.2,
+          "end": 7.54,
+          "anim": "pop",
+          "chunks": [
+            "อยากรู้เรื่องไหนเพิ่ม",
+            "\\Nทั้งวิธีเล่นหรือการทำสี"
+          ],
+          "ass_text": "อยากรู้เรื่องไหนเพิ่ม\\Nทั้งวิธีเล่นหรือการทำสี",
+          "text": "อยากรู้เรื่องไหนเพิ่ม ทั้งวิธีเล่นหรือการทำสี"
+        },
+        {
+          "start": 7.54,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เมนต์ไว้ได้เลย",
+            "\\Nเดี๋ยวทำคลิปตอบให้ครับ"
+          ],
+          "ass_text": "เมนต์ไว้ได้เลย\\Nเดี๋ยวทำคลิปตอบให้ครับ",
+          "text": "เมนต์ไว้ได้เลย เดี๋ยวทำคลิปตอบให้ครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.12
+        }
+      ],
+      "caption": "เอาเป็นว่าใครสายต่อหุ่น แต่อยากขยับมาลองเล่นจริงกับเพื่อน กล่องนี้เริ่มง่ายสุดละ… อยากรู้เรื่องไหนเพิ่ม ไม่ว่าจะวิธีเล่นหรือการทำสี เมนต์ไว้ได้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "transition_after": "fade"
+    }
+  ]
+}

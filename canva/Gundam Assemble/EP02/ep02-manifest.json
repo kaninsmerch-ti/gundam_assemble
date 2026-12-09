@@ -1,0 +1,64 @@
+{
+  "voice": "th-TH-NiwatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "fps": 30,
+  "xfade_duration": 0.22,
+  "gap_between": 0.14,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.2,
+  "audio_dir": "assets/audio/ep02_scenes",
+  "output_mp4": "canva/Gundam Assemble/EP02/EP02-Gundam-Assemble-POLISHED-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP02/EP02-Gundam-Assemble-POLISHED-FINAL.srt",
+  "scenes": [
+    {
+      "id": "s01",
+      "video": "assets/ep02-visuals/clips/ep02-s01.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s01.png",
+      "voice_text": "แซ็คทูของชาร์ ในกันดั้ม แอสเซมเบิล เก่งสมคำลือ หรือแค่ตัวบางหลอกดาว? สรุปจบในสี่สิบห้าวิ!",
+      "caption": "Char's Zaku II ใน Gundam Assemble เก่งสมคำลือ หรือแค่ตัวบางหลอกดาว? สรุปจบใน 45 วิ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep02-visuals/clips/ep02-s02.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s02.png",
+      "keep_sfx_volume": 0.18,
+      "voice_text": "ตัวนี้ค่าแต้มแค่เจ็ดวีพี เริ่มไทม์ไลน์สอง เป็นสายป่วนที่เร็วกว่าชาวบ้านสามเท่า แดชไกลขึ้นหนึ่งช่อง — คอมโบทีเด็ดคือกดเช็คเมตลบอัปเกรดศัตรู แล้วยิงบาซูก้าเจ็ดเต๋า พอยิงโดนปุ๊บได้แดชฟรีไทม์ไลน์ศูนย์ พุ่งเข้าไปเตะชาร์คิกแถมฟรีอีกหนึ่งดาเมจ!",
+      "caption": "7 VP · เริ่ม TL 2 สายป่วน Dash +1 ช่อง! คอมโบ Checkmate ลบอัปเกรด → Bazooka 7 เต๋า → ฟรี Dash TL 0 → Char Kick +1 Dmg!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep02-visuals/clips/ep02-s03.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s03.png",
+      "voice_text": "ชั่งน้ำหนักตรงๆ — ข้อดีคือถูกแค่เจ็ดวีพี ป่วนได้ทุกทีม ทั้งลบอัปเกรดทั้งแปะแฟร็กเจอร์ให้เพื่อนปิดเกม! แต่ข้อควรระวังคือเลือดแค่สิบสองบางมาก ห้ามพุ่งเดี่ยวเข้าไปกลางวง และสกิลเช็คเมตต้องเก็บหนึ่งเอ็นเนอร์จี้ไว้ก่อนครับ",
+      "caption": "ข้อดี: คุ้ม 7 VP ป่วนได้ทุกทีม ลบอัปเกรด + แปะ Fracture! | ข้อควรระวัง: HP 12 บางมาก ห้ามพุ่งเดี่ยว และ Checkmate ใช้ 1 Energy",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep02-visuals/clips/ep02-s04.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s04.png",
+      "voice_text": "การ์ดแทคติกที่ขาดไม่ได้ในกล่องเอสทีศูนย์หนึ่ง: ใบแรกการ์ดประจำตัว คริมสันเอ็กซ์คิวชัน ได้แดชฟรีแถมฟันฮีตฮอว์กแปะแฟร็กเจอร์ที่ไทม์ไลน์ศูนย์เลย! คู่กับการ์ดกลาง เบรกกิ้งโบลว์ ช่วยลบอัปเกรด กับ ทรัสต์บูสเตอร์ เพิ่มสปีดครับ",
+      "caption": "Tactics Cards ใน ST01: Crimson Execution (ST01-T10) ฟรี Dash + Heat Hawk TL 0! คู่กับ Breaking Blow (T08) และ Thrust Boosters (T07)",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep02-visuals/clips/ep02-s05.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s05.png",
+      "voice_text": "สูตรจัดทีมสามตัวจบในกล่องเอสทีศูนย์หนึ่ง: ใส่แซ็คชาร์คู่กับกันดั้มวิดาร์และอาร์เอ็กซ์เจ็ดแปด ชาร์วิ่งเปิดแปะแฟร็กเจอร์ให้วิดาร์มาฟันแปดเต๋าปิดเกม! ถ้าอัปเกรดกล่องเสริม จับคู่ซิอองก์จากดีเอ็กซ์ศูนย์หนึ่ง ชาร์คิกจะแรงขึ้นเป็นสองดาเมจ หรือคู่ทีมอีเอ็กซ์ศูนย์สองแอเรียลก็ติดเมต้าเลย!",
+      "caption": "ทีม ST01: Char's Zaku II + Gundam Vidar + RX-78-2 | อัปเกรด: +DX01 Zeong (Char Kick 2 Dmg!) หรือ +EX02 Aerial",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep02-visuals/clips/ep02-s06.mp4",
+      "overlay": "canva/Gundam Assemble/EP02/overlays/ep02-overlay-s06.png",
+      "voice_text": "สรุปคำตัดสิน: ระดับเอสเทียร์ ควรมีติดทีมแทบทุกเด็คในกล่องแรก! เพื่อนๆ เอาแซ็คชาร์ไปจับคู่ตัวไหนกันอยู่ แล้วอีพีหน้าอยากให้รีวิววิดาร์หรือบาร์บาทอสก่อน เมนต์บอกไว้เลยครับ!",
+      "caption": "สรุป: S-TIER ควรมีติดทีม! เพื่อนๆ จับคู่แซ็คชาร์กับตัวไหนอยู่? EP หน้าอยากให้รีวิว Vidar หรือ Barbatos เมนต์บอกไว้เลยครับ!",
+      "transition_after": "fade"
+    }
+  ]
+}

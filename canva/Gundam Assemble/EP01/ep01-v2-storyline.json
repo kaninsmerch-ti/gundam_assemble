@@ -1,0 +1,116 @@
+{
+  "episode_code": "EP 01 · V2",
+  "episode_title": "สายต่อกันพลาเคยเป็นปะ? ลองเปิดใจให้ Gundam Assemble (Beginner V2)",
+  "hero_unit_id": "ST01-U01",
+  "target_runtime": "~43s",
+  "hook_pattern": "Relatable Gunpla Pain Point + Honest Flaws (3-Layer Hook, Zero Product Pitch in 0–3s)",
+  "scenes": [
+    {
+      "id": "S01",
+      "time": "0:00–0:05",
+      "beat": "Relatable Gunpla Pain Point (3-Layer Hook, Real MG Gunpla Only)",
+      "cast": [],
+      "prop_scene_label": "Actual 1/100 MG RX-78-2 Gunpla on Display Shelf (No Miniature)",
+      "upper_headline": "สายต่อกันพลาเคยเป็นปะ?",
+      "upper_accent": "เคยเป็นปะ?",
+      "upper_sub": "ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ",
+      "lower_tag": "GUNPLA PAIN POINT",
+      "lower_callout": "ต่อเสร็จก็วางตู้โชว์… ไม่เคยได้หยิบมาเล่นอีกเลย",
+      "vo_thai": "สายต่อกันพลาเคยเป็นปะ… ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "vo_phonetic": "สายต่อกันพลาเคยเป็นปะ ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "props": "Full-bleed 9:16 real hobby room: an actual assembled 1/100 Master Grade (MG) RX-78-2 Gundam Gunpla (~180mm tall, panel-lined) standing quietly on a glass/wood display shelf with subtle dust catching soft window light alongside other shelf-queen Gunpla. ZERO Gundam Assemble miniatures, ZERO game box, ZERO logos.",
+      "camera_plan": "Frame-0 instant hook (0ms fade): slow smooth macro dolly pan past the static 1/100 MG RX-78-2 Gunpla standing untouched on the display shelf, shallow depth of field across the dusty cabinet."
+    },
+    {
+      "id": "S02",
+      "time": "0:05–0:10",
+      "beat": "Honest Reveal (Official Bandai ST01 Box & Hex Board)",
+      "cast": [
+        { "unit_id": "ST01-U01", "role": "hero" }
+      ],
+      "upper_headline": "จนลองเปิดใจให้ Gundam Assemble",
+      "upper_accent": "Gundam Assemble",
+      "upper_sub": "บอร์ดเกมกันพลาจิ๋วจาก Bandai · กล่อง ST01",
+      "lower_tag": "THE DISCOVERY",
+      "lower_callout": "หุ่นจิ๋วสเกล ~1/360 เอาลงกระดาน 6 เหลี่ยมสู้กันได้จริง",
+      "vo_thai": "จนผมไปลองจัดกล่องนี้มาครับ — Gundam Assemble บอร์ดเกมกันพลาตัวจิ๋วจาก Bandai ที่เอาหุ่นมาลงกระดานสู้กันได้จริง",
+      "vo_phonetic": "จนผมไปลองจัดกล่องนี้มาครับ — กันดั้ม แอสเซมเบิล บอร์ดเกมกันพลาตัวจิ๋วจากบันได ที่เอาหุ่นมาลงกระดานสู้กันได้จริง",
+      "props": "Solo painted ST01-U01 RX-78-2 (~69mm on 48×42mm black hex base) placed onto official GM01 sandy-brown hex map (~54mm hexes) with official Bandai ST01 Starter Set box (matching ST01-box-cover-and-board.jpg — NEVER fake box art) angled naturally in soft background bokeh + official TO01 tokens & glossy 20mm D10 dice (no extra miniatures).",
+      "camera_plan": "Slow smooth macro push-in across GM01 hex grid onto static rigid ST01-U01 miniature as adult fingertips gently release the black hex base; subtle desk-lamp highlight glide."
+    },
+    {
+      "id": "S03",
+      "time": "0:10–0:18",
+      "beat": "Honest Flaws (ติเพื่อให้อวยเนียน)",
+      "cast": [
+        { "unit_id": "ST01-U01", "role": "hero" }
+      ],
+      "upper_headline": "บอกกันตรงๆ ตอนแรกก็ลังเล",
+      "upper_accent": "ตอนแรกก็ลังเล",
+      "upper_sub": "หุ่นจิ๋ว ~5 ซม. · ฉากกระดาษ · พลาสติกเทา",
+      "lower_tag": "HONEST FLAWS",
+      "lower_callout": "1. หุ่นจิ๋ว ~5 ซม.  2. ฉากกระดาษ  3. พลาสติกเทาต้องตัดเส้นเอง",
+      "vo_thai": "เอาจริงตอนแรกก็แอบลังเลนะ หุ่นมันจิ๋วประมาณ 5 ซม. ฉากในกล่องก็เป็นกระดาษ แถมแกะมาเป็นพลาสติกสีเทา ต้องมาตัดเส้นหรือทำสีเอง",
+      "vo_phonetic": "เอาจริงตอนแรกก็แอบลังเลนะ หุ่นมันจิ๋วประมาณห้าเซน ฉากในกล่องก็เป็นกระดาษ แถมแกะมาเป็นพลาสติกสีเทา ต้องมาตัดเส้นหรือทำสีเอง",
+      "props": "Green hobby cutting mat macro: unpainted matte-grey plastic ST01-U01 RX-78-2 (exact ST01-U01 leaping Beam Saber sculpt ~69mm tall on 48×42mm black hex base, unpainted grey like ST01-group-unpainted.jpg) sitting beside a Thai 10-Baht coin (26mm diameter — ~38% of mini height), folded cardboard hex terrain tile, and hobby nippers + grey sprue runner.",
+      "camera_plan": "Gentle horizontal 15-degree macro pan left-to-right from unpainted grey rigid ST01-U01 past the 26mm 10-Baht coin and cardboard terrain; zero limb movement."
+    },
+    {
+      "id": "S04",
+      "time": "0:18–0:26",
+      "beat": "The Turn + Easy Hex & D10 Gameplay (RX-78-2 vs Char's Zaku II)",
+      "cast": [
+        { "unit_id": "ST01-U01", "role": "hero" },
+        { "unit_id": "ST01-U04", "role": "rival", "keywords": ["แซ็คชาร์", "char's zaku", "zaku"] }
+      ],
+      "upper_headline": "แต่พอลองไปเล่น… มันส์กว่าที่คิด!",
+      "upper_accent": "มันส์กว่าที่คิด!",
+      "upper_sub": "เหมือน Warhammer ย่อส่วน แต่ไม่ต้องวัดตลับเมตร",
+      "lower_tag": "EASY HEX + D10",
+      "lower_callout": "เดินตามช่อง 6 เหลี่ยม + ทอยเต๋า D10 สู้กันได้เลย (4+ ติดฮิต!)",
+      "vo_thai": "แต่พอลองไปเล่น เอา RX-78-2 มาดวลกับ Char's Zaku II จริงๆ เออ… มันส์กว่าที่คิดเยอะ! ฟีลเหมือน Warhammer ย่อส่วน แต่ไม่ต้องวัดตลับเมตร เดินตามช่องหกเหลี่ยม แล้วทอยเต๋า D10 สู้กันเลย",
+      "vo_phonetic": "แต่พอลองไปเล่น เอาอาร์เอ็กซ์เจ็ดแปดมาดวลกับแซ็คชาร์จริงๆ เออ มันส์กว่าที่คิดเยอะ! ฟีลเหมือนวอร์แฮมเมอร์ย่อส่วน แต่ไม่ต้องวัดตลับเมตร เดินตามช่องหกเหลี่ยม แล้วทอยเต๋าดีสิบสู้กันเลย",
+      "props": "Overhead tabletop angle on GM01 Ground Area hex map with TE01 rocky terrain: painted ST01-U01 RX-78-2 (~69mm leaping Beam Saber) facing painted ST01-U04 Char's Zaku II (~65mm on vertical flight peg with Zaku Bazooka — nearly equal height). Adult fingertips (~17mm) pinch Char's Zaku II's 48×42mm black hex base to slide it rigidly like a chess piece while two glossy 20mm amber/red D10 dice (NEVER D6/D20) roll onto the mat.",
+      "camera_plan": "Crisp overhead follow: adult hand slides rigid static Char's Zaku II by its hex base across two hexes while glossy 20mm D10 dice tumble onto GM01 mat (pair with dice-clatter Micro-SFX + SubClimax on 'มันส์กว่าที่คิดเยอะ!')."
+    },
+    {
+      "id": "S05",
+      "time": "0:26–0:35",
+      "beat": "Thai Baht Value & Full 6-Unit ST01 Scale Showcase",
+      "cast": [
+        { "unit_id": "ST01-U01", "role": "hero" },
+        { "unit_id": "ST01-U02", "role": "teammate", "keywords": ["wing zero", "วิงซีโร่"] },
+        { "unit_id": "ST01-U03", "role": "teammate", "keywords": ["barbatos", "บาร์บาทอส"] },
+        { "unit_id": "ST01-U04", "role": "rival", "keywords": ["char's zaku", "แซ็คชาร์", "zaku"] },
+        { "unit_id": "ST01-U05", "role": "rival", "keywords": ["epyon", "เอเปี้ยน"] },
+        { "unit_id": "ST01-U06", "role": "rival", "keywords": ["vidar", "วิดาร์"] }
+      ],
+      "upper_headline": "งบพันต้นๆ ได้ครบ 6 หุ่น เล่น 2 คน!",
+      "upper_accent": "งบพันต้นๆ",
+      "upper_sub": "กล่องเดียว Starter Set 01 (ST01) ครบพร้อมเล่น",
+      "lower_tag": "ST01 LINEUP · 3v3",
+      "lower_callout": "RX-78-2 · Wing Zero · Barbatos vs Char's Zaku II · Epyon · Vidar",
+      "vo_thai": "แถมงบแค่พันต้นๆ กล่อง ST01 ได้หุ่นครบ 6 ตัว ทั้ง RX-78-2, Wing Zero, Barbatos ยัน Char's Zaku II, Epyon แล้วก็ Vidar เล่นได้ 2 คนครบเลย",
+      "vo_phonetic": "แถมงบแค่พันต้นๆ กล่องเอสทีศูนย์หนึ่งได้หุ่นครบหกตัว ทั้งอาร์เอ็กซ์เจ็ดแปด วิงซีโร่ บาร์บาทอส ยันแซ็คชาร์ เอเปี้ยน แล้วก็วิดาร์ เล่นได้สองคนครบเลย",
+      "props": "Wide 3v3 squad showcase on GM01 hex map + glossy 20mm D10 dice + fanned 63×88mm Tactics cards. STRICT BANDAI HEIGHT SPREAD (each on its own 48×42mm black hex base): Left team = Wing Zero EW (~67mm tall, wide 77mm wingspan on peg), RX-78-2 (~69mm leaping Beam Saber), Barbatos Lupus Rex (~79mm low crouch + high Tail Blade, NO mace). Right team = Char's Zaku II (~65mm flight peg Bazooka), Gundam Vidar (~93mm tall high flight peg + raised Handgun), Gundam Epyon EW (~111mm towering vertical green Beam Sword — ~1.7× taller than Zaku!).",
+      "camera_plan": "Steady slow crane-down & pull-back revealing all 6 rigid painted ST01 miniatures facing off 3v3 across the hex mat with true Bandai height hierarchy (pair with SubClimax on 'งบแค่พันต้นๆ!')."
+    },
+    {
+      "id": "S06",
+      "time": "0:35–0:43",
+      "beat": "Soft Friend Close & Single Beginner Q&A CTA",
+      "cast": [
+        { "unit_id": "ST01-U01", "role": "hero" }
+      ],
+      "upper_headline": "สายต่อหุ่นเริ่มอันนี้ง่ายสุดละ!",
+      "upper_accent": "เริ่มอันนี้ง่ายสุดละ!",
+      "upper_sub": "อยากรู้เรื่องไหน เมนต์ถามไว้ได้เลย",
+      "lower_tag": "ASK ANYTHING",
+      "lower_callout": "เล่นยากไหม · ไม่ทำสีเล่นได้เปล่า · กล่องไหนแท้? เมนต์ไว้ เดี๋ยวทำคลิปตอบ!",
+      "vo_thai": "ใครสายต่อหุ่นแต่อยากลองเอาหุ่นมาสู้กันจริงๆ ผมว่าอันนี้เริ่มง่ายสุดละ — เล่นยากไหม หรือไม่ทำสีเล่นได้หรือเปล่า เมนต์ถามไว้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "vo_phonetic": "ใครสายต่อหุ่นแต่อยากลองเอาหุ่นมาสู้กันจริงๆ ผมว่าอันนี้เริ่มง่ายสุดละ — เล่นยากไหม หรือไม่ทำสีเล่นได้หรือเปล่า เมนต์ถามไว้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "props": "Dramatic warm hobby-desk hero portrait: solo painted ST01-U01 RX-78-2 (~69mm on 48×42mm black hex base) dead-center on dark GM01/GM02 hex mat with glossy 20mm D10 dice & soft warm bokeh background (no other miniatures, zero raw emojis).",
+      "camera_plan": "Slow smooth macro push-in onto rigid solo ST01-U01 RX-78-2; clean hard cut 0.25s after final spoken word."
+    }
+  ]
+}
