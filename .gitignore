@@ -5,6 +5,10 @@ desktop.ini
 *.tmp
 *.bak
 
+# Python bytecode
+__pycache__/
+*.pyc
+
 # Large raw video footage / CapCut exports (keep repo lightweight!)
 *.mp4
 *.mov

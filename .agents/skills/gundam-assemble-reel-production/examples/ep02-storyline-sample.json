@@ -1,0 +1,113 @@
+{
+  "episode_code": "EP 02",
+  "episode_title": "ST01-U04 Char's Zaku II — Unit Review (Clean Solo-Focus Revision)",
+  "hero_unit_id": "ST01-U04",
+  "target_runtime": "~45s",
+  "hook_pattern": "Pattern #1 · Hype vs. Reality",
+  "scenes": [
+    {
+      "id": "S01",
+      "time": "0:00–0:04",
+      "beat": "SEO Verdict Hook",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero" }
+      ],
+      "upper_headline": "Char's Zaku II เก่งจริง หรือตัวบาง?!",
+      "upper_accent": "เก่งจริง",
+      "upper_sub": "Gundam Assemble · ST01-U04",
+      "lower_tag": "45 SEC REVIEW",
+      "lower_callout": "HP 12 · 7 VP · Start TL 2 — สรุปคอมโบและการ์ดในกล่องแรก",
+      "vo_thai": "Char's Zaku II ใน Gundam Assemble เก่งสมคำลือ หรือแค่ตัวบางหลอกดาว? สรุปจบใน 45 วิ!",
+      "vo_phonetic": "แซ็คทูของชาร์ ในกันดั้ม แอสเซมเบิล เก่งสมคำลือ หรือแค่ตัวบางหลอกดาว? สรุปจบในสี่สิบห้าวิ!",
+      "props": "Solo ST01-U04 Char's Zaku II (65mm) on 48×42mm black hex base over GM01 ground hex mat + TE01 rocky terrain cover (no other miniatures)",
+      "camera_plan": "Slow low-angle macro dolly push-in past TE01 rock ridge onto static solo Char's Zaku II; warm desk-lamp rim light."
+    },
+    {
+      "id": "S02",
+      "time": "0:04–0:15",
+      "beat": "Identity & The Flex (Char Kick)",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero" }
+      ],
+      "upper_headline": "THE CHAR KICK เร็วกว่า 3 เท่า!",
+      "upper_accent": "THE CHAR KICK",
+      "upper_sub": "Dash +1 ช่อง · ยิงบาซูก้าแล้วพุ่งซ้ำ",
+      "lower_tag": "COMBO FLOW",
+      "lower_callout": "Checkmate ลบอัปเกรด -> Bazooka 7 เต๋า -> ฟรี Dash + Char Kick +1 Dmg",
+      "vo_thai": "ตัวนี้ค่าแต้มแค่ 7 VP เริ่ม Timeline 2 เป็นสายป่วนที่เร็วกว่าชาวบ้าน 3 เท่า แดชไกลขึ้น 1 ช่อง — กด Checkmate ลบอัปเกรดศัตรู ยิงบาซูก้า 7 เต๋า พอยิงโดนได้แดชฟรี Timeline 0 พุ่งเตะ Char Kick แถมอีก 1 ดาเมจ!",
+      "vo_phonetic": "ตัวนี้ค่าแต้มแค่เจ็ดวีพี เริ่มไทม์ไลน์สอง เป็นสายป่วนที่เร็วกว่าชาวบ้านสามเท่า แดชไกลขึ้นหนึ่งช่อง — คอมโบทีเด็ดคือกดเช็คเมตลบอัปเกรดศัตรู แล้วยิงบาซูก้าเจ็ดเต๋า พอยิงโดนปุ๊บได้แดชฟรีไทม์ไลน์ศูนย์ พุ่งเข้าไปเตะชาร์คิกแถมฟรีอีกหนึ่งดาเมจ!",
+      "props": "Solo ST01-U04 Char's Zaku II + adult hobbyist fingers (~17mm width) pinching black hex base + 2 glossy 20mm red/amber D10 dice (no extra miniatures)",
+      "camera_plan": "Overhead-angled tabletop follow: hand slides intact rigid Char's Zaku II hex base across 3 hex tiles while 2 D10 dice roll onto mat."
+    },
+    {
+      "id": "S03",
+      "time": "0:15–0:23",
+      "beat": "Pros vs. Cons Balance",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero" }
+      ],
+      "upper_headline": "ข้อดี vs ข้อควรระวัง ตรงๆ",
+      "upper_accent": "ข้อดี",
+      "upper_sub": "คุ้มแค่ไหนในทีม 3 ตัว (ST01)?",
+      "lower_tag": "PROS / CONS",
+      "lower_callout": "ข้อดี: คุ้ม 7 VP · ลบอัปเกรด + แปะ Fracture | ระวัง: HP 12 บาง + ใช้ 1E",
+      "vo_thai": "ชั่งน้ำหนักตรงๆ — ข้อดีคือถูกแค่ 7 VP ป่วนได้ทุกทีม ทั้งลบอัปเกรดทั้งแปะ Fracture ให้เพื่อนปิดเกม! แต่ข้อควรระวังคือเลือดแค่ 12 บางมาก ห้ามพุ่งเดี่ยวกลางวง และ Checkmate ต้องเก็บ 1 Energy ไว้ก่อนครับ",
+      "vo_phonetic": "ชั่งน้ำหนักตรงๆ — ข้อดีคือถูกแค่เจ็ดวีพี ป่วนได้ทุกทีม ทั้งลบอัปเกรดทั้งแปะแฟร็กเจอร์ให้เพื่อนปิดเกม! แต่ข้อควรระวังคือเลือดแค่สิบสองบางมาก ห้ามพุ่งเดี่ยวเข้าไปกลางวง และสกิลเช็คเมตต้องเก็บหนึ่งเอ็นเนอร์จี้ไว้ก่อนครับ",
+      "props": "Solo ST01-U04 Char's Zaku II macro + TO01 yellow lightning Energy & orange Damage tokens + 20mm amber D10 die + 44mm paint jar blurred behind",
+      "camera_plan": "Slow 15-degree macro arc around static Char's Zaku II and TO01 acrylic tokens."
+    },
+    {
+      "id": "S04",
+      "time": "0:23–0:32",
+      "beat": "Must-Have Tactics Cards (ST01)",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero" }
+      ],
+      "upper_headline": "Tactics Cards คู่ใจใน ST01",
+      "upper_accent": "Tactics Cards",
+      "upper_sub": "เล่นจบในกล่องเริ่มต้น ไม่ต้องเปิดเสริม",
+      "lower_tag": "ST01 CARDS",
+      "lower_callout": "ST01-T10 Crimson Execution · T08 Breaking Blow · T07 Thrust Boosters",
+      "vo_thai": "การ์ดแทคติกที่ขาดไม่ได้ในกล่อง ST01: ใบแรกการ์ดประจำตัว Crimson Execution ได้แดชฟรีแถมฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เลย! คู่กับ Breaking Blow ช่วยลบอัปเกรด กับ Thrust Boosters เพิ่มสปีดครับ",
+      "vo_phonetic": "การ์ดแทคติกที่ขาดไม่ได้ในกล่องเอสทีศูนย์หนึ่ง: ใบแรกการ์ดประจำตัว คริมสันเอ็กซ์คิวชัน ได้แดชฟรีแถมฟันฮีตฮอว์กแปะแฟร็กเจอร์ที่ไทม์ไลน์ศูนย์เลย! คู่กับการ์ดกลาง เบรกกิ้งโบลว์ ช่วยลบอัปเกรด กับ ทรัสต์บูสเตอร์ เพิ่มสปีดครับ",
+      "props": "Solo ST01-U04 Char's Zaku II beside 3 fanned crimson/gold sleeved 63×88mm Tactics cards + TO01 tokens on GM02 space hex mat",
+      "camera_plan": "Slow top-down push-in toward fanned Tactics cards with static Char's Zaku II anchored cleanly on upper-left hex."
+    },
+    {
+      "id": "S05",
+      "time": "0:32–0:40",
+      "beat": "3-Unit Team Comp (ST01)",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero", "keywords": ["แซ็คชาร์", "ชาร์", "zaku"] },
+        { "unit_id": "ST01-U06", "role": "teammate", "keywords": ["วิดาร์", "vidar"] },
+        { "unit_id": "ST01-U01", "role": "teammate", "keywords": ["อาร์เอ็กซ์", "rx-78", "เจ็ดแปด"] }
+      ],
+      "upper_headline": "สูตรจัดทีม 3 ตัว จบใน ST01",
+      "upper_accent": "3 ตัว",
+      "upper_sub": "22 VP ครบเครื่อง: เปิดเกม + ปิดเกม + ยึดจุด",
+      "lower_tag": "TEAM COMP",
+      "lower_callout": "Zaku II (7) + Vidar (7) + RX-78-2 (8) · อัปเกรด: +DX01 Zeong / +EX02 Aerial",
+      "vo_thai": "สูตรจัดทีม 3 ตัวจบในกล่อง ST01: ใส่แซ็คชาร์คู่กับ Gundam Vidar และ RX-78-2 ชาร์วิ่งเปิดแปะ Fracture ให้วิดาร์ฟัน 8 เต๋าปิดเกม! ถ้าอัปเกรดกล่องเสริม จับคู่ Zeong จาก DX01 ชาร์คิกแรงขึ้นเป็น 2 ดาเมจ หรือคู่ทีม EX02 Aerial ก็ติดเมต้าเลย!",
+      "vo_phonetic": "สูตรจัดทีมสามตัวจบในกล่องเอสทีศูนย์หนึ่ง: ใส่แซ็คชาร์คู่กับกันดั้มวิดาร์และอาร์เอ็กซ์เจ็ดแปด ชาร์วิ่งเปิดแปะแฟร็กเจอร์ให้วิดาร์มาฟันแปดเต๋าปิดเกม! ถ้าอัปเกรดกล่องเสริม จับคู่ซิอองก์จากดีเอ็กซ์ศูนย์หนึ่ง ชาร์คิกจะแรงขึ้นเป็นสองดาเมจ หรือคู่ทีมอีเอ็กซ์ศูนย์สองแอเรียลก็ติดเมต้าเลย!",
+      "props": "Exact 3-unit ST01 triangle on dark hex mat: Char's Zaku II (65mm) front-left, RX-78-2 (69mm) center-back, Gundam Vidar (93mm) front-right + TE01 terrain behind",
+      "camera_plan": "Steady straight-in center push-in with shallow rack focus from foreground D10 dice onto the exact 3 static miniatures (no pan)."
+    },
+    {
+      "id": "S06",
+      "time": "0:40–0:46",
+      "beat": "Verdict Stamp & Next-EP CTA",
+      "cast": [
+        { "unit_id": "ST01-U04", "role": "hero" }
+      ],
+      "upper_headline": "คำตัดสิน: S-TIER กล่องแรก!",
+      "upper_accent": "S-TIER",
+      "upper_sub": "ต้องมีติดแทบทุกเด็คใน ST01",
+      "lower_tag": "VERDICT · VOTE",
+      "lower_callout": "EP หน้าอยากดู Vidar หรือ Barbatos? เมนต์บอกได้เลย!",
+      "vo_thai": "สรุปคำตัดสิน: ระดับ S-Tier ควรมีติดทีมแทบทุกเด็คในกล่องแรก! เพื่อนๆ เอาแซ็คชาร์ไปจับคู่ตัวไหนกันอยู่ แล้ว EP หน้าอยากให้รีวิว Vidar หรือ Barbatos ก่อน เมนต์บอกไว้เลยครับ!",
+      "vo_phonetic": "สรุปคำตัดสิน: ระดับเอสเทียร์ ควรมีติดทีมแทบทุกเด็คในกล่องแรก! เพื่อนๆ เอาแซ็คชาร์ไปจับคู่ตัวไหนกันอยู่ แล้วอีพีหน้าอยากให้รีวิววิดาร์หรือบาร์บาทอสก่อน เมนต์บอกไว้เลยครับ!",
+      "props": "Solo ST01-U04 Char's Zaku II dead-center hero portrait on dark matte hex mat with warm crimson-gold bokeh rim light (no distracting background units)",
+      "camera_plan": "Slow smooth crane-up & gentle macro push-in onto static solo Char's Zaku II as golden rim light sweeps armor edges."
+    }
+  ]
+}

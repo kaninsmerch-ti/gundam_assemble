@@ -1,0 +1,63 @@
+{
+  "voice": "th-TH-NiwatNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "fps": 30,
+  "xfade_duration": 0.22,
+  "gap_between": 0.16,
+  "tail_pad": 0.25,
+  "bgm_volume": 0.22,
+  "audio_dir": "assets/audio/ep01_scenes",
+  "output_mp4": "canva/Gundam Assemble/EP01/EP01-Gundam-Assemble-POLISHED-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP01/EP01-Gundam-Assemble-POLISHED-FINAL.srt",
+  "scenes": [
+    {
+      "id": "ep01-s01",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-01-hook.png",
+      "voice_text": "สายต่อกันพลาเคยเป็นปะ ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "caption": "สายต่อกันพลาเคยเป็นปะ… ต่อเสร็จสวยๆ สุดท้ายก็ตั้งตู้ฝุ่นเกาะ ไม่ได้จับอีกเลย",
+      "motion": "zoom_in_slow",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "ep01-s02",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-02-reveal.png",
+      "voice_text": "จนผมไปลองจัดกล่องนี้มา กันดั้ม แอสเซมเบิล บอร์ดเกมกันพลาตัวจิ๋วห้าเซนจากบันได",
+      "caption": "จนผมไปลองจัดกล่องนี้มา… Gundam Assemble บอร์ดเกมกันพลาจิ๋ว 5 ซม. จาก Bandai",
+      "motion": "zoom_out_slow",
+      "transition_after": "fade"
+    },
+    {
+      "id": "ep01-s03",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-03-honest-flaws.png",
+      "voice_text": "เอาจริงตอนแรกก็แอบลังเลนะ หุ่นมันจิ๋วแค่ห้าเซน ฉากในกล่องก็เป็นกระดาษ แถมเปิดมาเป็นพลาสติกสีเทา ต้องมาตัดเส้นหรือทำสีเอง",
+      "caption": "เอาจริงตอนแรกก็แอบลังเลนะ หุ่นมันจิ๋วแค่ 5 ซม. ฉากในกล่องก็เป็นกระดาษ แถมเปิดมาเป็นพลาสติกสีเทา ต้องมาตัดเส้นหรือทำสีเอง",
+      "motion": "zoom_in_gentle",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "ep01-s04",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-04-the-turn.png",
+      "voice_text": "แต่พอได้ลองตั้งกระดานเล่นกับเพื่อนจริงๆ เออ มันส์กว่าที่คิดเยอะ!",
+      "caption": "แต่พอได้ลองตั้งกระดานเล่นกับเพื่อนจริงๆ เออ… มันส์กว่าที่คิดเยอะ!",
+      "motion": "zoom_in_punch",
+      "transition_after": "fade"
+    },
+    {
+      "id": "ep01-s05",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-05-value-rules.png",
+      "voice_text": "ฟีลเหมือนเอา วอร์แฮมเมอร์ มาย่อส่วนเป็นกันดั้ม แต่เล่นง่ายกว่ามาก ไม่ต้องวัดตลับเมตร เดินตามช่องหกเหลี่ยม แล้วทอยเต๋าดีสิบสู้กันเลย แถมงบแค่พันต้นๆ กล่องเดียวได้หุ่นหกตัว เล่นได้สองคนครบ",
+      "caption": "ฟีลเหมือนเอา Warhammer มาย่อส่วนเป็นกันดั้ม แต่เล่นง่ายกว่ามาก ไม่ต้องวัดตลับเมตร เดินตามช่องหกเหลี่ยม แล้วทอยเต๋า D10 สู้กันเลย แถมงบแค่พันต้นๆ กล่องเดียวได้หุ่น 6 ตัว เล่นได้ 2 คนครบ",
+      "motion": "zoom_out_slow",
+      "transition_after": "fade"
+    },
+    {
+      "id": "ep01-s06",
+      "png": "canva/Gundam Assemble/EP01/EP01-scene-06-soft-cta.png",
+      "voice_text": "ใครสายต่อหุ่นแต่อยากลองเอาหุ่นมาสู้กันจริงๆ ผมว่าอันนี้เริ่มง่ายสุดละ เล่นยากไหม หรือไม่ทำสีเล่นได้หรือเปล่า เมนต์ถามไว้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "caption": "ใครสายต่อหุ่นแต่อยากลองเอาหุ่นมาสู้กันจริงๆ ผมว่าอันนี้เริ่มง่ายสุดละ เล่นยากไหม หรือไม่ทำสีเล่นได้หรือเปล่า เมนต์ถามไว้เลย เดี๋ยวทำคลิปตอบให้ครับ",
+      "motion": "zoom_in_calm",
+      "transition_after": "fade"
+    }
+  ]
+}

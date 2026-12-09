@@ -1,0 +1,470 @@
+{
+  "episode": "EP 02 V3",
+  "title": "ST01-U04 Char's Zaku II — หยุดเล่นผิดวิธี! (V3 Soft Typewriter)",
+  "voice": "th-TH-NiwatNeural",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.14,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep02_v2_scenes/invideo_ready",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP02/EP02-V3-Gundam-Assemble-POLISHED-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP02/EP02-V3-Gundam-Assemble-POLISHED-FINAL.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubBox",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "assets/ep02-visuals/keyframes/ep02-s01-solo-zaku.jpg",
+      "motion": "zoom_in_slow",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.0,
+          "anim": "frame0",
+          "chunks": [
+            "ถ้าเอา Char's Zaku II",
+            "\\Nใน Gundam Assemble ",
+            "วิ่งชนกลางวง"
+          ],
+          "ass_text": "ถ้าเอา Char's Zaku II\\Nใน Gundam Assemble วิ่งชนกลางวง",
+          "text": "ถ้าเอา Char's Zaku II ใน Gundam Assemble วิ่งชนกลางวง"
+        },
+        {
+          "start": 3.0,
+          "end": 4.35,
+          "anim": "pop",
+          "chunks": [
+            "แล้วแตก",
+            "ตั้งแต่",
+            "เทิร์นแรก"
+          ],
+          "ass_text": "แล้วแตกตั้งแต่เทิร์นแรก",
+          "text": "แล้วแตกตั้งแต่เทิร์นแรก"
+        },
+        {
+          "start": 4.35,
+          "end": 6.45,
+          "anim": "pop",
+          "chunks": [
+            "คุณกำลังเล่น",
+            "ตัว 7 VP",
+            "\\Nที่เก่งสุด"
+          ],
+          "ass_text": "คุณกำลังเล่นตัว 7 VP\\Nที่เก่งสุด",
+          "text": "คุณกำลังเล่นตัว 7 VP ที่เก่งสุด"
+        },
+        {
+          "start": 6.45,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ในกล่อง ST01 ",
+            "ผิดวิธีอยู่!"
+          ],
+          "ass_text": "ในกล่อง ST01 ผิดวิธีอยู่!",
+          "text": "ในกล่อง ST01 ผิดวิธีอยู่!"
+        }
+      ],
+      "caption": "ถ้าคุณเอา Char's Zaku II ใน Gundam Assemble วิ่งชนกลางวงแล้วแตกตั้งแต่เทิร์นแรก — คุณกำลังเล่นตัว 7 VP ที่เก่งสุดในกล่อง ST01 ผิดวิธีอยู่!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep02-visuals/clips/ep02-s03.mp4",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "display_mode": "soft_typewriter",
+          "style": "SubBox",
+          "anim": "slide_up",
+          "chunks": [
+            "ตัวนี้เลือดแค่ 12",
+            "\\Nไม่ใช่ตัวแทงค์ครับ"
+          ],
+          "ass_text": "ตัวนี้เลือดแค่ 12\\Nไม่ใช่ตัวแทงค์ครับ",
+          "text": "ตัวนี้เลือดแค่ 12 ไม่ใช่ตัวแทงค์ครับ"
+        },
+        {
+          "start": 2.0,
+          "end": 4.65,
+          "display_mode": "soft_typewriter",
+          "style": "SubBox",
+          "anim": "slide_up",
+          "chunks": [
+            "หน้าที่จริงคืออ้อมข้าง",
+            "\\Nเก็บ 1 Energy ",
+            "กด Checkmate"
+          ],
+          "ass_text": "หน้าที่จริงคืออ้อมข้าง\\Nเก็บ 1 Energy กด Checkmate",
+          "text": "หน้าที่จริงคืออ้อมข้าง เก็บ 1 Energy กด Checkmate"
+        },
+        {
+          "start": 4.65,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubBox",
+          "anim": "slide_up",
+          "chunks": [
+            "ได้แม่น +2 ",
+            "ลบอัปเกรด",
+            "\\Nก่อนจะชิ่งหนี!"
+          ],
+          "ass_text": "ได้แม่น +2 ลบอัปเกรด\\Nก่อนจะชิ่งหนี!",
+          "text": "ได้แม่น +2 ลบอัปเกรด ก่อนจะชิ่งหนี!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "ตัวนี้เลือดแค่ 12 ไม่ใช่ตัวแทงค์ครับ — หน้าที่จริงคืออ้อมข้าง เก็บ 1 Energy กด Checkmate ได้แม่น +2 แถมลบอัปเกรดศัตรูทิ้ง ก่อนจะชิ่งหนี!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep02-visuals/clips/ep02-s02.mp4",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.8,
+          "anim": "pop",
+          "chunks": [
+            "เปิด Checkmate ",
+            "ยิง Bazooka",
+            "\\N7 เต๋า ",
+            "ติดคริแรงขึ้น +2"
+          ],
+          "ass_text": "เปิด Checkmate ยิง Bazooka\\N7 เต๋า ติดคริแรงขึ้น +2",
+          "text": "เปิด Checkmate ยิง Bazooka 7 เต๋า ติดคริแรงขึ้น +2"
+        },
+        {
+          "start": 3.8,
+          "end": 5.65,
+          "anim": "pop",
+          "chunks": [
+            "พอยิงเข้า",
+            "ได้ฟรี Dash",
+            "\\Nที่ Timeline 0"
+          ],
+          "ass_text": "พอยิงเข้าได้ฟรี Dash\\Nที่ Timeline 0",
+          "text": "พอยิงเข้าได้ฟรี Dash ที่ Timeline 0"
+        },
+        {
+          "start": 5.65,
+          "end": 7.3,
+          "anim": "pop",
+          "chunks": [
+            "แถมแดชไกลขึ้น",
+            "\\Nอีก +1 ช่อง"
+          ],
+          "ass_text": "แถมแดชไกลขึ้น\\Nอีก +1 ช่อง",
+          "text": "แถมแดชไกลขึ้นอีก +1 ช่อง"
+        },
+        {
+          "start": 7.3,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "พุ่งเข้าประชิด",
+            "แล้วแถม",
+            "\\NChar Kick ",
+            "ฟรี +1 ดาเมจ!"
+          ],
+          "ass_text": "พุ่งเข้าประชิดแล้วแถม\\NChar Kick ฟรี +1 ดาเมจ!",
+          "text": "พุ่งเข้าประชิดแล้วแถม Char Kick ฟรี +1 ดาเมจ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "พอเปิด Checkmate ปุ๊บ ยิง Zaku Bazooka 7 เต๋า ติดคริแรงขึ้น +2 พอยิงเข้าได้แดชฟรีที่ Timeline 0 แถมแดชไกลขึ้นอีก 1 ช่อง — พุ่งเข้าประชิดแล้วแถม Char Kick ฟรีอีก 1 ดาเมจ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep02-visuals/clips/ep02-s04.mp4",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": true,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s04-a.png",
+          "start": 0.0,
+          "end": 7.35
+        },
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s04-b.png",
+          "start": 7.35,
+          "end": 9.35
+        },
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s04-c.png",
+          "start": 9.35,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.4,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "อยากป่วนหนักขึ้น",
+            "ในกล่องแรก",
+            "\\Nหยิบ 3 ใบนี้เลย!"
+          ],
+          "ass_text": "อยากป่วนหนักขึ้นในกล่องแรก\\Nหยิบ 3 ใบนี้เลย!",
+          "text": "อยากป่วนหนักขึ้นในกล่องแรก หยิบ 3 ใบนี้เลย!"
+        },
+        {
+          "start": 2.4,
+          "end": 5.85,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Crimson Execution: ",
+            "ฟรี Dash",
+            "\\Nฟัน Heat Hawk ",
+            "แปะ Fracture TL 0"
+          ],
+          "ass_text": "Crimson Execution: ฟรี Dash\\Nฟัน Heat Hawk แปะ Fracture TL 0",
+          "text": "Crimson Execution: ฟรี Dash ฟัน Heat Hawk แปะ Fracture TL 0"
+        },
+        {
+          "start": 5.85,
+          "end": 7.35,
+          "display_mode": "soft_typewriter",
+          "style": "SubClimax",
+          "anim": "climax",
+          "chunks": [
+            "เตะ Char Kick",
+            "\\Nเบิ้ลได้อีกรอบ!"
+          ],
+          "ass_text": "เตะ Char Kick\\Nเบิ้ลได้อีกรอบ!",
+          "text": "เตะ Char Kick เบิ้ลได้อีกรอบ!"
+        },
+        {
+          "start": 7.35,
+          "end": 9.35,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "เสริมด้วย ",
+            "Breaking Blow",
+            "\\Nบวก 2 เต๋า",
+            "ลบอัปเกรด"
+          ],
+          "ass_text": "เสริมด้วย Breaking Blow\\Nบวก 2 เต๋าลบอัปเกรด",
+          "text": "เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด"
+        },
+        {
+          "start": 9.35,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "กับ Thrust Boosters",
+            "\\Nเติมสปีดครับ"
+          ],
+          "ass_text": "กับ Thrust Boosters\\Nเติมสปีดครับ",
+          "text": "กับ Thrust Boosters เติมสปีดครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 7.35,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 9.35,
+          "volume": 0.18
+        }
+      ],
+      "caption": "อยากป่วนหนักขึ้นในกล่องแรก หยิบ 3 ใบนี้เลย: Crimson Execution ให้แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep02-visuals/clips/ep02-s05.mp4",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.75,
+          "anim": "pop",
+          "chunks": [
+            "จัดทีม 22 VP",
+            "\\Nจบในกล่อง ST01"
+          ],
+          "ass_text": "จัดทีม 22 VP\\Nจบในกล่อง ST01",
+          "text": "จัดทีม 22 VP จบในกล่อง ST01"
+        },
+        {
+          "start": 2.75,
+          "end": 5.25,
+          "anim": "pop",
+          "chunks": [
+            "ให้ Char's Zaku II ",
+            "ลบอัปเกรด",
+            "\\Nแปะ Fracture ",
+            "เปิดทาง"
+          ],
+          "ass_text": "ให้ Char's Zaku II ลบอัปเกรด\\Nแปะ Fracture เปิดทาง",
+          "text": "ให้ Char's Zaku II ลบอัปเกรด แปะ Fracture เปิดทาง"
+        },
+        {
+          "start": 5.25,
+          "end": 9.1,
+          "anim": "pop",
+          "chunks": [
+            "ให้ Gundam Vidar ",
+            "ฟันปิดเกม",
+            "\\Nและ RX-78-2 ",
+            "ยืนคุมจุด"
+          ],
+          "ass_text": "ให้ Gundam Vidar ฟันปิดเกม\\Nและ RX-78-2 ยืนคุมจุด",
+          "text": "ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุด"
+        },
+        {
+          "start": 9.1,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ถ้ามีกล่องเสริม DX01",
+            "\\Nจับคู่ Zeong ",
+            "ยิ่งโหด!"
+          ],
+          "ass_text": "ถ้ามีกล่องเสริม DX01\\Nจับคู่ Zeong ยิ่งโหด!",
+          "text": "ถ้ามีกล่องเสริม DX01 จับคู่ Zeong ยิ่งโหด!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.14
+        }
+      ],
+      "caption": "จัดทีม 22 VP จบใน ST01: ให้ Char's Zaku II วิ่งลบอัปเกรดแล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar พุ่งเข้ามาฟันปิดเกม และให้ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01 จับคู่ Zeong ยิ่งโหด!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep02-visuals/clips/ep02-s06.mp4",
+      "audio_file": "assets/audio/ep02_v2_scenes/invideo_ready/v2_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v2_top/ep02-v2-top-s06.png",
+      "overlay_mode": "climax_pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.45,
+          "style": "SubBox",
+          "display_mode": "soft_typewriter",
+          "anim": "blur_snap",
+          "chunks": [
+            "สรุปเลย: ",
+            "เลือด 12 ไม่ใช่จุดอ่อน",
+            "\\Nถ้าลบอัปเกรด",
+            "แล้วชิ่ง"
+          ],
+          "ass_text": "สรุปเลย: เลือด 12 ไม่ใช่จุดอ่อน\\Nถ้าลบอัปเกรดแล้วชิ่ง",
+          "text": "สรุปเลย: เลือด 12 ไม่ใช่จุดอ่อน ถ้าเล่นแบบลบอัปเกรดแล้วชิ่ง"
+        },
+        {
+          "start": 3.45,
+          "end": 5.85,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&}",
+            "คุ้มสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&} คุ้มสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}",
+          "text": "ตัวนี้คือระดับ S-TIER ที่คุ้มที่สุดใน 7 VP!"
+        },
+        {
+          "start": 5.85,
+          "end": 8.85,
+          "style": "SubBox",
+          "display_mode": "soft_typewriter",
+          "anim": "blur_snap",
+          "chunks": [
+            "เซฟคลิปนี้",
+            "ไว้เปิดดู",
+            "\\Nก่อนลงสนาม ",
+            "ST01 ตาหน้า"
+          ],
+          "ass_text": "เซฟคลิปนี้ไว้เปิดดู\\Nก่อนลงสนาม ST01 ตาหน้า",
+          "text": "เซฟคลิปนี้ไว้เปิดดู ก่อนลงสนาม ST01 ตาหน้า"
+        },
+        {
+          "start": 8.85,
+          "end": null,
+          "style": "SubBox",
+          "display_mode": "soft_typewriter",
+          "anim": "pop",
+          "chunks": [
+            "จะได้ไม่เอาแซ็คชาร์",
+            "\\Nไปแตกฟรี",
+            "อีกครับ!"
+          ],
+          "ass_text": "จะได้ไม่เอาแซ็คชาร์\\Nไปแตกฟรีอีกครับ!",
+          "text": "จะได้ไม่เอาแซ็คชาร์ไปแตกฟรีอีกครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุปเลย: เลือด 12 ไม่ใช่จุดอ่อน ถ้าเล่นแบบลบอัปเกรดแล้วชิ่ง ตัวนี้คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนาม ST01 ตาหน้า จะได้ไม่เอาแซ็คชาร์ไปแตกฟรีอีกครับ!",
+      "transition_after": "fade"
+    }
+  ]
+}
