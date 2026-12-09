@@ -25,15 +25,36 @@ Use this quick-reference sheet when writing scripts so your Timeline numbers, D1
 
 ---
 
-## 2. Product Box Contents (For Exact Affiliate Tagging)
+## 2. Product Box Contents & 2026–2027 Official Roadmap (Synced Dec 5, 2026)
 
-| Product Code | Box Name | Key Units Included | Best Script Angle |
-| :--- | :--- | :--- | :--- |
-| **`ST01`** | **Starter Set 01** | Wing Gundam Zero (EW), Barbatos Lupus Rex, Char's Zaku II, Gundam Epyon, Gundam Vidar, RX-78-2 Gundam (+ Hex Map, Terrain, D10s, 18 Tactics Cards) | Best \$35 entry point; contains **2 S-Tier tournament staples** out of the box. |
-| **`EX01`** | **Expansion Pack 01 (*Unicorn*)** | Unicorn Gundam (Destroy Mode), Delta Plus, Torohachi (+ 3 Unit Cards, 9 Tactics Cards) | Late-game scaling & rule-restriction control (*Unicorn Gundam* S-Tier). |
-| **`EX02`** | **Expansion Pack 02 (*Witch from Mercury*)** | Gundam Aerial, Gundam Pharact, Darilbalde (+ 3 Unit Cards, 9 Tactics Cards, Bit/Funnel tokens) | High-mobility energy engine (*Aerial* slingshotting *Darilbalde* for 1-turn kills). |
-| **`DX01`** | **Deluxe Set 01 (*One Year War*)** | 13 miniatures (RX-78-2, Guncannon, Zeong, Musai battleship, etc.) + 5v5 large-scale scenarios | Zoning/hazard control (*Zeong* builds) & upgrading from 3v3 skirmish to 5v5 battles. |
-| **`PA01`** | **Paint Pack 01 / Hobby Tools** | Official Gundam Assemble paints; pair with DSPIAE nippers, glass files, panel liners | Add-on tag for viewers intimidated by unpainted plastic. |
+| Product Code | Box Name | Release / MSRP | Key Units Included | Best Script Angle |
+| :--- | :--- | :--- | :--- | :--- |
+| **`ST01`** | **Starter Set 01** | Oct 31, 2026 (Released · ~\$35) | Wing Gundam Zero (EW), Barbatos Lupus Rex, Char's Zaku II, Gundam Epyon, Gundam Vidar, RX-78-2 Gundam (+ Hex Map, Terrain, D10s, 18 Tactics Cards) | Best entry point; contains **2 S-Tier tournament staples** out of the box + full 2-player 3v3 setup. |
+| **`PA01`** | **Paint Pack 01** | Oct 31, 2026 (Released) | Gundam [Elite Mobile Suit], Guncannon, Guntank (+ 9 Tactics Cards, 4 Mr. Hobby/Gundam Assemble paints & brush) | Add-on for hobbyists + secret meta twist (*PA01 Gundam has 17 HP, TL 1 & Challenge!*). |
+| **`EX01`** | **Expansion Pack 01 (*Unicorn*)** | Oct 31, 2026 (Released) | Unicorn Gundam (Destroy Mode), Delta Plus, Torohachi (+ 3 Unit Cards, 9 Tactics Cards) | Late-game scaling & rule-restriction control (*Unicorn Gundam* S-Tier + *Torohachi* Shield trick). |
+| **`EX02`** | **Expansion Pack 02 (*Witch from Mercury*)** | Oct 31, 2026 (Released) | Gundam Aerial, Gundam Pharact, Darilbalde (+ 3 Unit Cards, 3 RWS Cards, 9 Tactics Cards) | Best 1st competitive upgrade (*Aerial* + *Darilbalde* teleport slingshot). |
+| **`DX01`** | **Deluxe Set 01 (*One Year War*)** | Dec 2026 (Releasing · \$100) | 13 miniatures (RX-78-2, Guncannon, Guntank, GM, Ball, White Base, Zaku I, Rick Dom, Zeong + Zeong Head, Zaku Minelayer, Oggo, Musai) + 36 Tactics (`DX01-T01`–`T36`) + 5v5 scenarios | Capital ship Carriers, *Zeong* hazard death-zone & 5v5 historic Battle of A Baoa Qu. |
+| **`EX03`–`EX05`** | **Expansions 03–05 (*Zeon Ground / Wing*)** | Jan–Feb 2027 | `EX03` Gouf & Magella · `EX04` Wing, Deathscythe & Heavyarms · `EX05` Tallgeese & 2x Leo | Hype previews (*0-penalty swarms*, *Heavyarms Ammo*, *Deathscythe anti-Response*). |
+| **`DX02`** | **Deluxe Set 02 (*Gundam SEED*)** | Q1 / Mar 2027 | 14 miniatures (Strike + 3 Striker Packs, Archangel, Buster, Blitz, Aegis, Duel, Skygrasper, Moebius Zero, CGUE, ZnO, LaGOWE) | Mid-battle Striker Pack swapping, *Blitz* stealth & 5v3 asymmetric battles. |
+| **`EX06` / `EX07`** | **Expansions 06 (*SEED FREEDOM*) & 07 (*GQuuuuuuX*)** | Mar 2027 (¥3,300 / \$40 each) | `EX06`: Mighty Strike Freedom & Infinite Justice Type II (10 Tactics) · `EX07`: GQuuuuuuX, GFReD & Red Gundam (**MAV Tactics**, playable 3-unit squad!) | Massive modern anime hook — `EX07` is a complete 3-unit *GQuuuuuuX* squad in 1 box! |
+| **`SC01` / `EX08`–`EX11` / `DX03`** | **Spring–Summer 2027 Wave** | Q1–Jun 2027 | `SC01` Scenario Pack · `EX08` *Char's Counterattack* (\$40, Apr) · `DX03` ***Mobile Fighter G Gundam*** (16 minis, \$170, May) · `EX10` *Z Gundam* (\$55, Jun) · `EX11` *RG XARX-ZERO* (\$40, Jun) | Proves long-term Bandai support across every Gundam era for hesitant beginners. |
+
+---
+
+## 2B. Official Bandai Hobby `/data/` Portal & Free Beginner Resources
+
+Reference URL: `https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/` (and `/data/enrich-gameplay/`)
+
+- **Free Printable 2D Scenario Maps (A4 & Letter PDF):** *Operation Gravedigger*, *Operation Lockdown*, *Azure Fang*, and *Sleeping Leviathan*.
+- **Free Printable 2D Token Sheets (A4):** `ST01` and `DX01` backup token sheets.
+- **Free Official 3D-Printable Terrain (STL):** Official **Rock Terrain STL** files for FDM 3D printers (personal use, ages 15+, IP retained by Bandai Spirits).
+- **Official Rules & Beginner Docs:**
+  - *Official Core Rulebook (Ver. 1.1)* + Nov 27, 2026 **DX01 New Rules** (adds **Carrier** mechanics and **Impassable Terrain**, also used in *Operation Lockdown* & *Operation Gravedigger*).
+  - **Learn to Play Events (Level 1):** Free local-store intro demos using pre-assembled demo kits + participation promo *Wing Gundam Zero (EW)* Limited Design Ver. card (`ST01-U02` / `ST1-U002`).
+- **Official Card Errata Notices (No Physical Replacements Issued — Great PSA Reel Material!):**
+  - `ST01-U05` **Gundam Epyon (EW):** Signature Tag & Weapon 1 Range text corrections.
+  - `ST01-T17` **Neutralize:** Timing corrected from *After Attack Roll* -> ***Before Attack Roll***.
+  - `EX01-U03` **Delta Plus:** Ability wording clarified regarding adjacent hex movement targets.
 
 ---
 

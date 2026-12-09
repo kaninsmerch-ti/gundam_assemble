@@ -1,6 +1,8 @@
 # Painted Miniature & Card Photos (`assets/photos/`)
 
-Drop your actual photos here so we can reuse them for Reel overlays, cutouts, thumbnails, and scripts:
+> **Looking for official Bandai ~50mm studio miniature & board references?** See [`assets/miniature-references/README.md`](../miniature-references/README.md) (75 local 1500×1500 official Bandai Hobby images across 17 unit sets and 7 tabletop accessories).
+
+Drop your own actual desk/painted photos here so we can reuse them for Reel overlays, cutouts, thumbnails, and scripts:
 
 ## Recommended Shots for Reel #1 (`ST01`)
 1. `vidar-painted.jpg` — Painted **Gundam Vidar** (45° hero angle on plain/contrasting surface for easy CapCut Cutout).

@@ -1,0 +1,898 @@
+{
+  "updated_at": "2026-12-05T20:06:05+0700",
+  "total_items": 24,
+  "total_images": 75,
+  "items": [
+    {
+      "code": "ST01",
+      "category": "set",
+      "bandai_item_id": "01_7197",
+      "name": "GUNDAM ASSEMBLE STARTER SET 01 [ST01]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7197/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/ST01/ST01-box-cover-and-board.jpg",
+          "bytes": 535826,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "ST01 box cover showing unit artwork and 6 painted miniatures on tabletop hex terrain with D10 dice."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/ST01/ST01-U01-gundam-rx78-2.jpg",
+          "bytes": 160274,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "RX-78-2 Gundam (ST01-U01) leaping off short black peg on black hex base; right hand open forward, left arm extended holding pink Beam Saber horizontally."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/ST01/ST01-U02-wing-gundam-zero-ew.jpg",
+          "bytes": 212949,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Wing Gundam Zero (EW) (ST01-U02) suspended on vertical black flight peg on black hex base; four feathered white wings swept back, aiming dark-gray Twin Buster Rifle two-handed forward-left."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/ST01/ST01-U03-gundam-barbatos-lupus-rex.jpg",
+          "bytes": 202695,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Barbatos Lupus Rex (ST01-U03) crouching wide-stanced directly on black hex base; yellow-gold clawed hands, right arm reaching out, Tail Blade sweeping upward-right."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/ST01/ST01-U04-chars-zaku-ii.jpg",
+          "bytes": 179429,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Char's Zaku II (ST01-U04) leaping mid-air on vertical black flight peg on black hex base; salmon-pink/crimson armor, commander fin, aiming dark-gray Zaku Bazooka over right shoulder with both hands."
+        },
+        {
+          "gallery_index": 6,
+          "path": "assets/miniature-references/ST01/ST01-U05-gundam-epyon-ew.jpg",
+          "bytes": 195673,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Epyon (EW) (ST01-U05) poised on right toe tip on black hex base; crimson/navy armor, bat wings flared, raising bright translucent-green Beam Sword overhead with both hands and hip power cable."
+        },
+        {
+          "gallery_index": 7,
+          "path": "assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg",
+          "bytes": 181748,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Vidar (ST01-U06) leaping mid-air on vertical black flight peg on black hex base; sky-blue/black armor with red arm thruster, right arm raised aiming dark Handgun, left arm extended holding Burst Saber, side-skirt saber racks flaring."
+        },
+        {
+          "gallery_index": 8,
+          "path": "assets/miniature-references/ST01/ST01-group-unpainted.jpg",
+          "bytes": 224987,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases (Barbatos Lupus Rex, Char's Zaku II, Gundam Vidar, Gundam Epyon EW, Wing Gundam Zero EW)."
+        }
+      ]
+    },
+    {
+      "code": "DX01",
+      "category": "set",
+      "bandai_item_id": "01_7198",
+      "name": "GUNDAM ASSEMBLE DELUXE SET 01 [DX01]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7198/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/DX01/DX01-box-cover.jpg",
+          "bytes": 719638,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "DX01 box cover ('U.C.0079 DELUXE SET 01') depicting Battle of A Baoa Qu."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/DX01/DX01-group-painted.jpg",
+          "bytes": 344656,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "All 13 painted DX01 miniatures on black hex bases: Musai, White Base, Oggo, Zaku I, GM, twin Ball, Zaku Minelayer, Rick Dom, Guncannon, Guntank, Zeong Head, Zeong, and dual-bazooka RX-78-2 Gundam."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/DX01/DX01-group-unpainted.jpg",
+          "bytes": 226116,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "All 13 DX01 miniatures in unpainted dark-gray CG sculpt renders on black hex bases."
+        }
+      ]
+    },
+    {
+      "code": "EX01",
+      "category": "set",
+      "bandai_item_id": "01_7199",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 01 [EX01]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7199/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX01/EX01-box-cover.jpg",
+          "bytes": 315889,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX01 box cover featuring Torohachi, Unicorn Gundam (Destroy Mode), and Delta Plus."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX01/EX01-U01-unicorn-gundam-destroy-mode.jpg",
+          "bytes": 245895,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Unicorn Gundam Destroy Mode (EX01-U01) on angled black heel peg on black hex base; white armor with exposed crimson Psycho-Frame, gold V-fin, swinging curved pink Beam Saber arc in right hand."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/EX01/EX01-U02-torohachi.jpg",
+          "bytes": 254950,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Torohachi TOLRO-800 (EX01-U02) on vertical black flight peg on black hex base; yellow-orange petite mobile suit with pale-blue canopy, white roll bars, twin open manipulator claws."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/EX01/EX01-U03-delta-plus.jpg",
+          "bytes": 234144,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Delta Plus (EX01-U03) on angled rear black peg on black hex base; slate-blue/gray armor with royal-blue accents, shield angled across torso, long Beam Rifle extending forward-left."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/EX01/EX01-group-unpainted.jpg",
+          "bytes": 159162,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for EX01 (Torohachi, Delta Plus, Unicorn Gundam Destroy Mode)."
+        }
+      ]
+    },
+    {
+      "code": "EX02",
+      "category": "set",
+      "bandai_item_id": "01_7200",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 02 [EX02]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7200/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX02/EX02-box-cover.jpg",
+          "bytes": 322992,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX02 box cover featuring Darilbalde, Gundam Aerial, and Gundam Pharact."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX02/EX02-U01-gundam-aerial.jpg",
+          "bytes": 283818,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Aerial (EX02-U01) leaping forward-left off short black ankle peg on black hex base; white/blue/yellow/red armor with glowing Permet slits, Beam Rifle in right hand, full blue-white Escutcheon shield on left arm."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/EX02/EX02-U02-gundam-pharact.jpg",
+          "bytes": 167872,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Pharact (EX02-U02) hovering off angled black foot peg on black hex base; dark charcoal-teal armor with orange vents and pale-gray clawed feet, shoulder flight binders flared, aiming long Beam Arquebus upward-right."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/EX02/EX02-U03-darilbalde.jpg",
+          "bytes": 282265,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Darilbalde (EX02-U03) hovering off vertical leg peg on black hex base; crimson-red armor with dark torso and silver-gray clawed feet, dual shoulder shields flared, wielding double-ended green Beam Javelin across chest."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/EX02/EX02-group-unpainted.jpg",
+          "bytes": 198001,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for EX02 (Gundam Pharact, Gundam Aerial, Darilbalde)."
+        }
+      ]
+    },
+    {
+      "code": "PA01",
+      "category": "set",
+      "bandai_item_id": "01_7201",
+      "name": "GUNDAM ASSEMBLE PAINT PACK 01 [PA01]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7201/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/PA01/PA01-box-contents-and-brush.jpg",
+          "bytes": 310646,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "PA01 box cover showing painted Guncannon, Guntank, RX-78-2, 4 Mr. Hobby paint jars, and paintbrush."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/PA01/PA01-group-painted-and-paints.jpg",
+          "bytes": 344654,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Clean studio shot of all 3 painted PA01 miniatures (Guncannon, Guntank, RX-78-2) with 4 Acrysion Base paint jars and GSI Creos BS01 brush."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/PA01/PA01-U01-gundam-rx78-2.jpg",
+          "bytes": 184523,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Elite Mobile Suit (PA01-U01) standing wide-stanced directly on black hex base; aiming gray Beam Rifle with yellow scope forward-left, tricolor shield on left forearm."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/PA01/PA01-U02-guncannon.jpg",
+          "bytes": 174966,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Guncannon In Position (PA01-U02) lying prone behind a sculpted brown rocky mound on black hex base; red/gray armor, green visor, twin shoulder cannons aimed forward."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/PA01/PA01-U03-guntank.jpg",
+          "bytes": 184906,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Guntank Battlefield Bombarder (PA01-U03) mounted on black hex base; blue/red/gray hull on tank treads, twin long shoulder cannons angled up-left, quad-barrel forearm launchers."
+        },
+        {
+          "gallery_index": 6,
+          "path": "assets/miniature-references/PA01/PA01-group-unpainted.jpg",
+          "bytes": 167617,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for PA01 (Guncannon, Guntank, RX-78-2)."
+        }
+      ]
+    },
+    {
+      "code": "EX03",
+      "category": "set",
+      "bandai_item_id": "01_7202",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 03 [EX03]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7202/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX03/EX03-box-cover.jpg",
+          "bytes": 457334,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX03 box cover featuring Magella Top, Gouf, and Magella Attack."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX03/EX03-magella-attack.jpg",
+          "bytes": 217080,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Magella Attack (EX03-PREVIEW-U02) tank perched on sculpted brown earth ridge on black hex base; olive-green armor, yellow headlights, twin front machine guns, tall Magella Top cannon turret."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/EX03/EX03-gouf.jpg",
+          "bytes": 261732,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gouf MS-07B (EX03-PREVIEW-U01) wide-stanced directly on black hex base; two-tone blue armor, commander horn, pink mono-eye, left 5-barrel finger vulcan + curved shield aimed forward, right arm whipping gray segmented Heat Rod."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/EX03/EX03-magella-top.jpg",
+          "bytes": 216336,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Magella Top (EX03-PREVIEW-U03) pair of olive-green winged detachable flying turrets mounted on billowing dark smoke-plume sculpt on black hex base."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/EX03/EX03-group-unpainted.jpg",
+          "bytes": 133269,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for EX03 (Magella Attack, Magella Top, Gouf)."
+        }
+      ]
+    },
+    {
+      "code": "EX04",
+      "category": "set",
+      "bandai_item_id": "01_7203",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 04 [EX04]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7203/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX04/EX04-box-cover.jpg",
+          "bytes": 510252,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX04 box cover featuring Gundam Deathscythe, Wing Gundam, and Gundam Heavyarms."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX04/EX04-gundam-deathscythe.jpg",
+          "bytes": 237110,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Deathscythe (EX04-PREVIEW-U02) wide-stanced directly on black hex base; dark-navy/white/gold armor, sweeping translucent-green Beam Scythe overhead with right arm, raising Buster Shield with green energy flare on left."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/EX04/EX04-wing-gundam.jpg",
+          "bytes": 227426,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Wing Gundam TV ver. (EX04-PREVIEW-U01) hovering vertically on black leg peg on black hex base; tricolor armor, folded red-white bird wings, Buster Rifle held down-left in right hand, red-white shield on left arm."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/EX04/EX04-gundam-heavyarms.jpg",
+          "bytes": 325556,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Gundam Heavyarms (EX04-PREVIEW-U03) standing squarely on black hex base; orange-red/white/yellow armor with open chest gatling doors and shoulder/leg missile pods, multi-barrel Beam Gatling on left forearm."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/EX04/EX04-group-unpainted.jpg",
+          "bytes": 153556,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for EX04 (Gundam Deathscythe, Gundam Heavyarms, Wing Gundam)."
+        }
+      ]
+    },
+    {
+      "code": "DX02",
+      "category": "set",
+      "bandai_item_id": "01_7204",
+      "name": "GUNDAM ASSEMBLE DELUXE SET 02 [DX02]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7204/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/DX02/DX02-box-cover.jpg",
+          "bytes": 600413,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "DX02 box cover ('C.E.71 DELUXE SET 02') depicting Earth Alliance vs ZAFT."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/DX02/DX02-group-painted.jpg",
+          "bytes": 375338,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "All 14 painted DX02 miniatures on black hex bases: LaGOWE, ZnO, Skygrasper, Archangel, CGUE, Sword Strike, Moebius Zero, Duel Assault Shroud, Buster, Strike Lone Guardian, Blitz, Aegis, Aile Strike, and Launcher Strike."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/DX02/DX02-group-unpainted.jpg",
+          "bytes": 272837,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "All 14 DX02 miniatures in unpainted dark-gray CG sculpt renders on black hex bases."
+        }
+      ]
+    },
+    {
+      "code": "EX05",
+      "category": "set",
+      "bandai_item_id": "01_7205",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 05 [EX05]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7205/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX05/EX05-box-cover.jpg",
+          "bytes": 1040778,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX05 box cover featuring purple Space Leo, Tallgeese, and olive-green Ground Leo."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX05/EX05-leo-ground.jpg",
+          "bytes": 155935,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Leo Ground Type (EX05-PREVIEW-U02) walking directly on black hex base; olive-green armor, yellow square visor, holding drum-fed 105mm Rifle across waist with both hands."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/EX05/EX05-leo-space.jpg",
+          "bytes": 211101,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Leo Space Type (EX05-PREVIEW-U02) suspended on vertical black flight peg on black hex base; purple armor with dark-blue feet and twin backpack vernier pods, aiming large gray shoulder cannon forward-left."
+        },
+        {
+          "gallery_index": 4,
+          "path": "assets/miniature-references/EX05/EX05-tallgeese.jpg",
+          "bytes": 239386,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "individual_miniature",
+          "caption": "Tallgeese (EX05-PREVIEW-U01) leaping off right toe on black hex base; white/dark-gray armor with red helmet crest, flared Super Vernier thrusters, Dober Gun held downward along right side, circular shield on left arm."
+        },
+        {
+          "gallery_index": 5,
+          "path": "assets/miniature-references/EX05/EX05-group-unpainted.jpg",
+          "bytes": 138090,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "unpainted_group",
+          "caption": "Unpainted gray plastic CG renders on black hex bases for EX05 (Space Leo, Ground Leo, Tallgeese with sculpted eagle emblem shield)."
+        }
+      ]
+    },
+    {
+      "code": "EX06",
+      "category": "set",
+      "bandai_item_id": "01_7327",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 06 [EX06]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7327/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX06/EX06-group-painted.jpg",
+          "bytes": 823762,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted CG lineup of EX06: Mighty Strike Freedom Gundam (left, Proud Defender gold/white wings, katana + beam saber) and Infinite Justice Gundam Type II (right, crimson-pink armor, X-wings, shield & beam saber)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX06/EX06-contents-preview.jpg",
+          "bytes": 346101,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX06 product contents preview showing the 2 painted minis with placeholder box, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "EX07",
+      "category": "set",
+      "bandai_item_id": "01_7328",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 07 [EX07]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7328/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX07/EX07-group-painted.jpg",
+          "bytes": 713223,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted CG lineup of EX07: GFReD (left, purple/green/orange), GQuuuuuuX Omega Psycommu (center, white/red/blue leaping with glowing yellow heat axe & shield), and Red Gundam (right, crimson with beam saber & Zeon-emblem shield)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX07/EX07-contents-preview.jpg",
+          "bytes": 342439,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX07 product contents preview showing the 3 painted minis with placeholder box, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "EX08",
+      "category": "set",
+      "bandai_item_id": "01_7329",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 08 [EX08]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7329/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX08/EX08-group-painted.jpg",
+          "bytes": 221917,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted lineup of EX08: Sazabi (left, dual-hex base, crimson), Nu Gundam (center, white/navy with Fin Funnel wing), and Axis asteroid rock with 4 glowing orange thrusters (right)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX08/EX08-contents-preview.jpg",
+          "bytes": 346357,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX08 product contents preview showing Sazabi, Nu Gundam, and mystery token placeholder."
+        }
+      ]
+    },
+    {
+      "code": "SC01",
+      "category": "set",
+      "bandai_item_id": "01_7330",
+      "name": "GUNDAM ASSEMBLE SCENARIO PACK 01 [SC01]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7330/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/SC01/SC01-group-painted.jpg",
+          "bytes": 722436,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted lineup of SC01: 3 diorama Zaku II miniatures on black hex bases (kneeling green Bazooka Zaku II on debris ramp, Char's Zaku II with Machine Gun + terrain/buggy, green Zaku II swinging Heat Hawk over Guncannon wreckage)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/SC01/SC01-contents-preview.jpg",
+          "bytes": 357336,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "SC01 product contents preview showing 3 painted minis with placeholder box, scenario sheets, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "EX09",
+      "category": "set",
+      "bandai_item_id": "01_7331",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 09 [EX09]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7331/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX09/EX09-group-painted.jpg",
+          "bytes": 736355,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted lineup of EX09: twin blue RB-79 Balls on shared hex base (left), RX-78-2 Gundam with pink Beam Javelin (center), and mint-green GM leaping with Beam Spray Gun (right)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX09/EX09-contents-preview.jpg",
+          "bytes": 362562,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX09 product contents preview showing 3 painted minis with placeholder box, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "DX03",
+      "category": "set",
+      "bandai_item_id": "01_7332",
+      "name": "GUNDAM ASSEMBLE DELUXE SET 03 [DX03]",
+      "product_url": "https://global.bandai-hobby.net/en-us/item/01_7332/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/DX03/DX03-group-painted.jpg",
+          "bytes": 466913,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "All 16 painted DX03 G Gundam miniatures on black hex bases: Dragon, Rose, Burning/God, Maxter, Bolt; 4x Death Army + Master Gundam; 2x Gundam Heads, Dark Gundam forms, and giant Dark Gundam boss on multi-hex base."
+        }
+      ]
+    },
+    {
+      "code": "EX10",
+      "category": "set",
+      "bandai_item_id": "01_7526",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 10 [EX10] Mobile Suit Z Gundam",
+      "product_url": "https://bandai-hobby.net/item/01_7526/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX10/EX10-group-painted.jpg",
+          "bytes": 732932,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted lineup of EX10 (Z Gundam): Zeta Gundam with Hyper Mega Launcher + pink beam, Waverider Zeta on plume base, metallic gold Hyaku-Shiki, and emerald-green/navy Nemo."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX10/EX10-contents-preview.jpg",
+          "bytes": 345581,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX10 product contents preview showing 4 painted minis with placeholder box, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "EX11",
+      "category": "set",
+      "bandai_item_id": "01_7527",
+      "name": "GUNDAM ASSEMBLE EXPANSION PACK 11 [EX11] Mobile Suit Gundam RG XARX-ZERO",
+      "product_url": "https://bandai-hobby.net/item/01_7527/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/EX11/EX11-group-painted.jpg",
+          "bytes": 481404,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "group_lineup",
+          "caption": "Painted lineup of EX11: unrevealed mystery unit silhouette ('? Apocalypse NOW DESIGNNING'), Gundam RG XARX-ZERO leaping off pillar base wielding twin pink slash blades, and orange winged drone/MA."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/EX11/EX11-contents-preview.jpg",
+          "bytes": 290340,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "box_contents",
+          "caption": "EX11 product contents preview with placeholder box, cards, and tokens."
+        }
+      ]
+    },
+    {
+      "code": "GM01",
+      "category": "accessory",
+      "bandai_item_id": "01_7520",
+      "name": "GUNDAM ASSEMBLE OFFICIAL GAME MAP 01 [GM01] Ground Area",
+      "product_url": "https://bandai-hobby.net/item/01_7520/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/GM01/GM01-ground-map-and-timeline.jpg",
+          "bytes": 1029806,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official Game Map 01 Ground Area (13x12 sandy-brown ground hex grid with white borders) and neutral gray/red-blue Timeline & VP mat."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/GM01/GM01-tabletop-setup-example.jpg",
+          "bytes": 863187,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Full tabletop setup showing ST01 minis fighting on GM01 Ground Area mat with TE01 rocky terrain risers, unit cards, and timeline strip."
+        }
+      ]
+    },
+    {
+      "code": "GM02",
+      "category": "accessory",
+      "bandai_item_id": "01_7521",
+      "name": "GUNDAM ASSEMBLE OFFICIAL GAME MAP 02 [GM02] Space Area",
+      "product_url": "https://bandai-hobby.net/item/01_7521/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/GM02/GM02-space-map-and-timeline.jpg",
+          "bytes": 1275999,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official Game Map 02 Space Area (deep cosmic blue-indigo space hex grid) and neutral gray/red-blue Timeline & VP mat."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/GM02/GM02-tabletop-setup-example.jpg",
+          "bytes": 787993,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Full tabletop setup showing DX01 minis fighting on GM02 Space Area mat with space hex risers, unit cards, and timeline strip."
+        }
+      ]
+    },
+    {
+      "code": "TL01",
+      "category": "accessory",
+      "bandai_item_id": "01_7522",
+      "name": "GUNDAM ASSEMBLE OFFICIAL TIMELINE 01 [TL01] Mobile Suit Gundam",
+      "product_url": "https://bandai-hobby.net/item/01_7522/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/TL01/TL01-msg-timeline-mat.jpg",
+          "bytes": 415048,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official Timeline 01 Mobile Suit Gundam mat featuring Amuro Ray & Lalah Sune Newtype space art with Red/Blue 1-10 Timeline track and VP zones."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/TL01/TL01-tabletop-setup-example.jpg",
+          "bytes": 902121,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Tabletop setup showing ST01 match alongside TL01 MSG Timeline mat."
+        }
+      ]
+    },
+    {
+      "code": "TL02",
+      "category": "accessory",
+      "bandai_item_id": "01_7523",
+      "name": "GUNDAM ASSEMBLE OFFICIAL TIMELINE 02 [TL02] Mobile Suit Gundam SEED",
+      "product_url": "https://bandai-hobby.net/item/01_7523/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/TL02/TL02-seed-timeline-mat.jpg",
+          "bytes": 387812,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official Timeline 02 Mobile Suit Gundam SEED mat featuring Kira, Athrun, Lacus, and Archangel/ZAFT scene art with Red/Blue 1-10 Timeline track."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/TL02/TL02-tabletop-setup-example.jpg",
+          "bytes": 890240,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Tabletop setup showing Sword Strike & ST01 minis alongside TL02 SEED Timeline mat."
+        }
+      ]
+    },
+    {
+      "code": "TO01",
+      "category": "accessory",
+      "bandai_item_id": "01_7524",
+      "name": "GUNDAM ASSEMBLE OFFICIAL TOKEN 01 [TO01] Damage & Energy",
+      "product_url": "https://bandai-hobby.net/item/01_7524/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/TO01/TO01-damage-and-energy-tokens.jpg",
+          "bytes": 793704,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official acrylic Damage tokens (orange 1, crimson 5, dark maroon 10 octagons with impact cracks) and yellow triangular Lightning Energy tokens."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/TO01/TO01-tokens-on-unit-card.jpg",
+          "bytes": 826376,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Close-up of TO01 Damage (1, 5, 10) and Energy tokens placed on ST01-U01 RX-78-2 Gundam's Unit Card."
+        }
+      ]
+    },
+    {
+      "code": "TO02",
+      "category": "accessory",
+      "bandai_item_id": "01_7525",
+      "name": "GUNDAM ASSEMBLE OFFICIAL TOKEN 02 [TO02] Victory Point",
+      "product_url": "https://bandai-hobby.net/item/01_7525/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/TO02/TO02-victory-point-tokens.jpg",
+          "bytes": 509848,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Official beveled black-and-silver/gold acrylic Victory Point tokens (1, 2, 5, 10 VP)."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/TO02/TO02-tokens-on-timeline-mat.jpg",
+          "bytes": 580931,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Close-up of TO02 VP tokens placed in the Blue Side Victory Points zone of a Timeline mat."
+        }
+      ]
+    },
+    {
+      "code": "TE01",
+      "category": "accessory",
+      "bandai_item_id": "01_7528",
+      "name": "GUNDAM ASSEMBLE TERRAIN PACK 01 [TE01] Rocky Area",
+      "product_url": "https://bandai-hobby.net/item/01_7528/",
+      "files": [
+        {
+          "gallery_index": 1,
+          "path": "assets/miniature-references/accessories/TE01/TE01-rocky-terrain-painted.jpg",
+          "bytes": 912450,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Painted 3D plastic Terrain Pack 01 Rocky Area modular multi-hex elevated rock pillars/cliffs topped with black hex sockets."
+        },
+        {
+          "gallery_index": 2,
+          "path": "assets/miniature-references/accessories/TE01/TE01-rocky-terrain-unpainted.jpg",
+          "bytes": 563275,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "Unpainted gray CG render of all TE01 Rocky Area plastic terrain pieces."
+        },
+        {
+          "gallery_index": 3,
+          "path": "assets/miniature-references/accessories/TE01/TE01-tabletop-setup-with-st01.jpg",
+          "bytes": 1822483,
+          "width": 1500,
+          "height": 1500,
+          "image_type": "accessory",
+          "caption": "High-detail tabletop diorama showing all 6 ST01 minis battling across elevated painted TE01 Rocky Area terrain on GM01 Ground Area map."
+        }
+      ]
+    }
+  ]
+}
