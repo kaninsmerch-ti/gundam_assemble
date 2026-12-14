@@ -1,0 +1,1386 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EP 03 — Storyline &amp; Safe-Zone Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700;800&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #141923;
+    --surface-2: #1b2230;
+    --border: rgba(255, 255, 255, 0.10);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --gold: #f5b841;
+    --crimson: #ef4444;
+    --green: #10b981;
+    --cyan: #38bdf8;
+    --font-ui: 'Prompt', 'Kanit', 'Leelawadee UI', 'Segoe UI', sans-serif;
+    --font-display: 'Kanit', 'Prompt', 'Leelawadee UI', sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ui);
+    line-height: 1.5;
+    padding-bottom: 64px;
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 14, 20, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .tb-left { display: flex; flex-direction: column; gap: 4px; }
+  .tb-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .ep-pill {
+    background: linear-gradient(135deg, #ef4444 0%, #991b1b 100%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.6px;
+  }
+  h1 { font-family: var(--font-display); font-size: 20px; font-weight: 700; }
+  .tb-sub { font-size: 13px; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .pill-pass {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .pill-alert {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.6);
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .tb-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sz-tabs {
+    display: inline-flex;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .sz-tab {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .sz-tab.active { background: var(--gold); color: #111; }
+  .btn-export {
+    background: linear-gradient(135deg, #f5b841 0%, #d97706 100%);
+    color: #111827;
+    border: none;
+    border-radius: 9px;
+    padding: 8px 14px;
+    font-family: var(--font-ui);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn-export:hover { filter: brightness(1.06); }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 22px 24px 0; }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .cast-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .cast-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .cast-card-hero { border-color: rgba(245, 184, 65, 0.55); background: linear-gradient(145deg, rgba(245,184,65,0.08), var(--surface)); }
+  .cast-card-alert { border-color: rgba(239, 68, 68, 0.85); background: rgba(239, 68, 68, 0.10); }
+  .cast-card img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #fff;
+    flex-shrink: 0;
+  }
+  .cast-meta { min-width: 0; flex: 1; }
+  .cast-top-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 2px; }
+  .unit-code { font-size: 11px; font-weight: 700; color: var(--muted); }
+  .role-chip { font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
+  .role-hero { background: rgba(245, 184, 65, 0.22); color: var(--gold); }
+  .role-support { background: rgba(56, 189, 248, 0.18); color: var(--cyan); }
+  .role-alert { background: rgba(239, 68, 68, 0.3); color: #fecaca; }
+  .cast-name { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cast-sub { font-size: 12px; color: var(--muted); }
+  .cast-scenes { font-size: 12px; color: #cbd5e1; margin-top: 2px; }
+  .cast-warn { font-size: 11px; font-weight: 700; color: #fca5a5; margin-top: 3px; }
+
+  .scenes-list { display: flex; flex-direction: column; gap: 22px; }
+  .scene-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 282px 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+  .scene-card-alert { border-color: rgba(239, 68, 68, 0.85); box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.3); }
+  .scene-card.is-approved { border-color: rgba(16, 185, 129, 0.55); }
+  .scene-card.is-changes { border-color: rgba(245, 158, 11, 0.75); }
+
+  /* 1:4 Scaled 1080x1920 Phone Mockup = 270 x 480 px */
+  .phone-col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .phone-frame {
+    position: relative;
+    width: 270px;
+    height: 480px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 48%, #262c3a 0%, #10131a 72%, #080a0e 100%);
+    border: 2px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+  }
+  .phone-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 22px 22px;
+    pointer-events: none;
+  }
+  /* Band 1: Y=290..465 => top=72.5px..116.25px, X=80..880 => left=20px, width=200px */
+  .phone-upper {
+    position: absolute;
+    top: 72.5px;
+    left: 20px;
+    width: 200px;
+    z-index: 4;
+    pointer-events: none;
+  }
+  .phone-upper-title {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95), 0 1px 2px rgba(0, 0, 0, 0.95);
+  }
+  .hl-gold { color: var(--gold); }
+  .phone-upper-sub {
+    margin-top: 3px;
+    font-size: 8.5px;
+    font-weight: 600;
+    color: #cbd5e1;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+  }
+
+  /* Band 2: Y=470..1080 => top=117.5px, height=152.5px */
+  .phone-stage {
+    position: absolute;
+    top: 117.5px;
+    left: 14px;
+    right: 48px;
+    height: 152.5px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px;
+  }
+  .mini-fig {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+  }
+  .stage-solo .mini-fig img {
+    max-height: 136px;
+    max-width: 170px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    background: #fff;
+  }
+  .stage-multi .mini-fig img {
+    max-height: 106px;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.45);
+    background: #fff;
+  }
+  .mini-tag {
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(11, 14, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #f8fafc;
+    font-size: 8px;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  /* Band 3: Y=1090..1330 => top=274px..332.5px, X=80..880 => left=20px, width=200px */
+  .phone-lower {
+    position: absolute;
+    top: 274px;
+    left: 20px;
+    width: 200px;
+    max-height: 58.5px;
+    z-index: 4;
+  }
+  .phone-lower-pill {
+    background: rgba(10, 12, 16, 0.68);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 9px;
+    padding: 6px 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+  }
+  .phone-lower-tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #111827;
+    background: var(--gold);
+    padding: 0 5px;
+    border-radius: 4px;
+  }
+  .phone-lower-text {
+    font-size: 9.5px;
+    font-weight: 600;
+    line-height: 1.28;
+    color: #f8fafc;
+  }
+  .phone-scale-note { font-size: 11px; color: var(--muted); text-align: center; }
+
+  /* Safe-Zone Overlay Layers (1:4 scale) */
+  .sz-overlay { position: absolute; inset: 0; z-index: 6; pointer-events: none; transition: opacity 0.15s; }
+  body[data-sz="off"] .sz-overlay { opacity: 0; }
+  .sz-top, .sz-bottom, .sz-left, .sz-right {
+    position: absolute;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(239, 68, 68, 0.24),
+      rgba(239, 68, 68, 0.24) 4px,
+      rgba(239, 68, 68, 0.10) 4px,
+      rgba(239, 68, 68, 0.10) 8px
+    );
+  }
+  /* Default Universal: Top 288px=72px, Bottom 580px (1340..1920)=145px, Left 80px=20px, Right 200px=50px */
+  .sz-top { top: 0; left: 0; right: 0; height: 72px; border-bottom: 1.5px dashed rgba(248, 113, 113, 0.85); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 3px; }
+  .sz-bottom { bottom: 0; left: 0; right: 0; height: 145px; border-top: 1.5px dashed rgba(248, 113, 113, 0.85); display: flex; align-items: flex-start; justify-content: center; padding-top: 4px; }
+  .sz-left { top: 72px; bottom: 145px; left: 0; width: 20px; border-right: 1px dashed rgba(248, 113, 113, 0.55); }
+  .sz-right { top: 72px; bottom: 145px; right: 0; width: 50px; border-left: 1.5px dashed rgba(248, 113, 113, 0.85); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; }
+  .mock-icons { display: flex; flex-direction: column; gap: 10px; font-size: 11px; color: rgba(255, 255, 255, 0.72); text-align: center; }
+  .sz-lbl { font-size: 7.5px; font-weight: 700; color: #fecaca; letter-spacing: 0.4px; text-shadow: 0 1px 2px #000; }
+
+  .sz-ig-crop-top, .sz-ig-crop-bot {
+    position: absolute;
+    left: 0; right: 0;
+    border-color: rgba(56, 189, 248, 0.85);
+    display: none;
+    justify-content: center;
+    font-size: 7px;
+    font-weight: 700;
+    color: #7dd3fc;
+  }
+  .sz-ig-crop-top { top: 0; height: 71.25px; border-bottom: 1.5px dotted rgba(56, 189, 248, 0.9); align-items: flex-end; padding-bottom: 2px; }
+  .sz-ig-crop-bot { bottom: 0; height: 71.25px; border-top: 1.5px dotted rgba(56, 189, 248, 0.9); align-items: flex-start; padding-top: 2px; }
+
+  .sz-band1-guide, .sz-band3-guide {
+    position: absolute;
+    left: 20px;
+    width: 200px;
+    border: 1px dashed rgba(16, 185, 129, 0.55);
+    pointer-events: none;
+  }
+  .sz-band1-guide { top: 72.5px; height: 43.75px; }
+  .sz-band3-guide { top: 272.5px; height: 60px; }
+  .sz-band1-guide span, .sz-band3-guide span {
+    position: absolute;
+    right: 2px;
+    background: rgba(11, 14, 20, 0.88);
+    padding: 0 4px;
+    border-radius: 3px;
+    font-size: 6.5px;
+    font-weight: 700;
+    color: rgba(110, 231, 183, 0.92);
+    line-height: 1.3;
+  }
+  .sz-band1-guide span { top: -9px; }
+  .sz-band3-guide span { bottom: -9px; }
+
+  /* Platform-Specific Mode Adjustments */
+  body[data-sz="ig"] .sz-top { height: 67.25px; }
+  body[data-sz="ig"] .sz-bottom { height: 112px; }
+  body[data-sz="ig"] .sz-left { width: 16.25px; top: 67.25px; bottom: 112px; }
+  body[data-sz="ig"] .sz-right { width: 30px; top: 67.25px; bottom: 112px; }
+  body[data-sz="ig"] .sz-ig-crop-top, body[data-sz="ig"] .sz-ig-crop-bot { display: flex; }
+
+  body[data-sz="tiktok"] .sz-top { height: 60px; }
+  body[data-sz="tiktok"] .sz-bottom { height: 132px; }
+  body[data-sz="tiktok"] .sz-left { width: 20px; top: 60px; bottom: 132px; }
+  body[data-sz="tiktok"] .sz-right { width: 38px; top: 60px; bottom: 132px; }
+
+  body[data-sz="yt"] .sz-top { height: 72px; }
+  body[data-sz="yt"] .sz-bottom { height: 120px; }
+  body[data-sz="yt"] .sz-left { width: 12px; top: 72px; bottom: 120px; }
+  body[data-sz="yt"] .sz-right { width: 48px; top: 72px; bottom: 120px; }
+
+  /* Right Column Details */
+  .detail-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .scene-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .scene-title-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .scene-id { font-family: var(--font-display); font-size: 18px; font-weight: 800; color: var(--gold); }
+  .scene-time { background: var(--surface-2); border: 1px solid var(--border); padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; color: #cbd5e1; }
+  .scene-beat { font-family: var(--font-display); font-size: 16px; font-weight: 700; }
+  .focus-badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .focus-solo { background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); }
+  .focus-multi { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+  .focus-alert { background: rgba(239, 68, 68, 0.25); color: #fecaca; border: 1px solid rgba(239, 68, 68, 0.7); }
+
+  .scene-alert-box {
+    background: rgba(239, 68, 68, 0.18);
+    border: 1px solid rgba(239, 68, 68, 0.7);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fecaca;
+  }
+
+  .detail-block { display: flex; flex-direction: column; gap: 6px; }
+  .block-label { font-size: 11px; font-weight: 700; letter-spacing: 0.7px; color: var(--muted); }
+  .cast-pills-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cpill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 6px 10px;
+  }
+  .cpill-hero { border-color: rgba(245, 184, 65, 0.55); }
+  .cpill-team { border-color: rgba(56, 189, 248, 0.45); }
+  .cpill-alert { border-color: rgba(239, 68, 68, 0.85); background: rgba(239, 68, 68, 0.16); }
+  .cpill img { width: 34px; height: 34px; object-fit: cover; border-radius: 6px; background: #fff; }
+  .cpill-name { font-size: 12.5px; font-weight: 700; }
+  .cpill-sub { font-size: 11px; color: var(--muted); }
+  .cpill-alert .cpill-sub { color: #fca5a5; font-weight: 700; }
+
+  .vo-box, .copy-box, .visual-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13.5px;
+  }
+  .vo-main { font-weight: 500; color: #f8fafc; }
+  .vo-phonetic { margin-top: 6px; font-size: 12px; color: var(--muted); border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 6px; }
+  .detail-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  .review-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  .review-btns { display: flex; gap: 6px; }
+  .btn-rev {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .scene-card.is-approved .btn-approve { background: rgba(16, 185, 129, 0.22); border-color: var(--green); color: #6ee7b7; }
+  .scene-card.is-changes .btn-flag { background: rgba(245, 158, 11, 0.22); border-color: var(--gold); color: var(--gold); }
+  .review-note {
+    flex: 1;
+    min-width: 220px;
+    background: #0f131b;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+    color: var(--text);
+    font-family: var(--font-ui);
+    font-size: 12.5px;
+  }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #10b981;
+    color: #06281e;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    display: none;
+    z-index: 99;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  }
+  @media (max-width: 860px) {
+    .scene-card { grid-template-columns: 1fr; }
+    .detail-grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body data-sz="universal">
+  <header class="toolbar">
+    <div class="tb-left">
+      <div class="tb-title-row">
+        <span class="ep-pill">EP 03 · HITL GATE 2</span>
+        <h1>ST01-U06 Gundam Vidar — ม้ามืด 7 VP ที่ไวสุดใน ST01!</h1>
+      </div>
+      <div class="tb-sub">
+        <span>Hero: <b>ST01-U06 Gundam Vidar</b></span>
+        <span>Runtime: <b>~45s</b></span>
+        <span>Hook: <b>Underrated Sleeper + Hybrid Kit-First Breakdown (Pattern #3 — Rotated from EP 02)</b></span>
+        <span class="pill-pass">CAST AUDIT PASS · 3 Units Across 6 Scenes</span>
+      </div>
+    </div>
+    <div class="tb-controls">
+      <div class="sz-tabs" role="group" aria-label="Platform Safe-Zone Overlay">
+        <button type="button" class="sz-tab active" data-mode="universal" onclick="setSafeZone('universal', this)">Universal All-3</button>
+        <button type="button" class="sz-tab" data-mode="ig" onclick="setSafeZone('ig', this)">IG Reels + 4:5</button>
+        <button type="button" class="sz-tab" data-mode="tiktok" onclick="setSafeZone('tiktok', this)">TikTok</button>
+        <button type="button" class="sz-tab" data-mode="yt" onclick="setSafeZone('yt', this)">YT Shorts</button>
+        <button type="button" class="sz-tab" data-mode="off" onclick="setSafeZone('off', this)">Clean</button>
+      </div>
+      <button type="button" class="btn-export" onclick="copyReviewFeedback()">Copy Review Feedback</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="section-title">Episode Miniature Cast Audit (3 Units Total)</div>
+      <div class="cast-strip">
+        
+            <div class="cast-card cast-card-hero">
+              <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+              <div class="cast-meta">
+                <div class="cast-top-row">
+                  <span class="unit-code">ST01-U06</span>
+                  <span class="role-chip role-hero">HERO</span>
+                </div>
+                <div class="cast-name">Gundam Vidar</div>
+                <div class="cast-sub">93 mm · Tier XL</div>
+                <div class="cast-scenes">Scenes: <b>S01, S02, S03, S04, S05, S06</b></div>
+                
+              </div>
+            </div>
+            
+            <div class="cast-card">
+              <img src="../../../assets/miniature-references/ST01/ST01-U01-gundam-rx78-2.jpg" alt="Gundam" />
+              <div class="cast-meta">
+                <div class="cast-top-row">
+                  <span class="unit-code">ST01-U01</span>
+                  <span class="role-chip role-support">TEAMMATE</span>
+                </div>
+                <div class="cast-name">Gundam</div>
+                <div class="cast-sub">69 mm · Tier M</div>
+                <div class="cast-scenes">Scenes: <b>S05</b></div>
+                
+              </div>
+            </div>
+            
+            <div class="cast-card">
+              <img src="../../../assets/miniature-references/ST01/ST01-U04-chars-zaku-ii.jpg" alt="Char&#x27;s Zaku II" />
+              <div class="cast-meta">
+                <div class="cast-top-row">
+                  <span class="unit-code">ST01-U04</span>
+                  <span class="role-chip role-support">TEAMMATE</span>
+                </div>
+                <div class="cast-name">Char&#x27;s Zaku II</div>
+                <div class="cast-sub">65 mm · Tier M</div>
+                <div class="cast-scenes">Scenes: <b>S05</b></div>
+                
+              </div>
+            </div>
+            
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Scene-by-Scene 9:16 Safe-Zone &amp; Cast Storyline (6 Scenes)</div>
+      <div class="scenes-list">
+        
+            <article class="scene-card" data-scene-id="S01">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S01">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">ตัวที่คนมองข้ามใน ST01… <span class="hl-gold">แต่โคตรโกง!</span></div>
+                    <div class="phone-upper-sub">Gundam Assemble · ST01-U06 Gundam Vidar</div>
+                  </div>
+
+                  <div class="phone-stage stage-solo">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">SLEEPER S-TIER</span>
+              <span class="phone-lower-text">7 VP · HP 13 · Start TL 1 เก่งติด S-Tier ไวสุดในกล่อง!</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S01</span>
+                    <span class="scene-time">0:00–0:04</span>
+                    <span class="scene-beat">Underrated Sleeper SEO Hook (3-Layer)</span>
+                  </div>
+                  <span class="focus-badge focus-solo">SOLO HERO FOCUS</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">SOLO HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"เปิดกล่อง ST01 ใน Gundam Assemble หลายคนมองข้าม Gundam Vidar… แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้เก่งติด S-Tier ไวสุดในกล่อง! มาดูสแตตกับสกิลกันครับ"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> เปิดกล่องเอสทีศูนย์หนึ่งในกันดั้มแอสเซมเบิล หลายคนมองข้ามกันดั้มวิดาร์… แต่รู้ไหมว่าหุ่นเจ็ดวีพีตัวนี้เก่งติดเอสเทียร์ไวสุดในกล่อง! มาดูสแตตกับสกิลกันครับ</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> ตัวที่คนมองข้ามใน ST01… แต่โคตรโกง!</div>
+                      <div><b>Sub:</b> Gundam Assemble · ST01-U06 Gundam Vidar</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> SLEEPER S-TIER</div>
+                      <div><b>Text:</b> 7 VP · HP 13 · Start TL 1 เก่งติด S-Tier ไวสุดในกล่อง!</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Solo ST01-U06 Gundam Vidar (~50mm MS body on stock short-medium ~24mm vertical black flight peg, ~88–93mm tip-to-base, 48×42mm black hex base) on GM01 hex mat beside TL 1 Timeline marker and an Objective token (no other miniatures)</div>
+                    <div><b>Camera Motion:</b> Fresh Google Flow (Video -&gt; Frames, Omni 1.2 Flash 720p): Frame-0 instant hook (0 ms fade), low-angle macro dolly push-in showing rigid static Vidar (raised right Handgun, left leg Hunter&#x27;s Edge blade kicked high-right, thin Burst Saber angled down-right, stock peg) beside TL 1 marker.</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S01', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S01', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S01 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S01', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+            <article class="scene-card" data-scene-id="S02">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S02">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">สแตต + 2 อาวุธ: ไวสุดและ<span class="hl-gold">ฟัน 8 เต๋า!</span></div>
+                    <div class="phone-upper-sub">7 VP · HP 13 · Start TL 1 ไวสุดใน ST01</div>
+                  </div>
+
+                  <div class="phone-stage stage-solo">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">STATS &amp; WEAPONS</span>
+              <span class="phone-lower-text">Handguns (TL3 · 3 เต๋า → ยิงเบิ้ลฟรี TL0) | Burst Saber (TL4 · 8 เต๋า · Crit+2)</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S02</span>
+                    <span class="scene-time">0:04–0:13</span>
+                    <span class="scene-beat">Stats &amp; 2 Weapons Breakdown (Kit Intro First)</span>
+                  </div>
+                  <span class="focus-badge focus-solo">SOLO HERO FOCUS</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">SOLO HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"เริ่มที่สแตตก่อนเลย: เลือด 13 ราคาแค่ 7 VP แต่เริ่มที่ Timeline 1 เดินเปิดก่อนใครในกล่อง! อาวุธแรก Handguns ระยะ 2 ทอย 3 เต๋า ถ้ายิงเข้าได้ยิงซ้ำฟรีที่ Timeline 0 ส่วนอาวุธสอง Burst Saber ฟันประชิด 8 เต๋า ติดคริบวกอีก 2 ดาเมจ!"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> เริ่มที่สแตตก่อนเลย: เลือดสิบสาม ราคาแค่เจ็ดวีพี แต่เริ่มที่ไทม์ไลน์หนึ่ง เดินเปิดก่อนใครในกล่อง! อาวุธแรกแฮนด์กันส์ระยะสอง ทอยสามเต๋า ถ้ายิงเข้าได้ยิงซ้ำฟรีที่ไทม์ไลน์ศูนย์ ส่วนอาวุธสองเบิร์สต์เซเบอร์ฟันประชิดแปดเต๋า ติดคริบวกอีกสองดาเมจ!</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> สแตต + 2 อาวุธ: ไวสุดและฟัน 8 เต๋า!</div>
+                      <div><b>Sub:</b> 7 VP · HP 13 · Start TL 1 ไวสุดใน ST01</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> STATS &amp; WEAPONS</div>
+                      <div><b>Text:</b> Handguns (TL3 · 3 เต๋า → ยิงเบิ้ลฟรี TL0) | Burst Saber (TL4 · 8 เต๋า · Crit+2)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm vertical peg, 48×42mm black hex base) on GM01 hex board + adult fingertips (~17mm wide) sliding rigid black hex base + glossy 20mm blue/amber D10 dice rolling beside it (no other miniatures)</div>
+                    <div><b>Camera Motion:</b> Fresh Google Flow (Video -&gt; Frames, Omni 1.2 Flash 720p): overhead tabletop follow as hand slides rigid Vidar piece by its black hex base like a chess piece while glossy 20mm D10 dice tumble onto mat; zero limb/joint movement.</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S02', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S02', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S02 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S02', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+            <article class="scene-card" data-scene-id="S03">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S03">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">2 สกิลที่<span class="hl-gold">ทำให้โกง</span> (กับข้อควรระวัง!)</div>
+                    <div class="phone-upper-sub">Type-E เดินฟรี+1 เต๋า · Hunter&#x27;s Edge ผลักหลุดจุด</div>
+                  </div>
+
+                  <div class="phone-stage stage-solo">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">ABILITIES &amp; WHY OP</span>
+              <span class="phone-lower-text">คุม 2 จุด = เดินฟรี +2 ตี 9 เต๋า + ผลัก 2 ช่อง | ระวัง: ไม่มี Hover + ดาบ TL 4</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S03</span>
+                    <span class="scene-time">0:13–0:23</span>
+                    <span class="scene-beat">2 Abilities + Why It&#x27;s OP + Honest Caveat</span>
+                  </div>
+                  <span class="focus-badge focus-solo">SOLO HERO FOCUS</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">SOLO HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"ต่อด้วย 2 Ability: ถ้าทีมเราคุมครบ 2 จุด กด Alaya-Vijnana Type-E เดินฟรี 2 ช่องแถมบวก 1 เต๋า และจ่าย 1 Energy กด Hunter&#x27;s Edge ผลักศัตรูหลุดจุด 2 ช่องแถม 1 ดาเมจ! ที่มันโกงเพราะแค่ 7 VP แต่ทำได้ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟัน 9 เต๋า — ข้อเสียเดียวคือไม่มี Hover แถมดาบกิน TL 4 ครับ"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> ต่อด้วยสองอะบิลิตี้: ถ้าทีมเราคุมครบสองจุด กดอาลายาวิจญานะไทป์อี เดินฟรีสองช่องแถมบวกหนึ่งเต๋า และจ่ายหนึ่งเอ็นเนอร์จี้กดฮันเตอร์สเอดจ์ ผลักศัตรูหลุดจุดสองช่องแถมหนึ่งดาเมจ! ที่มันโกงเพราะแค่เจ็ดวีพี แต่ทำได้ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟันเก้าเต๋า — ข้อเสียเดียวคือไม่มีโฮเวอร์ แถมดาบกินไทม์ไลน์สี่ครับ</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> 2 สกิลที่ทำให้โกง (กับข้อควรระวัง!)</div>
+                      <div><b>Sub:</b> Type-E เดินฟรี+1 เต๋า · Hunter&#x27;s Edge ผลักหลุดจุด</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> ABILITIES &amp; WHY OP</div>
+                      <div><b>Text:</b> คุม 2 จุด = เดินฟรี +2 ตี 9 เต๋า + ผลัก 2 ช่อง | ระวัง: ไม่มี Hover + ดาบ TL 4</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm peg, 48×42mm hex base) macro beside TE01 rocky terrain (35–40mm tier), yellow TO01 Energy token, and Objective marker on GM01 mat (no other miniatures)</div>
+                    <div><b>Camera Motion:</b> Fresh Google Flow (Video -&gt; Frames, Omni 1.2 Flash 720p): slow 15-degree macro arc around static rigid Vidar and TE01 rock cover with subtle rack focus from Energy/Objective token to Vidar&#x27;s raised Handgun.</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S03', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S03', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S03 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S03', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+            <article class="scene-card" data-scene-id="S04">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S04">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">3 การ์ด ST01 ขโมยจุด + <span class="hl-gold">ฟัน 12 เต๋า!</span></div>
+                    <div class="phone-upper-sub">การ์ดจริงในกล่องแรก ไม่ต้องซื้อเสริม</div>
+                  </div>
+
+                  <div class="phone-stage stage-solo">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">ST01 CARD COMBO</span>
+              <span class="phone-lower-text">T12 Claiming Vengeance (ขโมยจุดระยะ 3!) · T16 Limiter Release (+3 เต๋า) · T04 Armor Shatter</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S04</span>
+                    <span class="scene-time">0:23–0:32</span>
+                    <span class="scene-beat">Must-Have ST01 Tactics Cards (Objective Theft + 12-Dice Nuke)</span>
+                  </div>
+                  <span class="focus-badge focus-solo">SOLO HERO FOCUS</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">SOLO HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลย: ใบแรก Claiming Vengeance ยิงระยะ 3 แล้วยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริมด้วย Limiter Release บวก 3 เต๋า ดัน Burst Saber ไปถึง 12 เต๋า กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกม!"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> การ์ดคู่ใจในเอสทีศูนย์หนึ่ง หยิบสามใบนี้เลย: ใบแรกเคลมมิ่งเวนเจียนซ์ ยิงระยะสามแล้วยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริมด้วยลิมิเตอร์รีลีส บวกสามเต๋า ดันเบิร์สต์เซเบอร์ไปถึงสิบสองเต๋า กับอาร์เมอร์แชตเตอร์ แปะแฟร็กเจอร์ก่อนฟันปิดเกม!</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> 3 การ์ด ST01 ขโมยจุด + ฟัน 12 เต๋า!</div>
+                      <div><b>Sub:</b> การ์ดจริงในกล่องแรก ไม่ต้องซื้อเสริม</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> ST01 CARD COMBO</div>
+                      <div><b>Text:</b> T12 Claiming Vengeance (ขโมยจุดระยะ 3!) · T16 Limiter Release (+3 เต๋า) · T04 Armor Shatter</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Blurred &amp; dimmed GM02 tabletop backdrop behind Solo ST01-U06 (~50mm MS body on stock ~24mm peg, 48×42mm hex base) + 1-by-1 large official Bandai Tactics Card spotlight overlays (ST01-T12, ST01-T16, ST01-T04, 495px height) + beat-synced Band 3 captions</div>
+                    <div><b>Camera Motion:</b> Fresh Google Flow (Video -&gt; Frames, Omni 1.2 Flash 720p): softly blurred slow top-down push-in backdrop behind static rigid Solo ST01-U06; crisp 1-by-1 card spotlight tuck animation (10f ease-out) paired with 80ms card-whoosh Micro-SFX.</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S04', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S04', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S04 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S04', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+            <article class="scene-card" data-scene-id="S05">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S05">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">ทีม 22 VP: แซ็คเปิด <span class="hl-gold">วิดาร์ปิด!</span></div>
+                    <div class="phone-upper-sub">จัดจบใน ST01 (วิดาร์ 7 · ชาร์ 7 · 78 8)</div>
+                  </div>
+
+                  <div class="phone-stage stage-multi">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                <div class="mini-fig mini-support">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U04-chars-zaku-ii.jpg" alt="Char&#x27;s Zaku II" />
+                  <span class="mini-tag">ST01-U04</span>
+                </div>
+                
+                <div class="mini-fig mini-support">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U01-gundam-rx78-2.jpg" alt="Gundam" />
+                  <span class="mini-tag">ST01-U01</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">ST01 KILL TEAM</span>
+              <span class="phone-lower-text">RX-78-2 ยึดจุดเปิด Type-E → Char แปะ Fracture → Vidar ปิดเกม (+DX01 Guncannon)</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S05</span>
+                    <span class="scene-time">0:32–0:40</span>
+                    <span class="scene-beat">The 22 VP Box-Only Kill Team (ST01 + DX01 Upgrade)</span>
+                  </div>
+                  <span class="focus-badge focus-multi">3 UNITS (VO MATCHED)</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                <div class="cpill cpill-team">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U04-chars-zaku-ii.jpg" alt="Char&#x27;s Zaku II" />
+                  <div>
+                    <div class="cpill-name">ST01-U04 · Char&#x27;s Zaku II</div>
+                    <div class="cpill-sub">TEAMMATE · 65mm</div>
+                  </div>
+                </div>
+                
+                <div class="cpill cpill-team">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U01-gundam-rx78-2.jpg" alt="Gundam" />
+                  <div>
+                    <div class="cpill-name">ST01-U01 · Gundam</div>
+                    <div class="cpill-sub">TEAMMATE · 69mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"จัดทีม 22 VP ใน ST01 ให้ RX-78-2 เดินยึดจุดเปิดสกิล Type-E ให้ Char&#x27;s Zaku II วิ่งลบอัปเกรดแปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริม DX01 จับคู่ Guncannon สายผลักชนยิ่งป่วนครับ"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> จัดทีมยี่สิบสองวีพีในเอสทีศูนย์หนึ่ง ให้อาร์เอ็กซ์เจ็ดแปดเดินยึดจุดเปิดสกิลไทป์อี ให้แซ็คชาร์วิ่งลบอัปเกรดแปะแฟร็กเจอร์ แล้วส่งกันดั้มวิดาร์พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริมดีเอ็กซ์ศูนย์หนึ่ง จับคู่กันแคนนอนสายผลักชนยิ่งป่วนครับ</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> ทีม 22 VP: แซ็คเปิด วิดาร์ปิด!</div>
+                      <div><b>Sub:</b> จัดจบใน ST01 (วิดาร์ 7 · ชาร์ 7 · 78 8)</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> ST01 KILL TEAM</div>
+                      <div><b>Text:</b> RX-78-2 ยึดจุดเปิด Type-E → Char แปะ Fracture → Vidar ปิดเกม (+DX01 Guncannon)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Exact 3-unit ST01 triangle on dark hex mat: Gundam Vidar, Char&#x27;s Zaku II (65mm), RX-78-2 (69mm) + TE01 terrain + two 20mm D10 dice</div>
+                    <div><b>Camera Motion:</b> REUSE verified assets/ep02-visuals/clips/ep02-s05.mp4 (0 Flow credits) — steady straight-in center push-in with shallow rack focus from foreground 20mm D10 dice onto the 3 rigid miniatures.</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S05', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S05', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S05 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S05', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+            <article class="scene-card" data-scene-id="S06">
+              <div class="phone-col">
+                <div class="phone-frame" aria-label="9:16 Safe Zone Preview for S06">
+                  <div class="phone-bg"></div>
+
+                  <div class="phone-upper">
+                    <div class="phone-upper-title">สรุป: <span class="hl-gold">S-TIER</span> ตัวแบก 7 VP ที่ห้ามพลาด!</div>
+                    <div class="phone-upper-sub">เร็วสุด · ขโมยจุดได้ · ฟันปิดเกมโหด</div>
+                  </div>
+
+                  <div class="phone-stage stage-solo">
+                    
+                <div class="mini-fig mini-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <span class="mini-tag">ST01-U06</span>
+                </div>
+                
+                  </div>
+
+                  <div class="phone-lower">
+                    
+            <div class="phone-lower-pill">
+              <span class="phone-lower-tag">SAVE FOR GAME NIGHT</span>
+              <span class="phone-lower-text">เซฟไว้จัดทีม ST01 ตาหน้า! (โพยการ์ดเต็มอยู่ในคอมเมนต์ปักหมุด)</span>
+            </div>
+            
+                  </div>
+
+                  <div class="sz-overlay">
+                    <div class="sz-top"><span class="sz-lbl sz-top-lbl">DO NOT PLACE · TOP 0-288px</span></div>
+                    <div class="sz-bottom"><span class="sz-lbl sz-bot-lbl">DO NOT PLACE · BOTTOM 1340-1920px</span></div>
+                    <div class="sz-left"></div>
+                    <div class="sz-right">
+                      <div class="mock-icons">
+                        <span>♥</span><span>💬</span><span>🔖</span><span>↗</span>
+                      </div>
+                    </div>
+                    <div class="sz-ig-crop-top"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-ig-crop-bot"><span>IG 4:5 FEED CROP (285px)</span></div>
+                    <div class="sz-band1-guide"><span>BAND 1 · Y:290-465</span></div>
+                    <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
+                  </div>
+                </div>
+                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+              </div>
+
+              <div class="detail-col">
+                <div class="scene-head">
+                  <div class="scene-title-group">
+                    <span class="scene-id">S06</span>
+                    <span class="scene-time">0:40–0:46</span>
+                    <span class="scene-beat">S-TIER Verdict Stamp + Single Save CTA</span>
+                  </div>
+                  <span class="focus-badge focus-solo">SOLO HERO FOCUS</span>
+                </div>
+
+                
+
+                <div class="detail-block">
+                  <div class="block-label">MINIATURE CAST IN THIS SCENE</div>
+                  <div class="cast-pills-row">
+                    
+                <div class="cpill cpill-hero">
+                  <img src="../../../assets/miniature-references/ST01/ST01-U06-gundam-vidar.jpg" alt="Gundam Vidar" />
+                  <div>
+                    <div class="cpill-name">ST01-U06 · Gundam Vidar</div>
+                    <div class="cpill-sub">SOLO HERO · 93mm</div>
+                  </div>
+                </div>
+                
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">SPOKEN THAI VOICEOVER</div>
+                  <div class="vo-box">
+                    <div class="vo-main">"สรุปเลย: Gundam Vidar คือระดับ S-Tier ใน 7 VP ที่ครบเครื่องที่สุดในกล่อง ST01 — เดินไว ขโมยจุดได้ แถมฟันปิดเกมโหด! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!"</div>
+                    <div class="vo-phonetic"><b>TTS Phonetic:</b> สรุปเลย: กันดั้มวิดาร์คือระดับเอสเทียร์ในเจ็ดวีพี ที่ครบเครื่องที่สุดในกล่องเอสทีศูนย์หนึ่ง — เดินไว ขโมยจุดได้ แถมฟันปิดเกมโหด! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีมเอสทีศูนย์หนึ่งตาหน้าได้เลยครับ!</div>
+                  </div>
+                </div>
+
+                <div class="detail-grid-2">
+                  <div class="detail-block">
+                    <div class="block-label">BAND 1 · UPPER HOOK (Y: 290–465)</div>
+                    <div class="copy-box">
+                      <div><b>Headline:</b> สรุป: S-TIER ตัวแบก 7 VP ที่ห้ามพลาด!</div>
+                      <div><b>Sub:</b> เร็วสุด · ขโมยจุดได้ · ฟันปิดเกมโหด</div>
+                    </div>
+                  </div>
+                  <div class="detail-block">
+                    <div class="block-label">BAND 3 · LOWER CALLOUT (Y: 1090–1330)</div>
+                    <div class="copy-box">
+                      <div><b>Tag:</b> SAVE FOR GAME NIGHT</div>
+                      <div><b>Text:</b> เซฟไว้จัดทีม ST01 ตาหน้า! (โพยการ์ดเต็มอยู่ในคอมเมนต์ปักหมุด)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="detail-block">
+                  <div class="block-label">VISUAL PROPS &amp; RIGID-STATUE CAMERA PLAN</div>
+                  <div class="visual-box">
+                    <div><b>Props / Setup:</b> Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm vertical peg, ~88–93mm tip-to-base, 48×42mm black hex base) dead-center hero portrait on dark matte hex mat with icy sky-blue and warm gold bokeh rim light (no other miniatures)</div>
+                    <div><b>Camera Motion:</b> Fresh Google Flow (Video -&gt; Frames, Omni 1.2 Flash 720p): slow smooth macro push-in onto rigid solo Gundam Vidar; Snappy Pop/Scale (5f) on S-TIER headline + soft Impact Micro-SFX (-15 dB).</div>
+                  </div>
+                </div>
+
+                <div class="review-bar">
+                  <div class="review-btns">
+                    <button type="button" class="btn-rev btn-approve" onclick="setSceneStatus('S06', 'approved')">Approve</button>
+                    <button type="button" class="btn-rev btn-flag" onclick="setSceneStatus('S06', 'changes')">Needs Change</button>
+                  </div>
+                  <input type="text" class="review-note" placeholder="Optional note for S06 (e.g. remove extra mini, shorten text)..." oninput="setSceneNote('S06', this.value)" />
+                </div>
+              </div>
+            </article>
+            
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Copied Markdown review feedback!</div>
+
+<script>
+  const STORAGE_KEY = "ga_storyline_review_EP_03";
+  const EP_CODE = "EP 03";
+
+  function loadState() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveState(state) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (_) {}
+  }
+
+  function applyCardState(card, data) {
+    card.classList.remove('is-approved', 'is-changes');
+    if (data.status === 'approved') card.classList.add('is-approved');
+    if (data.status === 'changes') card.classList.add('is-changes');
+    const inp = card.querySelector('.review-note');
+    if (inp && typeof data.note === 'string') inp.value = data.note;
+  }
+
+  function setSceneStatus(sceneId, status) {
+    const state = loadState();
+    state[sceneId] = state[sceneId] || {};
+    state[sceneId].status = state[sceneId].status === status ? '' : status;
+    saveState(state);
+    const card = document.querySelector(`.scene-card[data-scene-id="${sceneId}"]`);
+    if (card) applyCardState(card, state[sceneId]);
+  }
+
+  function setSceneNote(sceneId, note) {
+    const state = loadState();
+    state[sceneId] = state[sceneId] || {};
+    state[sceneId].note = note;
+    saveState(state);
+  }
+
+  function setSafeZone(mode, btn) {
+    document.body.setAttribute('data-sz', mode);
+    document.querySelectorAll('.sz-tab').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2400);
+  }
+
+  function copyReviewFeedback() {
+    const state = loadState();
+    const lines = [`### Storyline Review Feedback — ${EP_CODE}`];
+    document.querySelectorAll('.scene-card').forEach(card => {
+      const id = card.getAttribute('data-scene-id');
+      const entry = state[id] || {};
+      const st = entry.status === 'approved' ? 'APPROVED' : (entry.status === 'changes' ? 'NEEDS CHANGE' : 'PENDING');
+      const note = (entry.note || '').trim();
+      lines.push(`- **${id}** [${st}]${note ? ': ' + note : ''}`);
+    });
+    const text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast('Copied Markdown review feedback!'));
+    } else {
+      window.prompt('Copy review feedback:', text);
+    }
+  }
+
+  (function init() {
+    const state = loadState();
+    document.querySelectorAll('.scene-card').forEach(card => {
+      const id = card.getAttribute('data-scene-id');
+      if (state[id]) applyCardState(card, state[id]);
+    });
+  })();
+</script>
+</body>
+</html>

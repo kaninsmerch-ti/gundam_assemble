@@ -15,7 +15,7 @@ Shoot **one clean 9:16 master video** (1080p/60fps, 25–45 seconds, no platform
 | **TikTok Shop** | Direct impulse box & tool sales | Attach **Yellow Basket** with 2–3 exact items mentioned in the video (e.g., `ST01` + Matte Sleeves). |
 | **Shopee Video** | High-conversion voucher sales | Attach **Orange Product Tag**; pair uploads with Mid-Month (15th) and Payday / Double-Digit campaigns. |
 | **Instagram Reels** | Community debate & DM funnel | Set up ManyChat keyword trigger (*"Comment VIDAR and I'll DM you the exact squad list + shop links"*). |
-| **YouTube Shorts** | Long-tail search traffic | SEO-friendly title (*"Gundam Assemble ST01 Best Meta Squad"*) + pinned loadout comment / YouTube Shopping tag. |
+| **YouTube Shorts** | Long-tail search traffic & Gunpla cross-sell | SEO-friendly title (*"Gundam Assemble ST01 Best Meta Squad"*) + pinned loadout comment + **YouTube Shopping 4-Slot Cross-Sell Stack** (1. Featured Assemble box, 2. Companion/Pre-Order expansion, 3. `10–12%` gear like Sleeves/D10/Tray, 4. **Matching HG/FM/MG Gunpla kit** of the hero unit). Keep VO clean and `-18` to `-22 dB` BGM ducked for **YouTube Auto-Dubbing**, keep official English unit/skill names in title/description, and link Shorts via Related Video / spoken CTA to the next EP or full breakdown. |
 
 ---
 

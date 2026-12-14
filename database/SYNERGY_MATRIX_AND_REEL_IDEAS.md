@@ -48,8 +48,11 @@ Use this index whenever you want to theorycraft a new squad or answer viewer com
 - **Key Aura:** `DX01-U09` **Zeong** (and `DX01-U09A` **Zeong Head**) has **`Judgement of Zeon` (`Ongoing`)**: *"+1 to ALL non-combat Damage dealt to enemies by this unit and allied Zeon units within 4 hexes."*
 - **Every Zeon Ping That Doubles/Scales Under Zeong:**
   - `ST01-U04` **Char's Zaku II** — *Char Kick* (`Response` after Dash): **1 -> 2 guaranteed damage** (triggers on normal Dash, *Zaku Bazooka* free `TL 0` Dash, AND *Crimson Execution* `TL 0` Dash!).
-  - `DX01-U10` **Zaku Minelayer** — *Space Mine* tokens: **2 -> 3 non-combat damage per mine**! Play *Minefield Cascade* to detonate multiple mines simultaneously, or *Machine Gun* (`Crit: Push 2`) to shove enemies into mines!
+  - `DX01-U10` **Zaku Minelayer** — *Mine Cluster* (`Energy 1`) deploys 2 *Space Mine* (`DX01-U10A`) tokens: **2 -> 3 non-combat damage per mine**! Play **`Minefield Cascade` (`DX01-T19`)** to slide up to 2 mines `1 hex` ignoring terrain and detonate any number simultaneously (`3` damage each under Zeong!), or *Machine Gun* (`Crit: Push 2`) to shove enemies into mines!
   - `DX01-U11` **Oggo** (`5 VP`) — *Artillery Support* (`0-cost Response`): Deals **1 -> 2 non-combat damage** after *every* allied attack within Range 3!
+  - `DX01-U12` **Musai** — *Call to Arms* (`Command, Energy 1`): Lets an allied unit within 4 hexes deal **2 -> 3 non-combat damage** to an enemy within Range 2!
+  - `DX01-T24` **Zeonic Devotion** (`Command`) — Every allied Zeon unit pings **1 -> 2 non-combat damage** within Range 2; **`DX01-T21` Clean Shot** (`Command`) deals **1 -> 2 non-combat damage** within Range 3 (+ draw 1 card on kill)!
+  - `DX01-T25` **Colony Suppression** (`Response`) — After any enemy takes non-combat damage, automatically **`Fracture` AND `Slow` it**—turning Zeon chip pings into a `+3` combat-damage Fracture setup!
 
 ---
 
@@ -69,12 +72,13 @@ Use this index whenever you want to theorycraft a new squad or answer viewer com
   - `EX02-U01` **Gundam Aerial:** *Permet Burst* (`1 Energy Response`) **sets 1 die to a Crit** for herself OR **any ally within Range 3**! Pair Aerial with allies whose Crits inflict brutal control:
     - `PA01-U03` **Guntank** *120mm Cannons* (`Range 4, Ignores LoS, Crit: Disarm` -> guaranteed cross-wall `Disarm` on the enemy carry!).
     - `ST01-U01` **Gundam** *Vulcan Guns* / `EX02-U02` **Pharact** *Beak Foot* (`Crit: Roll 2 additional dice`).
-  - `DX01-U01` **Gundam [Committed to the End]:** *Newtype Reflexes* (`1 Energy`) turns **2 dice into Criticals**!
+  - `DX01-U01` **Gundam [Committed to the End]:** *Newtype Reflexes* (`1 Energy`) turns **2 dice into Criticals**! Pairs with *Hyper Bazooka* (`Str 7`, **Str 10** vs `9+ VP` targets, `Crit: +1 Dmg per Crit up to +4`), discounted from `TL 4` -> **`TL 1`** via **`Hyperspeed` (`DX01-T31`)** or chained with **`Three Man Team` (`DX01-T08`)** for extra `TL 1` Operation V attacks!
 
 ---
 
-### 7. Bodyguard Swaps & Anti-Response Tech
-- **`Challenge` Bodyguards:** Both `PA01-U01` **Gundam [EMS]** (`17 HP`) and `EX02-U01` **Gundam Aerial** (`16 HP`), plus generic Tactics card **`Interception` (`EX02-T09`)**, let a tank swap places with a squishy ally within Range 2 *Before Attack Roll* and absorb the hit!
+### 7. Bodyguard Swaps, Coordinated Assaults & Anti-Response Tech
+- **`Challenge` Bodyguards:** `PA01-U01` **Gundam [EMS]** (`17 HP`), `EX02-U01` **Gundam Aerial** (`16 HP`), and `DX01-U04` **GM [Federation Backbone]** (`10 HP`, `Basic Model` + `Guard` gains a `Shield Upgrade` when Challenging; **`Bold Stand` `DX01-T04`** extends its `Challenge` to **Range 4** with `Damage -2`!), plus generic Tactics card **`Interception` (`EX02-T09`)**, let a tank swap places with a squishy ally *Before Attack Roll* and absorb the hit!
+- **Coordinated Pack-Rush:** `DX01-T17` **Three-Pronged Assault** (*Rick Dom* Signature Attack: `TL 2 | Rng 3 | Str 5`, `Crit: +2 Dmg`) lets every other ally within Range 3 **Move 2 toward the target and make a free follow-up attack**!
 - **Response Shutoffs (Hard Counters to `Challenge`, `Quick Block`, `Counter Attack` & `Emergency Escape`):**
   - `EX01-U01` **Unicorn Gundam** — *Newtype Destroyer*: Enemies **cannot use Response abilities** (unit abilities) while Unicorn attacks or defends!
   - `EX04` **Gundam Deathscythe** *(Jan 2027 Preview)* — *Beam Scythe*: Prevents **all Response abilities** during the attack!

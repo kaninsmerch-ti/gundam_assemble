@@ -1,10 +1,10 @@
 {
-    "database_version": "2026-12-05",
+    "database_version": "2026-12-13",
     "summary_counts": {
         "sets": 18,
         "units": 63,
         "tactics_cards": 89,
-        "remotes_and_tokens": 17,
+        "remotes_and_tokens": 19,
         "glossary_terms": 74,
         "reference_images": 75
     },
@@ -80,9 +80,9 @@
         {
             "code": "DX01",
             "name": "Deluxe Set 01",
-            "release_window": "December 2026 (Releasing - MSRP $100)",
+            "release_window": "December 12, 2026 (Released - MSRP $100 / ¥9,900)",
             "theme": "Mobile Suit Gundam: Battle of A Baoa Qu (5v5 & Battleships)",
-            "contents_summary": "13 Miniatures (incl. White Base, Musai, Zeong + Zeong Head), 13 Unit Cards, 36 Tactics Cards (DX01-T01 to DX01-T36), Scenario Objective Cards, 2 Maps, Cardboard Terrain, D10 Dice, Tokens, Handbook",
+            "contents_summary": "13 Miniatures (incl. White Base, Musai, Zeong + Zeong Head), 13 Unit Cards (plus Ball & Oggo Reinforcement flip sides), 36 Tactics Cards (DX01-T01 to DX01-T36), Scenario Objective Cards (Operation Star One / Battle of A Baoa Qu), 2 Maps, Cardboard Terrain, D10 Dice, Tokens, Handbook",
             "bandai_item_id": "01_7198",
             "product_url": "https://global.bandai-hobby.net/en-us/item/01_7198/",
             "reference_images": [
@@ -1519,38 +1519,40 @@
             "attacks": [
                 {
                     "name": "Beam Rifle",
-                    "tl_cost": 3,
+                    "tl_cost": 2,
                     "range": "3",
                     "strength": 4,
-                    "effects": null
+                    "effects": "Critical / After Combat Damage: Fracture the target."
                 },
                 {
                     "name": "Hyper Bazooka",
                     "tl_cost": 4,
                     "range": "4",
                     "strength": 7,
-                    "effects": "Deals bonus effect / scales against enemy units worth 9+ VP (exact printed wording unverified)."
+                    "effects": "Strength +3 while targeting enemies worth 9 or more VP. Critical: Damage +1 for each Critical rolled (max. +4)."
                 }
             ],
             "abilities": [
                 {
                     "name": "Federation Icon",
                     "type": "COMMAND",
-                    "cost": null,
-                    "effect": "Grants a nearby allied Earth Federation unit a free move (exact range and Energy cost unverified)."
+                    "cost": "Energy 1",
+                    "effect": "Another allied Earth Federation unit within 4 hexes Moves 2."
                 },
                 {
                     "name": "Newtype Reflexes",
                     "type": "RESPONSE",
-                    "cost": "1 Energy",
-                    "effect": "[After Attack Roll] When this unit is attacking, turn 2 of your attack dice into Criticals."
+                    "cost": "Energy 1",
+                    "effect": "After Attack Roll: If this unit is attacking, it sets 2 of those dice to Critical."
                 }
             ],
             "mechanic_tags": [
+                "Fracture",
+                "Push_Pull_Reposition",
                 "Crit_Engine"
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U01, HP 12, VP 8, TL 4, weapons, and ability names/core mechanics via AlphaSide codex and DX01 competitive breakdown. Note: one compact Pilot Training view on AlphaSide lists Beam Rifle as Range 2, while main codex lists Range 3.",
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Last Shooting (DX01-T01) & Hyperspeed (DX01-T31). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1593,37 +1595,38 @@
                     "tl_cost": 2,
                     "range": "3",
                     "strength": 3,
-                    "effects": "Critical: [Disarm] the target."
+                    "effects": "Critical: Disarm the target."
                 },
                 {
                     "name": "Beam Rifle",
                     "tl_cost": 3,
                     "range": "3",
                     "strength": 4,
-                    "effects": "After attack: Push 2 the target. Critical: Gain [Energy 1]."
+                    "effects": "After Attack Roll: Push 2 the target. Critical: Gain Energy 1."
                 }
             ],
             "abilities": [
                 {
+                    "name": "Cowardly Shot",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Combat Damage: If this unit attacked, Slow the target."
+                },
+                {
                     "name": "Reactive Fire",
                     "type": "RESPONSE",
                     "cost": "None",
-                    "effect": "After an enemy ends its movement adjacent to this unit (including via Push or Pull, per FAQ Q.41), deal 2 [Damage] to that enemy."
-                },
-                {
-                    "name": "Cowardly Shot",
-                    "type": "RESPONSE",
-                    "cost": "1 Energy",
-                    "effect": "[After Combat Damage] When this unit is attacked, inflict [Slow] on the attacker."
+                    "effect": "After an enemy ends its movement adjacent to this unit: Deal Damage 2 to that enemy. (Triggers on Push or Pull per FAQ Q.41.)"
                 }
             ],
             "mechanic_tags": [
                 "Slow",
                 "Disarm",
-                "Push_Pull_Reposition"
+                "Push_Pull_Reposition",
+                "Direct_Or_Chip_Dmg"
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U02, HP 14, VP 8, TL 2, weapons, FAQ Q.41 ruling on Reactive Fire, and DX01 video review breakdown. One AlphaSide summary listed 240mm Low-Recoil Cannon as TL 3 while video review states TL 2.",
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Cowardly Reflex (DX01-T02). Verbatim text verified post-DX01 release via gundam-rules.com (resolves prior TL/Cowardly Shot discrepancies).",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1663,25 +1666,37 @@
             "attacks": [
                 {
                     "name": "Quadruple Bop Missile",
-                    "tl_cost": null,
+                    "tl_cost": 2,
                     "range": "SP",
                     "strength": 3,
-                    "effects": "Area of Effect (7-hex cluster: target hex plus 6 surrounding hexes). Critical: [Damage +1]."
+                    "effects": "Area of Effect (7-hex cluster: target hex plus 6 surrounding hexes). Critical: Damage +1."
                 },
                 {
                     "name": "120mm Low-Recoil Cannons",
                     "tl_cost": 4,
                     "range": "4",
                     "strength": 7,
-                    "effects": "Ignores Line of Sight. Critical: [Disarm] the target."
+                    "effects": "Critical: Disarm the target."
                 }
             ],
             "abilities": [
                 {
+                    "name": "Long Range Assault",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "120mm Low-Recoil Cannons gains Range +3 and ignores Line of Sight this activation."
+                },
+                {
                     "name": "Entrenched",
                     "type": "ONGOING",
                     "cost": "None",
-                    "effect": "While this unit is on or adjacent to an Objective, it gains [Strength +2] and cannot be moved by enemies."
+                    "effect": "While this unit is on or adjacent to an Objective, it gains Strength +2 and can't be moved by enemies."
+                },
+                {
+                    "name": "Fueled",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After this unit deploys: It gains Energy 1."
                 }
             ],
             "mechanic_tags": [
@@ -1690,8 +1705,8 @@
                 "Ignore_LoS",
                 "Objective_Garrison"
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U03, HP 11, VP 7, TL 3, weapon Range/Strength, and Entrenched ability via AlphaSide codex/drill and DX01 review. Exact DX01 TL cost for Quadruple Bop Missile and any secondary ability unverified.",
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Dig In (DX01-T03). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1731,33 +1746,48 @@
             "attacks": [
                 {
                     "name": "Beam Spray Gun",
-                    "tl_cost": null,
+                    "tl_cost": 2,
                     "range": "3",
                     "strength": 2,
-                    "effects": null
+                    "effects": "Accuracy +1. Critical: Push 1 the target."
                 },
                 {
                     "name": "Beam Saber",
-                    "tl_cost": null,
+                    "tl_cost": 3,
                     "range": "1",
                     "strength": 6,
-                    "effects": null
+                    "effects": "Critical: Destroy 1 Upgrade on the target."
                 }
             ],
             "abilities": [
                 {
+                    "name": "Guard",
+                    "type": "RESPONSE",
+                    "cost": "Energy 1",
+                    "effect": "After Attack Roll: If this unit used Challenge this attack, it gains 1 Shield Upgrade."
+                },
+                {
                     "name": "Basic Model",
-                    "type": "ONGOING",
+                    "type": "RESPONSE",
                     "cost": "None",
-                    "effect": "Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48)."
+                    "effect": "When this unit is defeated: It takes 1 less Timeline penalty."
+                },
+                {
+                    "name": "Challenge",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender."
                 }
             ],
             "mechanic_tags": [
+                "Push_Pull_Reposition",
+                "Upgrade_Synergy",
+                "Anti_Upgrade",
                 "Challenge_Guard",
                 "Swarm_MassProduced"
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U04, HP 10, VP 6, TL 1, weapon names/range/strength via AlphaSide codex, and Basic Model ability via gundam-rules.com FAQ Q.48. Weapon TL costs, critical effects, and any additional printed ability (noted in reviews for Challenge/Earth Federation coordination) unverified.",
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Bold Stand (DX01-T04). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1797,18 +1827,39 @@
             "attacks": [
                 {
                     "name": "180mm Cannon",
-                    "tl_cost": null,
+                    "tl_cost": 2,
                     "range": "3",
                     "strength": 3,
-                    "effects": null
+                    "effects": "Critical: Gain Energy 1."
                 }
             ],
-            "abilities": [],
-            "mechanic_tags": [
-                "Swarm_MassProduced"
+            "abilities": [
+                {
+                    "name": "Emergency Repairs",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Another allied unit within Range 3 Repairs Damage 1 for each Garrison you've Rescued."
+                },
+                {
+                    "name": "Attitude Control Vernier",
+                    "type": "RESPONSE",
+                    "cost": "None",
+                    "effect": "After this unit Rescues a Garrison: Move 2."
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
+                }
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U05, HP 10, VP 5, TL 2, and 180mm Cannon (Range 3, Strength 3) via AlphaSide codex. Exact weapon TL cost, critical effect, and unit abilities unverified.",
+            "mechanic_tags": [
+                "Swarm_MassProduced",
+                "Objective_Garrison",
+                "Hover"
+            ],
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Ball Reinforcements (DX01-T05), which deploys Ball Reinforcement (DX01-U05A, HP 5 / VP 5). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1849,18 +1900,18 @@
             "attacks": [
                 {
                     "name": "2-Barrel Main Guns",
-                    "tl_cost": null,
+                    "tl_cost": 5,
                     "range": "5",
                     "strength": 10,
-                    "effects": "Critical: +1 [Damage] for each [Crit] rolled (+4 max)."
+                    "effects": "Critical: Damage +1 for each Critical rolled (max. +4)."
                 }
             ],
             "abilities": [
                 {
                     "name": "Battlefield Assistance",
                     "type": "COMMAND",
-                    "cost": "1 Energy",
-                    "effect": "Another allied unit within 4 hexes Repairs 2 [Damage]."
+                    "cost": "Energy 1",
+                    "effect": "Another allied unit within 4 hexes Repairs Damage 2."
                 },
                 {
                     "name": "Carrier",
@@ -1870,8 +1921,8 @@
                 }
             ],
             "mechanic_tags": [],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U06, HP 30, VP 15, TL 5, and verbatim abilities via AlphaSide codex, Field Manual Carrier rules, and r/gundamassemble card transcription. Note: AlphaSide codex lists 2-Barrel Main Guns as rng:5 str:10, whereas one Reddit comment transposed TL cost/Strength as Range 5, Strength 5, TL Cost 10; tl_cost left null due to discrepancy.",
+            "verification_status": "verified",
+            "notes": "Official DX01 Earth Federation Carrier battleship (3-hex base). Verbatim stats, TL 5 weapon cost, and abilities verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1921,29 +1972,29 @@
                     "tl_cost": 3,
                     "range": "3",
                     "strength": 5,
-                    "effects": "Critical: [Damage +1]."
+                    "effects": "Critical: Damage +1."
                 }
             ],
             "abilities": [
                 {
                     "name": "Push Through",
                     "type": "COMMAND",
-                    "cost": null,
-                    "effect": "Allows this unit to move and push an adjacent enemy back (exact cost/wording unverified)."
+                    "cost": "Energy 1",
+                    "effect": "Move 1. Push 2 an adjacent enemy unit."
                 },
                 {
                     "name": "Basic Model",
-                    "type": "ONGOING",
+                    "type": "RESPONSE",
                     "cost": "None",
-                    "effect": "Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48)."
+                    "effect": "When this unit is defeated: It takes 1 less Timeline penalty."
                 }
             ],
             "mechanic_tags": [
                 "Push_Pull_Reposition",
                 "Swarm_MassProduced"
             ],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U07, HP 9, VP 5, TL 1, and both weapons (including TL costs and critical effects) via AlphaSide match render and DX01 video review; Basic Model confirmed in FAQ Q.48; exact cost/wording of Push Through partial.",
+            "verification_status": "verified",
+            "notes": "Signature Tactics: Veteran Swing (DX01-T16). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -1993,7 +2044,7 @@
                     "tl_cost": 4,
                     "range": "4",
                     "strength": 7,
-                    "effects": "[After Attack Roll] Destroy 1 Upgrade on the target."
+                    "effects": "After Attack Roll: Destroy 1 Upgrade on the target. Critical: Damage +1."
                 }
             ],
             "abilities": [
@@ -2018,7 +2069,7 @@
                 "Swarm_MassProduced"
             ],
             "verification_status": "verified",
-            "notes": "Fully verified across AlphaSide match render and DX01 competitive breakdown.",
+            "notes": "Signature Tactics: Three-Pronged Assault (DX01-T17). Fully verified via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -2099,7 +2150,7 @@
                 "Transform_Or_CheatDeath"
             ],
             "verification_status": "verified",
-            "notes": "Verbatim card text verified from AlphaSide match interface and gundam-rules.com / redcomet.dev FAQ Q.42.",
+            "notes": "Verbatim card text verified from AlphaSide match interface and gundam-rules.com / redcomet.dev FAQ Q.42. Signature Tactics: Dominion of Zeong (DX01-T18).",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -2224,16 +2275,16 @@
             ],
             "abilities": [
                 {
-                    "name": "Mine Pack Thrusters",
+                    "name": "Mine Cluster",
                     "type": "COMMAND",
-                    "cost": null,
-                    "effect": "Move 1 towards or away from an allied Space Mine within [Range 3]. Add any number of allied Space Mines this unit is on or adjacent to to its supply."
+                    "cost": "Energy 1",
+                    "effect": "Deploy up to 2 Space Mines on empty hexes within Range 3."
                 },
                 {
-                    "name": "Deploy Space Mines (exact ability title unverified)",
+                    "name": "Mine Pack Thrusters",
                     "type": "COMMAND",
-                    "cost": null,
-                    "effect": "Places up to 2 Space Mine tokens from this unit's finite supply onto the battlefield. Triggered mines deal 2 non-combat [Damage] attributed to Zaku Minelayer and are removed."
+                    "cost": "None",
+                    "effect": "Move 1 towards or away from an allied Space Mine within Range 3. Add any number of allied Space Mines this unit is on or adjacent to to its supply."
                 }
             ],
             "mechanic_tags": [
@@ -2241,8 +2292,8 @@
                 "Push_Pull_Reposition",
                 "Direct_Or_Chip_Dmg"
             ],
-            "verification_status": "partial",
-            "notes": "Also referred to in FAQ Q.11 as 'Zaku II: Minelayer'. Verified ID DX01-U10, HP 12, VP 7, TL 2, exact weapon stats/TL costs/crits, and verbatim Mine Pack Thrusters text via AlphaSide; exact title/cost of mine-deployment ability unverified.",
+            "verification_status": "verified",
+            "notes": "Also referred to in FAQ Q.11 as 'Zaku II: Minelayer'. Paired with Space Mines (DX01-U10A). Signature Tactics: Minefield Cascade (DX01-T19). Verbatim text verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -2300,15 +2351,22 @@
                     "type": "RESPONSE",
                     "cost": "None",
                     "effect": "[After Combat Damage] Deal [Damage 1] to each enemy within [Range 3] that was attacked by another ally. (Requires Line of Sight to the enemy unit attacked, not to the attacking ally, per Field Manual.)"
+                },
+                {
+                    "name": "Hover",
+                    "type": "ONGOING",
+                    "cost": "None",
+                    "effect": "This unit ignores terrain movement penalties."
                 }
             ],
             "mechanic_tags": [
                 "Disarm",
                 "AoE_MultiTarget",
-                "Swarm_MassProduced"
+                "Swarm_MassProduced",
+                "Hover"
             ],
             "verification_status": "verified",
-            "notes": "Verbatim text verified from AlphaSide match interface render and redcomet.dev Field Manual rulings.",
+            "notes": "Signature Tactics: Oggo Reinforcements (DX01-T20), which deploys Oggo Reinforcement (DX01-U11A, HP 4 / VP 5). Verbatim text verified via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -2348,13 +2406,19 @@
             "attacks": [
                 {
                     "name": "Twin Mega Particle Gun",
-                    "tl_cost": null,
+                    "tl_cost": 5,
                     "range": "5",
                     "strength": 13,
-                    "effects": null
+                    "effects": "Strength +3 when targeting Carriers. Critical: Damage +1 for each Critical rolled (max. +4)."
                 }
             ],
             "abilities": [
+                {
+                    "name": "Call to Arms",
+                    "type": "COMMAND",
+                    "cost": "Energy 1",
+                    "effect": "Another allied unit within 4 hexes deals Damage 2 to an enemy unit within Range 2 of it."
+                },
                 {
                     "name": "Carrier",
                     "type": "ONGOING",
@@ -2362,9 +2426,11 @@
                     "effect": "This unit ignores terrain movement penalties and enemies while moving, and cannot be moved by other effects. Allied units may deploy adjacent to this Carrier's middle hex and activate immediately."
                 }
             ],
-            "mechanic_tags": [],
-            "verification_status": "partial",
-            "notes": "Verified ID DX01-U12, HP 20, VP 12, TL 5, Twin Mega Particle Gun (Range 5, Strength 13), and Carrier rules via AlphaSide codex and redcomet.dev Field Manual. Exact weapon TL cost, critical effect, and ship-specific Command ability unverified.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified",
+            "notes": "Official DX01 Zeon Carrier cruiser (2-hex base). Verbatim stats, TL 5 weapon, and Call to Arms ability verified post-DX01 release via gundam-rules.com.",
             "miniature_reference": {
                 "primary_image": "assets/miniature-references/DX01/DX01-group-painted.jpg",
                 "additional_images": [
@@ -4520,10 +4586,10 @@
             "id": "DX01-T01",
             "set": "DX01",
             "name": "Last Shooting",
-            "type": "Response / Attack",
-            "requirements": "Signature: Gundam [Committed to the End]",
-            "cost": "4 TL",
-            "effect": "When Gundam would be defeated by an attacker, before returning it to your Reserve, make this attack (Range 5). Critical: Damage +5.",
+            "type": "Attack / Response",
+            "requirements": "Signature: Gundam (Committed to the End)",
+            "cost": "TL 0",
+            "effect": "Attack (TL 0 | Range 4 | Strength 5). When Gundam would be defeated by an attacker, before returning it to your Reserve, make this attack. Critical: Damage +5.",
             "mechanic_tags": [
                 "Transform_Or_CheatDeath"
             ],
@@ -4534,9 +4600,9 @@
             "set": "DX01",
             "name": "Cowardly Reflex",
             "type": "Response",
-            "requirements": "Signature: Guncannon [Bastion of Fire]",
+            "requirements": "Signature: Guncannon (Bastion of Fire)",
             "cost": "None",
-            "effect": "After an enemy unit ends its movement within [Range 3] of Guncannon, Guncannon moves up to 3 hexes.",
+            "effect": "After an enemy ends its movement within Range 3 of Guncannon: Guncannon Moves 3.",
             "mechanic_tags": [
                 "Push_Pull_Reposition"
             ],
@@ -4547,182 +4613,201 @@
             "set": "DX01",
             "name": "Dig In",
             "type": "Command",
-            "requirements": "Earth Federation / Guntank (exact requirement on official DB)",
+            "requirements": "Signature: Guntank (Long-Range Support)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T03) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Guntank captures an Objective it is on or adjacent to. Then, it makes an additional Quadruple Bop Missile attack at Timeline 1.",
+            "mechanic_tags": [
+                "Objective_Garrison",
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T04",
             "set": "DX01",
             "name": "Bold Stand",
-            "type": "Response / Command",
-            "requirements": "Earth Federation (exact requirement on official DB)",
+            "type": "Response",
+            "requirements": "Signature: GM (Federation Backbone)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T04) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Before Attack Roll: GM may use Challenge on units within Range 4 for this attack. GM is dealt Damage -2 this attack.",
+            "mechanic_tags": [
+                "Challenge_Guard"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T05",
             "set": "DX01",
             "name": "Ball Reinforcements",
             "type": "Command",
-            "requirements": "Earth Federation / Ball (exact requirement on official DB)",
+            "requirements": "Signature: Ball (Tactical Pod)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T05) indexed on Bandai Hobby /data/ and gundam-rules.com; deploys/supports Ball reinforcements (full verbatim text pending transcription).",
+            "effect": "Add a Ball Reinforcement (DX01-U05A) to your Reserve and place its Timeline token at the end of the next round. After it is defeated, remove both the unit and its Timeline token from the game.",
             "mechanic_tags": [
                 "Swarm_MassProduced"
             ],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T06",
             "set": "DX01",
             "name": "Federation Advance",
             "type": "Command",
-            "requirements": "Earth Federation",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T06) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Each allied Earth Federation unit Moves 1, ignoring Engagement and terrain penalties. Your active unit's next attack this activation gains Strength +2.",
+            "mechanic_tags": [
+                "Push_Pull_Reposition"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T07",
             "set": "DX01",
             "name": "Pin Down",
-            "type": "Command / Response",
-            "requirements": "Earth Federation",
+            "type": "Command",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T07) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your active unit applies Slow to an enemy unit within Range 2. Then, your active unit and each other allied unit within Range 2 of that unit gains Energy 1.",
+            "mechanic_tags": [
+                "Slow"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T08",
             "set": "DX01",
             "name": "Three Man Team",
-            "type": "Command / Response",
-            "requirements": "Earth Federation",
+            "type": "Command",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T08) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your allied (RX-78-2) Gundam, (RX-77-2) Guncannon, and (RX-75) Guntank may each make an additional Timeline 2 attack at Timeline 1.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T09",
             "set": "DX01",
             "name": "White Base Support",
             "type": "Command",
-            "requirements": "Earth Federation / White Base",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T09) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "An allied Garrison Moves 2. Then, if it is adjacent to an allied unit, Rescue it. If you've Rescued 3 or more Garrisons, draw 1 card.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T10",
             "set": "DX01",
             "name": "Federation Fire",
-            "type": "Command / Response",
-            "requirements": "Earth Federation",
+            "type": "Response",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T10) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
+            "effect": "Before Attack Roll: The attacking Earth Federation unit gains Strength +4 this attack.",
             "mechanic_tags": [],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T11",
             "set": "DX01",
             "name": "Federation Shield",
-            "type": "Command",
-            "requirements": "Earth Federation",
+            "type": "Response",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Defensive/Challenge support Tactics card for Earth Federation units (exact printed wording on official Bandai Hobby /data/ DB).",
+            "effect": "After Attack Roll: An allied Earth Federation defender is dealt Damage -2 this attack and gains 1 Shield Upgrade.",
             "mechanic_tags": [
-                "Challenge_Guard"
+                "Upgrade_Synergy"
             ],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T12",
             "set": "DX01",
             "name": "Formation Defense",
             "type": "Response",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "Requires Earth Federation",
             "cost": "None",
-            "effect": "Defensive Tactics card that mitigates damage / protects clustered allied formations, including against Area of Effect (AoE) attacks (exact printed wording on official Bandai Hobby /data/ DB).",
+            "effect": "After Attack Roll: Each defender is dealt Damage -3 this attack.",
             "mechanic_tags": [
                 "AoE_MultiTarget"
             ],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T13",
             "set": "DX01",
             "name": "Contest Ground",
             "type": "Command",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Neutral objective-control Tactics card interacting with contesting/securing Objectives (exact printed wording on official Bandai Hobby /data/ DB).",
+            "effect": "Your active unit contests an Objective it is on or adjacent to.",
             "mechanic_tags": [
                 "Objective_Garrison"
             ],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T14",
             "set": "DX01",
             "name": "Patch System",
             "type": "Command",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T14) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
+            "effect": "Your active unit Repairs Damage 2 and removes all status effects.",
             "mechanic_tags": [],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T15",
             "set": "DX01",
             "name": "Defensive Matrix",
             "type": "Response",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T15) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
+            "effect": "After Attack Roll: If this attack is Timeline 3 or less, it deals Damage -4.",
             "mechanic_tags": [],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T16",
             "set": "DX01",
             "name": "Veteran Swing",
-            "type": "Response / Command",
-            "requirements": "Zeon / Zaku I (exact requirement on official DB)",
+            "type": "Response",
+            "requirements": "Signature: Zaku I (Early Prototype)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T16) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "After Attack Roll: If Zaku I is attacking, set 1 die to a Critical. Increase collision Damage dealt by it this activation by 1.",
+            "mechanic_tags": [
+                "Crit_Engine",
+                "Push_Pull_Reposition"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T17",
             "set": "DX01",
             "name": "Three-Pronged Assault",
-            "type": "Command / Response",
-            "requirements": "Zeon / Rick Dom (exact requirement on official DB)",
-            "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T17) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "type": "Attack",
+            "requirements": "Signature: Rick Dom (Charging Bulwark)",
+            "cost": "TL 2",
+            "effect": "Attack (TL 2 | Range 3 | Strength 5). After Combat Damage: Each other allied unit within Range 3 of this unit Moves 2 towards the target, then may make an attack against the target. Critical: Damage +2.",
+            "mechanic_tags": [
+                "Extra_Action_TL0",
+                "Push_Pull_Reposition"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T18",
             "set": "DX01",
             "name": "Dominion of Zeong",
             "type": "Command",
-            "requirements": "Signature: Zeong [Zeon's Final Weapon]",
+            "requirements": "Signature: Zeong (Zeon's Final Weapon)",
             "cost": "None",
-            "effect": "Zeong deals Damage 1 to each enemy within Range 3. (Scales to Damage 2 per enemy under Zeong's Judgement of Zeon aura!)",
+            "effect": "Zeong deals Damage 1 to each enemy within Range 3. (Scales to Damage 2 per enemy under Zeong's Judgement of Zeon aura.)",
             "mechanic_tags": [
                 "AoE_MultiTarget",
                 "Direct_Or_Chip_Dmg"
@@ -4734,11 +4819,12 @@
             "set": "DX01",
             "name": "Minefield Cascade",
             "type": "Command",
-            "requirements": "Signature: Zaku Minelayer [Minefield Architect]",
+            "requirements": "Signature: Zaku Minelayer (Minefield Architect)",
             "cost": "None",
-            "effect": "Choose any number of allied Space Mines to trigger/resolve their effects.",
+            "effect": "Up to two allied Space Mines Move 1 ignoring terrain penalties. Then, Detonate any number of allied Space Mines.",
             "mechanic_tags": [
-                "Direct_Or_Chip_Dmg"
+                "Direct_Or_Chip_Dmg",
+                "Push_Pull_Reposition"
             ],
             "verification_status": "verified"
         },
@@ -4747,99 +4833,117 @@
             "set": "DX01",
             "name": "Oggo Reinforcements",
             "type": "Command",
-            "requirements": "Zeon / Oggo",
+            "requirements": "Signature: Oggo (Last Reserves)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T20) indexed on Bandai Hobby /data/; deploys/supports Oggo reinforcements (full verbatim text pending transcription).",
+            "effect": "Add an Oggo Reinforcement (DX01-U11A) to your Reserve and place its Timeline token at the end of the next round. After it is defeated, remove both the unit and its Timeline token from the game.",
             "mechanic_tags": [
                 "Swarm_MassProduced"
             ],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T21",
             "set": "DX01",
             "name": "Clean Shot",
-            "type": "Response / Command",
-            "requirements": "Zeon / Any (exact requirement on official DB)",
+            "type": "Command",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T21) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your active unit deals Damage 1 to an enemy unit within Range 3. If this defeats it, draw 1 card.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T22",
             "set": "DX01",
             "name": "Guerrilla Tactics",
-            "type": "Command / Response",
-            "requirements": "Zeon",
+            "type": "Command",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official Zeon Tactics Card (DX01-T22) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "An allied Garrison Moves 2. Then, it deals Damage 2 to an adjacent enemy.",
+            "mechanic_tags": [
+                "Objective_Garrison",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T23",
             "set": "DX01",
             "name": "Through the Debris",
             "type": "Command",
-            "requirements": "Zeon",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T23) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your active Zeon unit's next attack this activation gains Strength +2 and ignores Line of Sight.",
+            "mechanic_tags": [
+                "Ignore_LoS"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T24",
             "set": "DX01",
             "name": "Zeonic Devotion",
-            "type": "Command / Response",
-            "requirements": "Zeon",
+            "type": "Command",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T24) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Each allied Zeon unit deals Damage 1 to an enemy within Range 2.",
+            "mechanic_tags": [
+                "AoE_MultiTarget",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T25",
             "set": "DX01",
             "name": "Colony Suppression",
-            "type": "Command / Response",
-            "requirements": "Zeon",
+            "type": "Response",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T25) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "After an enemy unit is dealt non-combat Damage: Fracture and Slow it.",
+            "mechanic_tags": [
+                "Fracture",
+                "Slow",
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T26",
             "set": "DX01",
             "name": "Zaku Ambush Tactics",
-            "type": "Command / Response",
-            "requirements": "Zeon",
+            "type": "Response",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official Zeon Tactics Card (DX01-T26) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "After an enemy ends its movement within Range 3 of an allied Zeon unit: That allied unit makes an attack against that enemy.",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T27",
             "set": "DX01",
             "name": "Zeon Fortification",
-            "type": "Command / Response",
-            "requirements": "Zeon",
+            "type": "Response",
+            "requirements": "Requires Zeon",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T27) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "After Attack Roll: A defender is dealt Damage -2 this attack. Then, if it survives this attack, it deals Damage 2 to the attacker.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T28",
             "set": "DX01",
             "name": "Focus",
             "type": "Command",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Active unit gains [Energy 1].",
+            "effect": "Your active unit gains Energy 1.",
             "mechanic_tags": [],
             "verification_status": "verified"
         },
@@ -4847,41 +4951,45 @@
             "id": "DX01-T29",
             "set": "DX01",
             "name": "Shoulder Bash",
-            "type": "Command / Response",
-            "requirements": "None (Generic / Neutral)",
+            "type": "Command",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T29) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your active unit Pushes 2 an adjacent enemy.",
+            "mechanic_tags": [
+                "Push_Pull_Reposition"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T30",
             "set": "DX01",
             "name": "Underdog Strike",
             "type": "Response",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "None (Generic / Any squad)",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T30) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
+            "effect": "Before Attack Roll: The attacker gains Strength +4 this attack if it is worth fewer VP than any defenders.",
             "mechanic_tags": [],
-            "verification_status": "partial"
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T31",
             "set": "DX01",
             "name": "Hyperspeed",
             "type": "Command",
-            "requirements": "None (Generic / Neutral)",
+            "requirements": "Signature: Gundam (Committed to the End) / Scenario: Operation Star One",
             "cost": "None",
-            "effect": "Official DX01 Tactics Card (DX01-T31) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Gundam's Hyper Bazooka costs Timeline -3 this activation (min. 1).",
+            "mechanic_tags": [
+                "Extra_Action_TL0"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T32",
             "set": "DX01",
             "name": "Amuro's Guidance",
             "type": "Command",
-            "requirements": "Earth Federation (Scenario / A Baoa Qu)",
+            "requirements": "Earth Federation (Scenario: Operation Star One)",
             "cost": "None",
             "effect": "Two allied Evacuation Launches Move 2. Then, draw 1 card.",
             "mechanic_tags": [
@@ -4893,45 +5001,55 @@
             "id": "DX01-T33",
             "set": "DX01",
             "name": "N Field Assault",
-            "type": "Command / Scenario",
-            "requirements": "Earth Federation (A Baoa Qu Scenario)",
+            "type": "Command",
+            "requirements": "Earth Federation (Scenario: Operation Star One)",
             "cost": "None",
-            "effect": "Official DX01 Scenario Tactics Card (DX01-T33) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Your active unit gains 1 Upgrade of your choice. If you control the Vantage Point, that unit gains 1 Upgrade of each type instead.",
+            "mechanic_tags": [
+                "Upgrade_Synergy",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T34",
             "set": "DX01",
             "name": "Casval's Vengeance",
-            "type": "Command / Scenario",
-            "requirements": "Zeon (A Baoa Qu Scenario)",
+            "type": "Command",
+            "requirements": "Zeon / Zeong (Scenario: Operation Star One)",
             "cost": "None",
-            "effect": "Official DX01 Scenario Tactics Card (DX01-T34) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Zeong Moves 2. If Zeong is adjacent to Kycilia's Command Post and it is Phase 2, remove Kycilia's Command Post from the battlefield and gain 10 VP.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T35",
             "set": "DX01",
             "name": "Kycilia's Final Stand",
-            "type": "Command / Scenario",
-            "requirements": "Zeon (A Baoa Qu Scenario)",
+            "type": "Command",
+            "requirements": "Zeon (Scenario: Operation Star One)",
             "cost": "None",
-            "effect": "Official DX01 Scenario Tactics Card (DX01-T35) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "Deal Damage 1 to up to two enemy units within Range 3 of an Objective you control. If Kycilia's Command Post is still on the battlefield, draw 1 card.",
+            "mechanic_tags": [
+                "Direct_Or_Chip_Dmg",
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX01-T36",
             "set": "DX01",
             "name": "N Field Defense",
-            "type": "Response / Scenario",
-            "requirements": "Zeon (A Baoa Qu Scenario)",
+            "type": "Response",
+            "requirements": "Zeon (Scenario: Operation Star One)",
             "cost": "None",
-            "effect": "Official DX01 Scenario Tactics Card (DX01-T36) indexed on Bandai Hobby /data/; full verbatim text pending transcription.",
-            "mechanic_tags": [],
-            "verification_status": "partial"
+            "effect": "When an allied unit redeploys: It redeploys on or adjacent to the Vantage Point.",
+            "mechanic_tags": [
+                "Objective_Garrison"
+            ],
+            "verification_status": "verified"
         },
         {
             "id": "DX02-T-UNNUMBERED-STRIKER-PACK-BARRAGE",
@@ -5062,12 +5180,28 @@
             "rules_text": "Note: EX02 contains exactly 9 Tactics cards (EX02-T01 through EX02-T09); 'Remote Weapon System' is the rules reference / card type introduced in EX02 rather than a 10th Tactics card. General RWS Rules: (1) RWS start in their parent unit's supply and are deployed/repositioned onto empty hexes via Direct abilities or Tactics cards. (2) RWS do not block Line of Sight or movement, but units cannot end movement in an RWS hex. (3) RWS do not count as standard units for Engagement or Objective control. (4) Enemy units can target and destroy RWS (each EX02 RWS has HP 1 and yields VP 2 when defeated, returning to its owner's supply so it can be redeployed later; it also returns to supply if its parent unit is defeated)."
         },
         {
-            "id": "DX01-TOKEN-SPACE-MINE",
+            "id": "DX01-U10A",
             "set": "DX01",
             "name": "Space Mine",
             "category": "Unit Token",
             "associated_unit": "DX01-U10 Zaku Minelayer [Minefield Architect]",
-            "rules_text": "Finite specialized hazard token accompanying Zaku Minelayer (substitutes may not be used if supply runs out, per FAQ Q.11). Deals 2 non-combat [Damage] attributed to Zaku Minelayer when triggered by enemy movement and is removed; can be returned to supply via Mine Pack Thrusters or triggered via Minefield Cascade."
+            "rules_text": "Finite specialized hazard token accompanying Zaku Minelayer (DX01-U10; substitutes may not be used if supply runs out, per FAQ Q.11). After an enemy unit ends a movement on or adjacent to an allied Space Mine, detonate that Space Mine to deal Damage 2 (non-combat, attributed to Zaku Minelayer) to each enemy on or adjacent to it and return it to supply. Can be moved/recalled via Mine Pack Thrusters or moved/detonated via Minefield Cascade (DX01-T19)."
+        },
+        {
+            "id": "DX01-U05A",
+            "set": "DX01",
+            "name": "Ball (Reinforcement)",
+            "category": "Reinforcement Unit Card",
+            "associated_unit": "DX01-U05 Ball [Tactical Pod] / DX01-T05 Ball Reinforcements",
+            "rules_text": "Model: RB-79 | Stats: HP 5, VP 5, TL 2 | Traits: Tactical Pod, Earth Federation, Mass Produced, Reinforcement. Weapon: 180mm Cannon (TL 2 | Range 3 | Strength 3 | Critical: Gain Energy 1). Abilities: Emergency Repairs (COMMAND, Energy 1), Attitude Control Vernier (RESPONSE), Hover (ONGOING). Deployed to Reserve via Ball Reinforcements (DX01-T05); removed from the game with its Timeline token when defeated."
+        },
+        {
+            "id": "DX01-U11A",
+            "set": "DX01",
+            "name": "Oggo (Reinforcement)",
+            "category": "Reinforcement Unit Card",
+            "associated_unit": "DX01-U11 Oggo [Last Reserves] / DX01-T20 Oggo Reinforcements",
+            "rules_text": "Model: MP-02A | Stats: HP 4, VP 5, TL 2 | Traits: Last Reserves, Zeon, Mass Produced, Reinforcement. Weapon: 120mm Machine Gun (TL 2 | Range 3 | Strength 3 | Critical: Disarm the target). Abilities: Saturated Fire (COMMAND, Energy 1), Artillery Support (RESPONSE), Hover (ONGOING). Deployed to Reserve via Oggo Reinforcements (DX01-T20); removed from the game with its Timeline token when defeated."
         },
         {
             "id": "DX01-A01",
@@ -5541,7 +5675,7 @@
     "official_data_portal": {
         "portal_url": "https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/",
         "enrich_gameplay_url": "https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/enrich-gameplay/",
-        "last_audited": "2026-12-05",
+        "last_audited": "2026-12-13",
         "core_rulebook": "GUNDAM ASSEMBLE Official Core Rulebook (Ver. 1.1)",
         "dx01_new_rules_announcement": "2026-11-27 (adds Battleship/Carrier rules and Impassable Terrain rules applying to DX01 and online scenarios)",
         "printable_2d_maps": [

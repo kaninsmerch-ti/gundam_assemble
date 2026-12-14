@@ -8,8 +8,10 @@ Quick reference for executing the `gundam-assemble-reel-production` skill consis
 - **No Product Pitch in 0–3s:** Open with a relatable hobby pain point (*"สายต่อกันพลาเคยเป็นปะ..."*), an outsider question (*"กาชาปองหรือ Warhammer กันดั้ม?"*), or a live dramatic tabletop turn — never a Bandai TV ad announcement.
 - **Honesty Kills Ad-Blocker (*ติเพื่อให้อวยเนียน*):** Mention 1–2 genuine real-player quirks (paper terrain creases, unpainted grey plastic, tiny 5cm size, stock shortages) before explaining why the game is fun.
 - **Peer-to-Peer Spoken Thai:** Use natural phrasing (`เคยเป็นปะ`, `เอาจริงนะ`, `ตอนแรกก็ลังเล`, `งบพันต้นๆ`) instead of stiff textbook Thai (`คุณ...`, `ครบจบในกล่องเดียว`, `การันตี`).
-- **One Clear Angle Per Video:** Do not dump 8 specs into one 30s video. Target `32–45s` natural conversational pace (`+6%` to `+8%` on `th-TH-NiwatNeural` for stories; `+10%` for punchy tips/PSAs).
-- **Rotate Format Every Episode:** Alternate between *Honest Hobby Friend* (Option A), *Buyer Warning PSA*, *Live 1-Turn ASMR* (Option C), *Hobby Hack & Free Official `/data/` Assets*, *Beginner 101 Q&A* (Option B), and *Fandom Roadmap Debate*.
+- **One Clear Angle Per Video:** Do not dump 8 specs into one 30s video. Target `32–38s` for **Fast-Track Unit Reviews** (`~105–130` Thai words) or `38–46s` for **6-Scene Deep Dives** at natural conversational pace (`+6%` to `+8%` on `th-TH-NiwatNeural` for stories; `+10%` for punchy tips/PSAs).
+- **Anime Lore / Meme Callback:** Include **1 quick anime-accurate flavor hook or meme tie-in** (e.g., *Witch from Mercury* bit swarm, *IBO* Alaya-Vijnana, Char's 3× speed) — proven on Thai Shorts to spark nostalgic comment threads alongside tabletop strategy talk.
+- **Custom Paint / Visual Signature Hook:** When filming real painted miniatures, highlight any custom color scheme or detail work (`"สีนี้เพ้นท์แนว Lfrith..."`) — custom-painted hero minis draw up to **5× more hobbyist comments** than stock paint jobs at equal views.
+- **Rotate Format Every Episode:** Alternate between *Honest Hobby Friend* (Option A), *Buyer Warning PSA*, *Roast-Then-Price-Flip*, *Live 1-Turn ASMR* (Option C), *Hobby Hack & Free Official `/data/` Assets*, *Beginner 101 Q&A* (Option B), and *Fandom Roadmap Debate*.
 
 ---
 
@@ -62,6 +64,17 @@ Synthesized from high-performing Thai gaming/TCG *"รีวิวตัวล�
 | **5** | `0:32–0:40` | **🤝 3-Unit Team Comp** | Concrete 3-slot lineup (`ST01`-only beginner team + 1 expansion upgrade path) so viewers know exactly how to play it tonight. | **Exact 3 spoken teammate minis** in triangle formation on hex board + 3-slot team strip. |
 | **6** | `0:40–0:46` | **🏆 Verdict Stamp + Next-EP CTA** | Closes the opening curiosity loop with a bold Tier Verdict (`S-TIER` / `A-TIER` / `NICHE`) + comment debate / next-unit vote. | **Solo Hero Mini** dramatic spotlight + sleek Verdict Stamp (`S-TIER`) + vote CTA. |
 
+### Fast-Track 32–38s Unit Review Variant (`~105–130` Thai words, 4–5 Tight Beats)
+Benchmarked from `@TheGameRoomStudio` (`31–36s` unit Shorts): when speed and completion rate matter more than a full 22 VP squad walkthrough, skip filler transitions (*"มาดูสแตตกับสกิลกันครับ"*) and compress into 4–5 tight beats:
+1. `0:00–0:03` **Series Opener Hook** (`รีวิวยูนิต` + Unit Name + Role/Fantasy hook; **Solo Hero Mini**).
+2. `0:03–0:15` **Role & Signature Combo** (what makes the unit unique on board — e.g., Tank/Bit shield, Sniper High-Ground `hit on 2+`, or Dash-Kick; **Solo Hero Mini + `TE01` / D10**).
+3. `0:15–0:26` **Key Command Card + 1 Honest Caveat** (official Bandai Card Spotlight in Band 2 + 1 quick drawback).
+4. `0:26–0:36` **Anime Callback / Verdict + Next-EP / Full-Guide Funnel** (optional `bezel_16x9` clip + crisp Verdict & Related Video pointer).
+
+### YouTube Shopping 4-Slot Cross-Sell & Auto-Dubbing Readiness Checklist
+- **4-Slot YouTube Shopping Stack:** Tag (1) featured Assemble box (`ST01`/`EX01`/`EX02`), (2) companion or pre-order expansion (`EX02`/`EX03`/`DX01`), (3) high-commission tabletop gear (`10–12%` Matte Sleeves, D10 Dice, Foldable Dice Tray), and (4) **matching HG/FM/MG Gunpla kit** of the hero unit (captures Gunpla builders before they even buy into the tabletop game).
+- **YouTube Auto-Dubbing Readiness:** Keep BGM cleanly ducked (`-18` to `-22 dB`) behind crisp Thai VO, and keep exact official English unit/card/skill names in the YouTube title & description so international Gundam viewers discovering auto-dubbed Shorts get accurate terminology.
+
 ---
 
 ## 5. SEO Verdict Hook Pattern Bank (6 Proven Thai Formulas — Rotate Every EP!)
@@ -78,5 +91,7 @@ Every SEO Verdict Hook must combine **2 ingredients in the first 3 seconds**:
 | **4** | **Warning / Mistake**<br>*(อย่าเพิ่งเล่น ถ้ายังไม่รู้!)* | *"อย่าเพิ่งหยิบ [ชื่อหุ่น] ลงสนาม Gundam Assemble ถ้ายังไม่รู้ [ทริค/จุดตาย] นี้!"* | High-skill, risky, or errata units (`Barbatos`, `Epyon`) | *"อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด!"* |
 | **5** | **VP Cost / Value Check**<br>*(คุ้มค่าแต้ม X VP ไหม?)* | *"จ่าย [X] VP ให้ [ชื่อหุ่น] ใน Gundam Assemble คุ้มจริง หรือหนักทีมเกินไป?"* | Expensive `9–10 VP` aces (`Barbatos`, `Wing Zero`, `Aerial`) or cheap `5–7 VP` steals | *"จ่ายตั้ง 10 VP ให้ Barbatos Lupus Rex ใน Gundam Assemble คุ้มจริง หรือหนักทีมเกินไป?"* |
 | **6** | **Big-Number Power Proof**<br>*(ทำไมทอยได้ X เต๋า?!)* | *"ทำไม [ชื่อหุ่น] ใน Gundam Assemble ถึง [ยิงล้าง X ช่อง / ทอย X เต๋า] ในเทิร์นเดียว?"* | Explosive AoE / burst units (`Wing Zero EW`, `Epyon`, `RX-78-2 Epic Shot`) | *"ทำไม Wing Zero EW ใน Gundam Assemble ถึงยิงล้างบอร์ด 9 ช่องด้วย 12 เต๋าได้ในเทิร์นเดียว?"* |
+| **7** | **Roast-Then-Price-Flip**<br>*(บ่นก่อน… แต่ราคานี้ยอม!)* | *"[บ่นข้อเสียจริง 1 อย่าง]… แต่ทั้งหมดที่บ่นมาเป็นโมฆะ เพราะกล่องนี้แค่ [ราคา] บาท!"* | Game overviews, value comparisons, starter/expansion value checks (`YcKUFP7OFS8` style) | *"โทเค็นกระดาษเยอะจนก๊อกแก๊ก… แต่ทั้งหมดที่บ่นมาเป็นโมฆะ เพราะกล่องนี้แค่ 1,100 บาท!"* |
+| **8** | **Anime Fantasy / Meme Callback**<br>*(สกิลหลุดมาจากอนิเมะ!)* | *"ถ้าชอบ [ฉาก/มีมในอนิเมะ] ของ [ชื่อหุ่น]… ใน Gundam Assemble มันทำได้จริงด้วยสกิล [ชื่อสกิล]!"* | Iconic anime-faithful units (`Aerial` Bits, `Char` 3× Speed, `Barbatos` Limiter Off) | *"ถ้าชอบฉากบิทป้องกันเพื่อนของ Aerial ในภาคแม่มด… ใน Gundam Assemble มันแทงค์ให้เพื่อนได้จริง!"* |
 
-> **Rotation Rule:** Never use the same Hook Pattern two episodes in a row (e.g., EP 02 `Char's Zaku II` = Pattern #1 → EP 03 `Vidar` = Pattern #3 → EP 04 `Barbatos` = Pattern #4 or #5 → EP 05 `Wing Zero` = Pattern #6 → EP 06 `Epyon` = Pattern #3/#4 → EP 07 `RX-78-2` = Pattern #2).
+> **Rotation Rule:** Never use the same Hook Pattern two episodes in a row (e.g., EP 02 `Char's Zaku II` = Pattern #1 → EP 03 `Vidar` = Pattern #3 → EP 04 `Barbatos` = Pattern #4 or #5 → EP 05 `Wing Zero` = Pattern #6 → EP 06 `Epyon` = Pattern #3/#4 → EP 07 `RX-78-2` = Pattern #2 → Value/Game Reels = Pattern #7/#8).

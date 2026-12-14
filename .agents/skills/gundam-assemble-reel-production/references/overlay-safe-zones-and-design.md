@@ -12,7 +12,7 @@ All coordinates are on a **1080 × 1920 px** canvas (`X = 0..1080` left-to-right
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Instagram Reels** | `Y: 0–269 px` (Header, camera, tabs) | `Y: 1248–1920 px` (`672 px` strict ad / `~420 px` organic captions + audio + handle) | `X: 0–65 px` | `X: 960–1080 px` (`120 px` engagement icons) | **4:5 Feed crop** (`1080×1350`) slices **top `0–285 px`** & **bottom `1635–1920 px`**. **3:4 Profile Grid crop** (`1080×1440`) slices **top `0–240 px`** & **bottom `1680–1920 px`**. |
 | **TikTok** | `Y: 0–240 px` (Following / For You / Search) | `Y: 1260–1920 px` (`660 px` strict ad / `~480 px` organic captions + sound + Yellow Basket) | `X: 0–80 px` (`120 px` strict ad) | `X: 920–1080 px` (`120–160 px` engagement rail; lower-right `Y > 840` heavily occupied) | TikTok Shop Yellow Basket & multi-line captions push upward into `Y: 1350+`. |
-| **YouTube Shorts** | `Y: 0–288 px` (Search, Cast, Menu) | `Y: 1248–1920 px` (`672 px` strict ad / `~450 px` organic channel / Subscribe / title / sound) | `X: 0–48 px` | `X: 888–1080 px` (`192 px` Like / Dislike / Comment / Share / Remix rail) | Widest right-side icon rail (`192 px`) of all three platforms. |
+| **YouTube Shorts** | `Y: 0–288 px` (Search, Cast, Menu) | `Y: 1248–1920 px` (`672 px` strict ad / `~450 px` organic channel / Subscribe / title / sound) | `X: 0–48 px` | `X: 888–1080 px` (`192 px` Like / Dislike / Comment / Share / Remix rail) | Widest right-side icon rail (`192 px`) of all three platforms. Also avoid **`Y > 1340` bottom-left** where YouTube Shopping's `"View products"` pill collides with YouTube's native auto-CC box (observed on `@TheGameRoomStudio`). |
 
 ---
 
@@ -249,3 +249,21 @@ invideo's `@iv/edit` timeline uses **center-origin coordinates** `(x = X - 540, 
   - `Callout Copy`: `Prompt-SemiBold`, `x: -60, y: 274, fontSize: 36–38, lineSpacing: 1.18, boxWidth: 750, color: "#f8fafc"` (split cleanly with `\n` into max 2 balanced lines; check `bounds().lines <= 2`), `.snapToPixels()`.
 - **Motion & Micro-SFX:** Hold `S01` title/sub/pill at full visibility at Frame `0` (`opacity: 1.0` text, `0.84` pill); animate `S02–S06` titles with a crisp `14 px` slide-up (`0..8f`, `ease_out`) + fade (`0..7f`); swap multi-beat Band 3 callouts cleanly in `4–5f`; optionally add a low-level `SFX` audio track (`-14` to `-18 dB`) using local `50–150 ms` whoosh/pop/impact WAVs on key beat cuts.
 - **Mandatory Visual QA (`capture` + `social-reel-qa`):** Run `social-reel-qa` (`timeline` mode) with `invideo_invideo:capture` at `0.0` plus 1 mid-scene timestamp per scene (`read_file` on sheet) before Gate 4 user review.
+
+---
+
+## 3E. Repeatable Series Brand Opener & 16:9 Mecha Tech-Grid Bezel (`bezel_16x9`)
+
+Learned from `@TheGameRoomStudio`'s consistent series packaging, adapted strictly to our Universal Cross-Platform Safe Zones (`X: 80–880`, Band 1 `Y: 290–465`, Band 2 `Y: 472–1080`, Band 3 `Y: 1090–1330`):
+
+### 1. Repeatable 2-Line Series Brand Opener (Band 1)
+- **Series Eyebrow (`รีวิวยูนิต` / `UNIT REVIEW` / `META GUIDE`):** Cyan `#38BDF8` (`Kanit ExtraBold`, `36–42 px`, heavy dark stroke + drop shadow) anchored at the top of Band 1 (`Y ~ 295 px`), giving instant series recognition across consecutive episodes without touching the `Y < 288 px` platform header danger zone.
+- **Hero Unit / Topic Line:** Large `#FFFFFF` / `#F5B841` gold / `#FF5A52` crimson headline (`56–64 px`) directly beneath the eyebrow inside `Y: 290–465 px`, visible at Frame `0.00s` (`0 ms` fade).
+
+### 2. `16:9` Mecha Tech-Grid Bezel (`fit_mode: "bezel_16x9"`)
+When featuring `16:9` (or `4:3`) clips—such as a Gundam anime skill callback, official trailer excerpt, or wide overhead 2-player board shot—never leave raw black letterbox bars or stretch-crop the focal unit:
+- **Reusable Asset:** `assets/overlays/mecha-tech-bezel-9x16.png` (`1080×1920` RGBA, generated via `.agents/skills/gundam-assemble-reel-production/scripts/generate_mecha_bezel.py`).
+- **Exact Geometry:**
+  - **Top Panel (`Y: 0–472 px`) & Bottom Panel (`Y: 1080–1920 px`):** Dark-teal metallic mecha tech-grid (`#071A21`–`#0C2B36`) with subtle vertical panel ribs and `#2DD4BF` / `#38BDF8` corner L-brackets.
+  - **Center Band 2 Window (`Y: 472–1080 px`, `1080×608 px`):** `100%` transparent cutout (`alpha = 0`), matching exact `16:9` (`1080×607.5`) framing inside Band 2.
+  - **Layer Order in `render_reel.py`:** `16:9` media scaled/padded into `Y: 472–1080` → `mecha-tech-bezel-9x16.png` bezel frame → Band 1 PNG title (`Y: 292–460`) → Band 3 `libass` Thai captions (`pos(480, 1215)`).

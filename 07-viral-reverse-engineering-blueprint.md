@@ -7,8 +7,16 @@ Research synthesis across **Gundam Assemble** (YouTube/TikTok/Shopee), **Warhamm
 ## 1. The Market Gap You Can Own Right Now (Thailand)
 
 - **Global creators** (*uri*, *Battle Forged Gaming*, *Some Assembly Required*, *Play On Tabletop*) mostly publish **15–45 minute English YouTube videos** (battle reports, VOD reviews, Alphaside meta breakdowns).
-- **Thai hobby TikTok/Shorts** is crowded with Gunpla ASMR and painting showcases (*Palmy Gunpla*, *JAB Studio*), **but almost nobody is making crisp 30–40s Thai meta/combo + affiliate Reels for *Gundam Assemble***.
+- **Thai hobby TikTok/Shorts** is crowded with Gunpla ASMR and painting showcases (*Palmy Gunpla*, *JAB Studio*), while early Thai tabletop coverage from **The Game Room (`@TheGameRoomStudio`)** proves **31–42s** *Gundam Assemble* Shorts convert views + YouTube Shopping clicks—**yet still leaves zero burned-in Thai captions, minimal SEO descriptions, and factual/card-legibility gaps we can beat**.
 - **Real Thai buyer confusion = instant viral topic:** Thai Shopee/TikTok shoppers frequently confuse **Gundam Assemble** (`ST01` tabletop game) with **Gundam Card Game Assemble Sets** (`ST01A`–`ST04A` TCG decks with token minis). A 30-second *"อย่าซื้อผิดกล่อง!"* explainer will pull high saves and direct `ST01` clicks.
+
+### Thai Direct Competitor Benchmark (`@TheGameRoomStudio`, Dec 2026)
+- **Verified Shorts:** `c7qOWoCpz84` (*Aerial*, `0:36`, `9.4K` views / `16` comments), `TLnfw1ASF_Y` (*Pharact*, `0:31`, `9.2K` views / `3` comments), `YcKUFP7OFS8` (*Game Review*, `0:42`, `13.2K` views / `6` comments).
+- **What Won Engagement:**
+  - **Roast-Then-Price-Flip (`+40%` views):** Complaining honestly about flimsy/excessive paper tokens (*"ก๊อกแก๊ก"*) before flipping to *"แค่ 1,100 บาท"* sparked the top-liked comment thread (`1,100 THB vs Warhammer 40k`).
+  - **Custom Paint Magnet (`5.3×` comments):** Lfrith-pink custom Aerial drove half of all 16 comments at the exact same view count as standard Pharact.
+  - **Tight 31–42s Runtime + Anime Lore Callback + Mecha Tech-Grid Bezel:** Zero throat-clearing transitions; `16:9` anime clips framed inside a teal tech-grid bezel.
+  - **YouTube Shopping Gunpla Cross-Sell + Auto-Dubbing:** Tagged matching `HG`/`FM` Gunpla kits alongside `EX01`/`EX02`/`ST01`, and enabled multi-language Auto-Dubbing. (Full teardown: [14-competitor-teardown-the-game-room.md](14-competitor-teardown-the-game-room.md).)
 
 ---
 
@@ -54,3 +62,6 @@ Top faceless TTS gaming channels engineer every 3-second block to flatten the re
 1. **Reel #1 (Upgraded Dual-Hook):** *"กันพลาตัวจิ๋ว 5 ซม. ในกล่องเริ่มต้น... สวยไม่พอ ดันโกงติด S-Tier ถึง 2 ตัว!"* (Hooks both Gunpla painters + tabletop players -> sells `ST01` + Matte Sleeves).
 2. **Bonus Reel #1B (Thai Search & Save Magnet):** *"อย่าซื้อผิดกล่อง!! Gundam Assemble vs Gundam Card Game ต่างกันยังไงใน 30 วิ"* (Solves real Shopee/TikTok confusion -> tags `ST01`).
 3. **Bonus Reel #2B (Debate Bait):** *"ทำไมกันดั้มจาก 'กล่องสี' (`PA01`) ดันเก่งกว่ากันดั้มกล่องเริ่มต้น (`ST01`)?!"* (Controversial comparison -> sells `PA01` + paints/brushes).
+4. **Comment-Mined #1 (Roast-Then-Price-Flip):** *"1,100 บาท ถูกจริง หรือแค่ถูกกว่า Warhammer 40k?!"* (Honest cost-per-mini + hidden-cost breakdown -> tags `ST01` + `HG` Gunpla cross-sell).
+5. **Comment-Mined #2 (Paper-Token Desk Hack):** *"แก้ปัญหาโทเค็นกระดาษก๊อกแก๊กใน Gundam Assemble (ใช้เต๋า D10 + แอปแทน!)"* (Directly solves player complaints -> sells `12%` commission **D10 Dice** + **Foldable Dice Tray**).
+6. **Comment-Mined #3 (Community Pain-Point Solver):** *"หาคนเล่น Gundam Assemble ยาก? วิธีป้ายยาเพื่อนสายกันพลา/บอร์ดเกมมาลองใน 15 นาที"* (Solves *"หาคนเล่นด้วยยากมาก"* -> drives Shares/Saves + `ST01` sales).

@@ -24,3 +24,7 @@ raw-footage/
 !assets/photos/*.jpeg
 !assets/photos/*.png
 !assets/photos/*.webp
+
+# Local secrets / API keys
+.env
+.env.*

@@ -1,7 +1,7 @@
 # Gundam Assemble - Master Unit, Tactics & Rules Compendium
 
-> **Last Updated:** December 5, 2026 (Synced with Official Bandai Hobby `/data/` Portal)  
-> **Database Totals:** `18` Product Sets | `63` Unit Profiles | `89` Tactics Cards | `17` Remotes, Weapons & Tokens | `74` Official Glossary Rules | `75` Official Reference Images
+> **Last Updated:** December 13, 2026 (Synced Post-DX01 Release with Official Bandai Hobby `/data/` & `gundam-rules.com`)  
+> **Database Totals:** `18` Product Sets | `63` Unit Profiles | `89` Tactics Cards | `19` Remotes, Weapons & Tokens | `74` Official Glossary Rules | `75` Official Reference Images
 
 ## 1. Product Sets Overview
 
@@ -11,7 +11,7 @@
 | `PA01` | **Paint Pack 01** | October 31, 2026 (Released) | Earth Federation Operation V + Hobby Paint Set | 3 Miniatures (Gundam EMS, Guncannon, Guntank), 3 Unit Cards, 9 Tactics Cards, 4 Mr. Hobby/Gundam Assemble Paints & Brush | [Bandai 01_7201](https://global.bandai-hobby.net/en-us/item/01_7201/) · [`assets/miniature-references/PA01/`](../assets/miniature-references/PA01/) (6 imgs) |
 | `EX01` | **Expansion Pack 01** | October 31, 2026 (Released) | Mobile Suit Gundam Unicorn (Londo Bell / Civilian) | 3 Miniatures (Unicorn Destroy Mode, Torohachi, Delta Plus), 3 Unit Cards, 9 Tactics Cards, Tokens | [Bandai 01_7199](https://global.bandai-hobby.net/en-us/item/01_7199/) · [`assets/miniature-references/EX01/`](../assets/miniature-references/EX01/) (5 imgs) |
 | `EX02` | **Expansion Pack 02** | October 31, 2026 (Released) | Mobile Suit Gundam: The Witch from Mercury (Asticassia & RWS) | 3 Miniatures (Aerial, Pharact, Darilbalde), 3 Unit Cards, 3 RWS Cards, 9 Tactics Cards, Tokens | [Bandai 01_7200](https://global.bandai-hobby.net/en-us/item/01_7200/) · [`assets/miniature-references/EX02/`](../assets/miniature-references/EX02/) (5 imgs) |
-| `DX01` | **Deluxe Set 01** | December 2026 (Releasing - MSRP $100) | Mobile Suit Gundam: Battle of A Baoa Qu (5v5 & Battleships) | 13 Miniatures (incl. White Base, Musai, Zeong + Zeong Head), 13 Unit Cards, 36 Tactics Cards (DX01-T01 to DX01-T36), Scenario Objective Cards, 2 Maps, Cardboard Terrain, D10 Dice, Tokens, Handbook | [Bandai 01_7198](https://global.bandai-hobby.net/en-us/item/01_7198/) · [`assets/miniature-references/DX01/`](../assets/miniature-references/DX01/) (3 imgs) |
+| `DX01` | **Deluxe Set 01** | December 12, 2026 (Released - MSRP $100 / ¥9,900) | Mobile Suit Gundam: Battle of A Baoa Qu (5v5 & Battleships) | 13 Miniatures (incl. White Base, Musai, Zeong + Zeong Head), 13 Unit Cards (plus Ball & Oggo Reinforcement flip sides), 36 Tactics Cards (DX01-T01 to DX01-T36), Scenario Objective Cards (Operation Star One / Battle of A Baoa Qu), 2 Maps, Cardboard Terrain, D10 Dice, Tokens, Handbook | [Bandai 01_7198](https://global.bandai-hobby.net/en-us/item/01_7198/) · [`assets/miniature-references/DX01/`](../assets/miniature-references/DX01/) (3 imgs) |
 | `EX03` | **Expansion Pack 03** | January 2027 (Upcoming - Official FAQ Previewed) | Principality of Zeon Ground Forces (Gouf & Magella) | 3 Miniatures (Gouf, Magella Attack, Magella Top), 3 Unit Cards, 9 Tactics Cards, Tokens | [Bandai 01_7202](https://global.bandai-hobby.net/en-us/item/01_7202/) · [`assets/miniature-references/EX03/`](../assets/miniature-references/EX03/) (5 imgs) |
 | `EX04` | **Expansion Pack 04** | January 2027 (Upcoming - Official FAQ Previewed) | Mobile Suit Gundam Wing (Operation Meteor) | 3 Miniatures (Wing Gundam, Deathscythe, Heavyarms), 3 Unit Cards, 9 Tactics Cards, Ammo Tokens | [Bandai 01_7203](https://global.bandai-hobby.net/en-us/item/01_7203/) · [`assets/miniature-references/EX04/`](../assets/miniature-references/EX04/) (5 imgs) |
 | `EX05` | **Expansion Pack 05** | February 2027 (Upcoming) | Mobile Suit Gundam Wing (OZ Forces) | 3 Miniatures (Tallgeese, 2x Leo variants), 3 Unit Cards, 9 Tactics Cards, Tokens | [Bandai 01_7205](https://global.bandai-hobby.net/en-us/item/01_7205/) · [`assets/miniature-references/EX05/`](../assets/miniature-references/EX05/) (5 imgs) |
@@ -240,89 +240,97 @@
 - *Notes:* Paired with Remote Weapon System: Ísvara B Type (EX02-U03A). Signature Tactics: Ísvara Assault (EX02-T03).
 - **Miniature Ref:** [`EX02-U03-darilbalde.jpg`](../assets/miniature-references/EX02/EX02-U03-darilbalde.jpg) (`individual_miniature`) — Hovering off vertical black leg peg on black hex base; crimson-red armor with dark torso and silver-gray clawed feet, dual shoulder shields flared, wielding double-ended green Beam Javelin diagonally across chest.
 
-### DX01 - Deluxe Set 01 (December 2026 (Releasing - MSRP $100))
+### DX01 - Deluxe Set 01 (December 12, 2026 (Released - MSRP $100 / ¥9,900))
 
 #### `DX01-U01` Gundam - *Committed to the End* (`RX-78-2`)
-- **Class:** Mobile Suit | **HP:** `12` | **VP:** `8` | **Start TL:** `4` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `12` | **VP:** `8` | **Start TL:** `4` | **Status:** `verified`
 - **Traits:** Earth Federation, Amuro Ray
-- **Synergy Tags:** `Crit_Engine`
+- **Synergy Tags:** `Fracture`, `Push_Pull_Reposition`, `Crit_Engine`
 - **Attacks:**
-  - **Beam Rifle** (`TL 3` | `Range 3` | `Strength 4`)
-  - **Hyper Bazooka** (`TL 4` | `Range 4` | `Strength 7`) - Deals bonus effect / scales against enemy units worth 9+ VP (exact printed wording unverified).
+  - **Beam Rifle** (`TL 2` | `Range 3` | `Strength 4`) - Critical / After Combat Damage: Fracture the target.
+  - **Hyper Bazooka** (`TL 4` | `Range 4` | `Strength 7`) - Strength +3 while targeting enemies worth 9 or more VP. Critical: Damage +1 for each Critical rolled (max. +4).
 - **Abilities:**
-  - **Federation Icon** (`COMMAND`): Grants a nearby allied Earth Federation unit a free move (exact range and Energy cost unverified).
-  - **Newtype Reflexes** (`RESPONSE, Cost: 1 Energy`): [After Attack Roll] When this unit is attacking, turn 2 of your attack dice into Criticals.
-- *Notes:* Verified ID DX01-U01, HP 12, VP 8, TL 4, weapons, and ability names/core mechanics via AlphaSide codex and DX01 competitive breakdown. Note: one compact Pilot Training view on AlphaSide lists Beam Rifle as Range 2, while main codex lists Range 3.
+  - **Federation Icon** (`COMMAND, Cost: Energy 1`): Another allied Earth Federation unit within 4 hexes Moves 2.
+  - **Newtype Reflexes** (`RESPONSE, Cost: Energy 1`): After Attack Roll: If this unit is attacking, it sets 2 of those dice to Critical.
+- *Notes:* Signature Tactics: Last Shooting (DX01-T01) & Hyperspeed (DX01-T31). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Bottom-right of DX01 lineup: dynamic striding pose on black hex base, wielding dual Hyper Bazookas (one over right shoulder, one under left arm); distinct from ST01-U01 and PA01-U01.
 
 #### `DX01-U02` Guncannon - *Bastion of Fire* (`RX-77-2`)
-- **Class:** Mobile Suit | **HP:** `14` | **VP:** `8` | **Start TL:** `2` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `14` | **VP:** `8` | **Start TL:** `2` | **Status:** `verified`
 - **Traits:** Earth Federation, Kai Shiden
-- **Synergy Tags:** `Slow`, `Disarm`, `Push_Pull_Reposition`
+- **Synergy Tags:** `Slow`, `Disarm`, `Push_Pull_Reposition`, `Direct_Or_Chip_Dmg`
 - **Attacks:**
-  - **240mm Low-Recoil Cannon** (`TL 2` | `Range 3` | `Strength 3`) - Critical: [Disarm] the target.
-  - **Beam Rifle** (`TL 3` | `Range 3` | `Strength 4`) - After attack: Push 2 the target. Critical: Gain [Energy 1].
+  - **240mm Low-Recoil Cannon** (`TL 2` | `Range 3` | `Strength 3`) - Critical: Disarm the target.
+  - **Beam Rifle** (`TL 3` | `Range 3` | `Strength 4`) - After Attack Roll: Push 2 the target. Critical: Gain Energy 1.
 - **Abilities:**
-  - **Reactive Fire** (`RESPONSE`): After an enemy ends its movement adjacent to this unit (including via Push or Pull, per FAQ Q.41), deal 2 [Damage] to that enemy.
-  - **Cowardly Shot** (`RESPONSE, Cost: 1 Energy`): [After Combat Damage] When this unit is attacked, inflict [Slow] on the attacker.
-- *Notes:* Verified ID DX01-U02, HP 14, VP 8, TL 2, weapons, FAQ Q.41 ruling on Reactive Fire, and DX01 video review breakdown. One AlphaSide summary listed 240mm Low-Recoil Cannon as TL 3 while video review states TL 2.
+  - **Cowardly Shot** (`RESPONSE, Cost: Energy 1`): After Combat Damage: If this unit attacked, Slow the target.
+  - **Reactive Fire** (`RESPONSE`): After an enemy ends its movement adjacent to this unit: Deal Damage 2 to that enemy. (Triggers on Push or Pull per FAQ Q.41.)
+- *Notes:* Signature Tactics: Cowardly Reflex (DX01-T02). Verbatim text verified post-DX01 release via gundam-rules.com (resolves prior TL/Cowardly Shot discrepancies).
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Mid-right of DX01 lineup: kneeling red Guncannon on black hex base aiming Beam Rifle forward with both hands (distinct from PA01-U02 prone rock sculpt).
 
 #### `DX01-U03` Guntank - *Long-Range Support* (`RX-75`)
-- **Class:** Mobile Suit | **HP:** `11` | **VP:** `7` | **Start TL:** `3` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `11` | **VP:** `7` | **Start TL:** `3` | **Status:** `verified`
 - **Traits:** Earth Federation, Hayato Kobayashi
 - **Synergy Tags:** `Disarm`, `AoE_MultiTarget`, `Ignore_LoS`, `Objective_Garrison`
 - **Attacks:**
-  - **Quadruple Bop Missile** (`TL ?` | `Range SP` | `Strength 3`) - Area of Effect (7-hex cluster: target hex plus 6 surrounding hexes). Critical: [Damage +1].
-  - **120mm Low-Recoil Cannons** (`TL 4` | `Range 4` | `Strength 7`) - Ignores Line of Sight. Critical: [Disarm] the target.
+  - **Quadruple Bop Missile** (`TL 2` | `Range SP` | `Strength 3`) - Area of Effect (7-hex cluster: target hex plus 6 surrounding hexes). Critical: Damage +1.
+  - **120mm Low-Recoil Cannons** (`TL 4` | `Range 4` | `Strength 7`) - Critical: Disarm the target.
 - **Abilities:**
-  - **Entrenched** (`ONGOING`): While this unit is on or adjacent to an Objective, it gains [Strength +2] and cannot be moved by enemies.
-- *Notes:* Verified ID DX01-U03, HP 11, VP 7, TL 3, weapon Range/Strength, and Entrenched ability via AlphaSide codex/drill and DX01 review. Exact DX01 TL cost for Quadruple Bop Missile and any secondary ability unverified.
+  - **Long Range Assault** (`COMMAND, Cost: Energy 1`): 120mm Low-Recoil Cannons gains Range +3 and ignores Line of Sight this activation.
+  - **Entrenched** (`ONGOING`): While this unit is on or adjacent to an Objective, it gains Strength +2 and can't be moved by enemies.
+  - **Fueled** (`RESPONSE`): After this unit deploys: It gains Energy 1.
+- *Notes:* Signature Tactics: Dig In (DX01-T03). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Far-right of DX01 lineup: Guntank on rocky base mound atop black hex base, twin shoulder cannons elevated, quad-barrel forearm launchers.
 
 #### `DX01-U04` GM - *Federation Backbone* (`RGM-79`)
-- **Class:** Mobile Suit | **HP:** `10` | **VP:** `6` | **Start TL:** `1` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `10` | **VP:** `6` | **Start TL:** `1` | **Status:** `verified`
 - **Traits:** Earth Federation, Mass Produced
-- **Synergy Tags:** `Challenge_Guard`, `Swarm_MassProduced`
+- **Synergy Tags:** `Push_Pull_Reposition`, `Upgrade_Synergy`, `Anti_Upgrade`, `Challenge_Guard`, `Swarm_MassProduced`
 - **Attacks:**
-  - **Beam Spray Gun** (`TL ?` | `Range 3` | `Strength 2`)
-  - **Beam Saber** (`TL ?` | `Range 1` | `Strength 6`)
+  - **Beam Spray Gun** (`TL 2` | `Range 3` | `Strength 2`) - Accuracy +1. Critical: Push 1 the target.
+  - **Beam Saber** (`TL 3` | `Range 1` | `Strength 6`) - Critical: Destroy 1 Upgrade on the target.
 - **Abilities:**
-  - **Basic Model** (`ONGOING`): Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48).
-- *Notes:* Verified ID DX01-U04, HP 10, VP 6, TL 1, weapon names/range/strength via AlphaSide codex, and Basic Model ability via gundam-rules.com FAQ Q.48. Weapon TL costs, critical effects, and any additional printed ability (noted in reviews for Challenge/Earth Federation coordination) unverified.
+  - **Guard** (`RESPONSE, Cost: Energy 1`): After Attack Roll: If this unit used Challenge this attack, it gains 1 Shield Upgrade.
+  - **Basic Model** (`RESPONSE`): When this unit is defeated: It takes 1 less Timeline penalty.
+  - **Challenge** (`RESPONSE`): Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender.
+- *Notes:* Signature Tactics: Bold Stand (DX01-T04). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Upper-center-right of DX01 lineup: red-and-white GM leaping forward on black hex base, swinging wide curved pink Beam Saber arc in right hand with Federation shield on left arm.
 
 #### `DX01-U05` Ball - *Tactical Pod* (`RB-79`)
-- **Class:** Mobile Suit | **HP:** `10` | **VP:** `5` | **Start TL:** `2` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `10` | **VP:** `5` | **Start TL:** `2` | **Status:** `verified`
 - **Traits:** Earth Federation, Mass Produced
-- **Synergy Tags:** `Swarm_MassProduced`
+- **Synergy Tags:** `Swarm_MassProduced`, `Objective_Garrison`, `Hover`
 - **Attacks:**
-  - **180mm Cannon** (`TL ?` | `Range 3` | `Strength 3`)
-- *Notes:* Verified ID DX01-U05, HP 10, VP 5, TL 2, and 180mm Cannon (Range 3, Strength 3) via AlphaSide codex. Exact weapon TL cost, critical effect, and unit abilities unverified.
+  - **180mm Cannon** (`TL 2` | `Range 3` | `Strength 3`) - Critical: Gain Energy 1.
+- **Abilities:**
+  - **Emergency Repairs** (`COMMAND, Cost: Energy 1`): Another allied unit within Range 3 Repairs Damage 1 for each Garrison you've Rescued.
+  - **Attitude Control Vernier** (`RESPONSE`): After this unit Rescues a Garrison: Move 2.
+  - **Hover** (`ONGOING`): This unit ignores terrain movement penalties.
+- *Notes:* Signature Tactics: Ball Reinforcements (DX01-T05), which deploys Ball Reinforcement (DX01-U05A, HP 5 / VP 5). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Upper-far-right of DX01 lineup: twin pale-gray/blue RB-79 Ball pods mounted together on a single black hex base (one resting low, one boosting upward on orange thruster plume).
 
 #### `DX01-U06` White Base - *Trojan Horse* (`SCV-70`)
-- **Class:** Battleship | **HP:** `30` | **VP:** `15` | **Start TL:** `5` | **Status:** `partial`
+- **Class:** Battleship | **HP:** `30` | **VP:** `15` | **Start TL:** `5` | **Status:** `verified`
 - **Traits:** Earth Federation, Bright Noa, Carrier
 - **Attacks:**
-  - **2-Barrel Main Guns** (`TL ?` | `Range 5` | `Strength 10`) - Critical: +1 [Damage] for each [Crit] rolled (+4 max).
+  - **2-Barrel Main Guns** (`TL 5` | `Range 5` | `Strength 10`) - Critical: Damage +1 for each Critical rolled (max. +4).
 - **Abilities:**
-  - **Battlefield Assistance** (`COMMAND, Cost: 1 Energy`): Another allied unit within 4 hexes Repairs 2 [Damage].
+  - **Battlefield Assistance** (`COMMAND, Cost: Energy 1`): Another allied unit within 4 hexes Repairs Damage 2.
   - **Carrier** (`ONGOING`): This unit ignores terrain movement penalties and enemies while moving, and cannot be moved by other effects. Allied units may deploy adjacent to this Carrier's middle hex and activate immediately.
-- *Notes:* Verified ID DX01-U06, HP 30, VP 15, TL 5, and verbatim abilities via AlphaSide codex, Field Manual Carrier rules, and r/gundamassemble card transcription. Note: AlphaSide codex lists 2-Barrel Main Guns as rng:5 str:10, whereas one Reddit comment transposed TL cost/Strength as Range 5, Strength 5, TL Cost 10; tl_cost left null due to discrepancy.
+- *Notes:* Official DX01 Earth Federation Carrier battleship (3-hex base). Verbatim stats, TL 5 weapon cost, and abilities verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Top-right of DX01 lineup: large Pegasus-class White Base carrier miniature suspended on twin pegs over a 3-hex joined black base cluster.
 
 #### `DX01-U07` Zaku I - *Early Prototype* (`MS-05B`)
-- **Class:** Mobile Suit | **HP:** `9` | **VP:** `5` | **Start TL:** `1` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `9` | **VP:** `5` | **Start TL:** `1` | **Status:** `verified`
 - **Traits:** Zeon, Mass Produced
 - **Synergy Tags:** `Push_Pull_Reposition`, `Swarm_MassProduced`
 - **Attacks:**
   - **Knuckle Shield** (`TL 2` | `Range 1` | `Strength 3`) - Critical: Push 2 the target.
-  - **Zaku Bazooka** (`TL 3` | `Range 3` | `Strength 5`) - Critical: [Damage +1].
+  - **Zaku Bazooka** (`TL 3` | `Range 3` | `Strength 5`) - Critical: Damage +1.
 - **Abilities:**
-  - **Push Through** (`COMMAND`): Allows this unit to move and push an adjacent enemy back (exact cost/wording unverified).
-  - **Basic Model** (`ONGOING`): Reduces the Timeline penalty this unit takes when defeated by 1 (confirmed via FAQ Q.48).
-- *Notes:* Verified ID DX01-U07, HP 9, VP 5, TL 1, and both weapons (including TL costs and critical effects) via AlphaSide match render and DX01 video review; Basic Model confirmed in FAQ Q.48; exact cost/wording of Push Through partial.
+  - **Push Through** (`COMMAND, Cost: Energy 1`): Move 1. Push 2 an adjacent enemy unit.
+  - **Basic Model** (`RESPONSE`): When this unit is defeated: It takes 1 less Timeline penalty.
+- *Notes:* Signature Tactics: Veteran Swing (DX01-T16). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Upper-center-left of DX01 lineup: navy-blue/olive-green Zaku I leaping on black hex base carrying Zaku Bazooka in right hand and spiked shoulder/shield on left.
 
 #### `DX01-U08` Rick Dom - *Charging Bulwark* (`MS-09R`)
@@ -331,11 +339,11 @@
 - **Synergy Tags:** `Slow`, `Upgrade_Synergy`, `Anti_Upgrade`, `Hover`, `Swarm_MassProduced`
 - **Attacks:**
   - **Heat Saber** (`TL 2` | `Range 1` | `Strength 4`) - Critical: [Slow] the target.
-  - **Giant Bazooka** (`TL 4` | `Range 4` | `Strength 7`) - [After Attack Roll] Destroy 1 Upgrade on the target.
+  - **Giant Bazooka** (`TL 4` | `Range 4` | `Strength 7`) - After Attack Roll: Destroy 1 Upgrade on the target. Critical: Damage +1.
 - **Abilities:**
   - **Tri-Star Assault** (`RESPONSE, Cost: 1 Energy`): [After Combat Damage] When an enemy within [Range 4] attacks another ally, deal 3 [Damage] to that enemy.
   - **Hover** (`ONGOING`): This unit ignores terrain movement penalties.
-- *Notes:* Fully verified across AlphaSide match render and DX01 competitive breakdown.
+- *Notes:* Signature Tactics: Three-Pronged Assault (DX01-T17). Fully verified via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Center-left of DX01 lineup: purple/black Rick Dom hovering on flight peg on black hex base, aiming Giant Bazooka over right shoulder.
 
 #### `DX01-U09` Zeong - *Zeon's Final Weapon* (`MSN-02`)
@@ -349,7 +357,7 @@
   - **Emergency Escape** (`RESPONSE, Cost: 1 Energy`): When this unit would be defeated: Remove all [Damage] from it and it Transforms into Zeong Head instead. (Not considered defeated, takes no Timeline penalty, awards no VP, and retains all Upgrades, Energy, and status effects per FAQ Q.42.)
   - **Judgement of Zeon** (`ONGOING`): Increase the non-combat [Damage] dealt to enemies by this unit and other allied Zeon units within 4 hexes of it by 1.
   - **Hover** (`ONGOING`): This unit ignores terrain movement penalties.
-- *Notes:* Verbatim card text verified from AlphaSide match interface and gundam-rules.com / redcomet.dev FAQ Q.42.
+- *Notes:* Verbatim card text verified from AlphaSide match interface and gundam-rules.com / redcomet.dev FAQ Q.42. Signature Tactics: Dominion of Zeong (DX01-T18).
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Bottom-center of DX01 lineup: legless Zeong suspended on flight peg on black hex base, gray/navy/yellow armor, open mega-particle-cannon fingered arms spread wide showing underside verniers.
 
 #### `DX01-U09A` Zeong Head - *Zeon's Final Weapon* (`MSN-02`)
@@ -366,38 +374,41 @@
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Bottom-left of DX01 lineup: detached Zeong Head sub-unit blasting upward on a tall fiery orange-yellow exhaust plume from a black hex base.
 
 #### `DX01-U10` Zaku Minelayer - *Minefield Architect* (`MS-06F`)
-- **Class:** Mobile Suit | **HP:** `12` | **VP:** `7` | **Start TL:** `2` | **Status:** `partial`
+- **Class:** Mobile Suit | **HP:** `12` | **VP:** `7` | **Start TL:** `2` | **Status:** `verified`
 - **Traits:** Zeon
 - **Synergy Tags:** `Disarm`, `Push_Pull_Reposition`, `Direct_Or_Chip_Dmg`
 - **Attacks:**
   - **Heat Hawk** (`TL 2` | `Range 1` | `Strength 3`) - Critical: [Disarm] the target.
   - **Machine Gun** (`TL 3` | `Range 3` | `Strength 5`) - Critical: Push 2 the target.
 - **Abilities:**
-  - **Mine Pack Thrusters** (`COMMAND`): Move 1 towards or away from an allied Space Mine within [Range 3]. Add any number of allied Space Mines this unit is on or adjacent to to its supply.
-  - **Deploy Space Mines (exact ability title unverified)** (`COMMAND`): Places up to 2 Space Mine tokens from this unit's finite supply onto the battlefield. Triggered mines deal 2 non-combat [Damage] attributed to Zaku Minelayer and are removed.
-- *Notes:* Also referred to in FAQ Q.11 as 'Zaku II: Minelayer'. Verified ID DX01-U10, HP 12, VP 7, TL 2, exact weapon stats/TL costs/crits, and verbatim Mine Pack Thrusters text via AlphaSide; exact title/cost of mine-deployment ability unverified.
+  - **Mine Cluster** (`COMMAND, Cost: Energy 1`): Deploy up to 2 Space Mines on empty hexes within Range 3.
+  - **Mine Pack Thrusters** (`COMMAND`): Move 1 towards or away from an allied Space Mine within Range 3. Add any number of allied Space Mines this unit is on or adjacent to to its supply.
+- *Notes:* Also referred to in FAQ Q.11 as 'Zaku II: Minelayer'. Paired with Space Mines (DX01-U10A). Signature Tactics: Minefield Cascade (DX01-T19). Verbatim text verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Mid-far-left of DX01 lineup: olive-tan Zaku Minelayer angled dynamically on black hex base showing bulky rear minelayer backpack and waist mine rack.
 
 #### `DX01-U11` Oggo - *Last Reserves* (`MP-02A`)
 - **Class:** Mobile Suit | **HP:** `8` | **VP:** `5` | **Start TL:** `2` | **Status:** `verified`
 - **Traits:** Zeon, Mass Produced
-- **Synergy Tags:** `Disarm`, `AoE_MultiTarget`, `Swarm_MassProduced`
+- **Synergy Tags:** `Disarm`, `AoE_MultiTarget`, `Swarm_MassProduced`, `Hover`
 - **Attacks:**
   - **120mm Machine Gun** (`TL 2` | `Range 3` | `Strength 3`) - Critical: [Disarm] the target.
 - **Abilities:**
   - **Saturated Fire** (`COMMAND, Cost: 1 Energy`): 120mm Machine Gun targets an additional enemy within [Range 3] this activation.
   - **Artillery Support** (`RESPONSE`): [After Combat Damage] Deal [Damage 1] to each enemy within [Range 3] that was attacked by another ally. (Requires Line of Sight to the enemy unit attacked, not to the attacking ally, per Field Manual.)
-- *Notes:* Verbatim text verified from AlphaSide match interface render and redcomet.dev Field Manual rulings.
+  - **Hover** (`ONGOING`): This unit ignores terrain movement penalties.
+- *Notes:* Signature Tactics: Oggo Reinforcements (DX01-T20), which deploys Oggo Reinforcement (DX01-U11A, HP 4 / VP 5). Verbatim text verified via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Upper-far-left of DX01 lineup: twin khaki/olive Oggo space pods mounted at staggered angles on a shared black hex base.
 
 #### `DX01-U12` Musai - *Light Cruiser*
-- **Class:** Battleship | **HP:** `20` | **VP:** `12` | **Start TL:** `5` | **Status:** `partial`
+- **Class:** Battleship | **HP:** `20` | **VP:** `12` | **Start TL:** `5` | **Status:** `verified`
 - **Traits:** Zeon, Carrier
+- **Synergy Tags:** `Direct_Or_Chip_Dmg`
 - **Attacks:**
-  - **Twin Mega Particle Gun** (`TL ?` | `Range 5` | `Strength 13`)
+  - **Twin Mega Particle Gun** (`TL 5` | `Range 5` | `Strength 13`) - Strength +3 when targeting Carriers. Critical: Damage +1 for each Critical rolled (max. +4).
 - **Abilities:**
+  - **Call to Arms** (`COMMAND, Cost: Energy 1`): Another allied unit within 4 hexes deals Damage 2 to an enemy unit within Range 2 of it.
   - **Carrier** (`ONGOING`): This unit ignores terrain movement penalties and enemies while moving, and cannot be moved by other effects. Allied units may deploy adjacent to this Carrier's middle hex and activate immediately.
-- *Notes:* Verified ID DX01-U12, HP 20, VP 12, TL 5, Twin Mega Particle Gun (Range 5, Strength 13), and Carrier rules via AlphaSide codex and redcomet.dev Field Manual. Exact weapon TL cost, critical effect, and ship-specific Command ability unverified.
+- *Notes:* Official DX01 Zeon Carrier cruiser (2-hex base). Verbatim stats, TL 5 weapon, and Call to Arms ability verified post-DX01 release via gundam-rules.com.
 - **Miniature Ref:** [`DX01-group-painted.jpg`](../assets/miniature-references/DX01/DX01-group-painted.jpg) (`group_lineup`) — Top-left of DX01 lineup: olive-green Zeon Musai light cruiser supported on twin pegs over a 2-hex joined black base cluster.
 
 ### EX03 - Expansion Pack 03 (January 2027 (Upcoming - Official FAQ Previewed))
@@ -672,23 +683,25 @@
 
 ## 3. Remote Weapon Systems (RWS), Weapon Cards & Special Tokens
 
-- **`EX02-U01A` BIT Stave** (`EX02` · Token): 
-- **`EX02-U02A` Corax** (`EX02` · Token): 
-- **`EX02-U03A` Ísvara B Type** (`EX02` · Token): 
-- **`EX02-RWS-RULES` Remote Weapon System (Rules Reference)** (`EX02` · Token): 
-- **`DX01-TOKEN-SPACE-MINE` Space Mine** (`DX01` · Token): 
-- **`DX01-A01` Fusion Charge** (`DX01` · Token): 
-- **`DX02-WEAPON-ANTI-ARMOR-SHOTGUN` Anti-Armor Shotgun** (`DX02` · Token): 
-- **`DX02-WEAPON-HYPER-IMPULSE-SNIPER` Hyper Impulse Long-Range Sniper Rifle** (`DX02` · Token): 
-- **`EX04-TOKEN-AMMO` Ammo Token** (`EX04` · Token): 
-- **`CORE-TOKEN-SHIELD` Shield Upgrade Token** (`CORE` · Token): 
-- **`CORE-TOKEN-SPEED` Speed Upgrade Token** (`CORE` · Token): 
-- **`CORE-TOKEN-STRENGTH` Strength Upgrade Token** (`CORE` · Token): 
-- **`CORE-TOKEN-ENERGY` Energy Token** (`CORE` · Token): 
-- **`CORE-TOKEN-DISARM` Disarm Token** (`CORE` · Token): 
-- **`CORE-TOKEN-FRACTURE` Fracture Token** (`CORE` · Token): 
-- **`CORE-TOKEN-SLOW` Slow Token** (`CORE` · Token): 
-- **`CORE-TOKEN-REINFORCEMENT` Reinforcement Token** (`CORE` · Token): 
+- **`EX02-U01A` BIT Stave** (`EX02` · Remote Weapon System / Reference) *(Paired: Gundam Aerial (EX02-U01) | Trait: Asticassia)*: Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Blocking BIT (ONGOING): Allies adjacent to this are dealt Damage -1 from enemy attacks. RWS Return (ONGOING): Return this RWS to Gundam Aerial's supply when this RWS or Gundam Aerial is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit's Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP).
+- **`EX02-U02A` Corax** (`EX02` · Remote Weapon System / Reference) *(Paired: Gundam Pharact (EX02-U02) | Trait: Asticassia)*: Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Hold In Position (ONGOING): Allies gain Accuracy +1 while attacking enemies adjacent to this. RWS Return (ONGOING): Return this RWS to Gundam Pharact's supply when this RWS or Gundam Pharact is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit's Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP).
+- **`EX02-U03A` Ísvara B Type** (`EX02` · Remote Weapon System / Reference) *(Paired: Darilbalde (EX02-U03) | Trait: Asticassia)*: Card Type: Remote Weapon System (RWS). Stats: HP 1, VP 2. Beam Saber Drones (RESPONSE): After this is deployed or repositioned: Deal Damage 1 to an adjacent enemy unit. RWS Return (ONGOING): Return this RWS to Darilbalde's supply when this RWS or Darilbalde is defeated. Core RWS Rules: Deployed or repositioned onto empty hexes via parent unit's Direct command; does not block Line of Sight or movement; units cannot end movement on an RWS hex; does not cause Engagement or contest Objectives; can be targeted and destroyed by enemy attacks (awarding 2 VP).
+- **`EX02-RWS-RULES` Remote Weapon System (Rules Reference)** (`EX02` · Remote Weapon System / Reference) *(Paired: System Mechanic / Rules Reference Card)*: Note: EX02 contains exactly 9 Tactics cards (EX02-T01 through EX02-T09); 'Remote Weapon System' is the rules reference / card type introduced in EX02 rather than a 10th Tactics card. General RWS Rules: (1) RWS start in their parent unit's supply and are deployed/repositioned onto empty hexes via Direct abilities or Tactics cards. (2) RWS do not block Line of Sight or movement, but units cannot end movement in an RWS hex. (3) RWS do not count as standard units for Engagement or Objective control. (4) Enemy units can target and destroy RWS (each EX02 RWS has HP 1 and yields VP 2 when defeated, returning to its owner's supply so it can be redeployed later; it also returns to supply if its parent unit is defeated).
+- **`DX01-U10A` Space Mine** (`DX01` · Unit Token) *(Paired: DX01-U10 Zaku Minelayer [Minefield Architect])*: Finite specialized hazard token accompanying Zaku Minelayer (DX01-U10; substitutes may not be used if supply runs out, per FAQ Q.11). After an enemy unit ends a movement on or adjacent to an allied Space Mine, detonate that Space Mine to deal Damage 2 (non-combat, attributed to Zaku Minelayer) to each enemy on or adjacent to it and return it to supply. Can be moved/recalled via Mine Pack Thrusters or moved/detonated via Minefield Cascade (DX01-T19).
+- **`DX01-U05A` Ball (Reinforcement)** (`DX01` · Reinforcement Unit Card) *(Paired: DX01-U05 Ball [Tactical Pod] / DX01-T05 Ball Reinforcements)*: Model: RB-79 | Stats: HP 5, VP 5, TL 2 | Traits: Tactical Pod, Earth Federation, Mass Produced, Reinforcement. Weapon: 180mm Cannon (TL 2 | Range 3 | Strength 3 | Critical: Gain Energy 1). Abilities: Emergency Repairs (COMMAND, Energy 1), Attitude Control Vernier (RESPONSE), Hover (ONGOING). Deployed to Reserve via Ball Reinforcements (DX01-T05); removed from the game with its Timeline token when defeated.
+- **`DX01-U11A` Oggo (Reinforcement)** (`DX01` · Reinforcement Unit Card) *(Paired: DX01-U11 Oggo [Last Reserves] / DX01-T20 Oggo Reinforcements)*: Model: MP-02A | Stats: HP 4, VP 5, TL 2 | Traits: Last Reserves, Zeon, Mass Produced, Reinforcement. Weapon: 120mm Machine Gun (TL 2 | Range 3 | Strength 3 | Critical: Disarm the target). Abilities: Saturated Fire (COMMAND, Energy 1), Artillery Support (RESPONSE), Hover (ONGOING). Deployed to Reserve via Oggo Reinforcements (DX01-T20); removed from the game with its Timeline token when defeated.
+- **`DX01-A01` Fusion Charge** (`DX01` · Scenario / Objective Token) *(Paired: Scenario: Operation Gravedigger)*: Units moving onto munition cache interaction points gain 2 Fusion Charge tokens (Red or Blue). Units holding Fusion Charges can use a Command ability to place up to 2 Fusion Charge tokens onto empty hexes within [Range 3].
+- **`DX02-WEAPON-ANTI-ARMOR-SHOTGUN` Anti-Armor Shotgun** (`DX02` · Weapon Card) *(Paired: Buster Gundam)*: One of Buster Gundam's two specialized Weapon cards. Buster Gundam begins the game with either this card or 'Hyper Impulse Long-Range Sniper Rifle' in play, usable for attacks as though printed on Buster Gundam's unit card, and swaps between them using 'Recombine' (FAQ Q.57).
+- **`DX02-WEAPON-HYPER-IMPULSE-SNIPER` Hyper Impulse Long-Range Sniper Rifle** (`DX02` · Weapon Card) *(Paired: Buster Gundam)*: One of Buster Gundam's two specialized Weapon cards. Buster Gundam begins the game with either this card or 'Anti-Armor Shotgun' in play, usable for attacks as though printed on Buster Gundam's unit card, and swaps between them using 'Recombine' (FAQ Q.57).
+- **`EX04-TOKEN-AMMO` Ammo Token** (`EX04` · Unit Resource Token) *(Paired: Gundam Heavyarms)*: Gundam Heavyarms begins the game with 3 Ammo tokens on its unit card. When making an attack with 'Beam Gatling', Heavyarms must spend 1 Ammo token for each target it wishes to attack. Spent Ammo tokens are removed from Heavyarms' unit card and cannot be used again while spent. Using 'Tactical Reload' or 'Spiral Slash' places spent Ammo tokens back onto Heavyarms' unit card.
+- **`CORE-TOKEN-SHIELD` Shield Upgrade Token** (`CORE` · Upgrade Token) *(Paired: Any Unit)*: Collected by ending a movement action on a hex containing the token or granted by abilities. Whenever a unit would take damage, if it has an active (face-up) Shield, prevent 1 damage for each active Shield (applied after damage-reduction effects) and flip those Shield Upgrade tokens face down (deactivated). At the start of that unit's next activation—or if transferred to another unit—flip deactivated Shield Upgrade tokens face up to reactivate them.
+- **`CORE-TOKEN-SPEED` Speed Upgrade Token** (`CORE` · Upgrade Token) *(Paired: Any Unit)*: Collected by ending a movement action on a hex containing the token or granted by abilities. Improves a unit's Advance action: when Advancing, the unit may move 1 additional hex for each Speed Upgrade token on its unit card.
+- **`CORE-TOKEN-STRENGTH` Strength Upgrade Token** (`CORE` · Upgrade Token) *(Paired: Any Unit)*: Collected by ending a movement action on a hex containing the token or granted by abilities. Increases a unit's Strength for the remainder of the game: any attack made by the unit receives +1 attack die for each Strength Upgrade token on its unit card.
+- **`CORE-TOKEN-ENERGY` Energy Token** (`CORE` · Resource Token) *(Paired: Any Unit)*: Gained via the Energize primary action (2 Timeline for +1 Energy), ending a movement action on an Energy hex on the map, or abilities such as 'Fueled' (+1 Energy each time the unit deploys). Spent to pay Energy costs on unit abilities or weapon effects.
+- **`CORE-TOKEN-DISARM` Disarm Token** (`CORE` · Status Effect Token) *(Paired: Units Only)*: The next time a Disarmed unit makes an attack, it must re-roll all attack dice that result in a hit and cannot trigger critical hit effects during that attack. Triggers during the [After Attack Roll] step after the attacker resolves other abilities, and is removed immediately after re-rolling.
+- **`CORE-TOKEN-FRACTURE` Fracture Token** (`CORE` · Status Effect Token) *(Paired: Units Only)*: The next time a Fractured unit would take 3 or more combat damage from a single attack, it takes an additional 3 combat damage. Removed after the additional damage is dealt. Direct/non-combat damage from abilities does not trigger Fracture.
+- **`CORE-TOKEN-SLOW` Slow Token** (`CORE` · Status Effect Token) *(Paired: Units Only)*: The next time a Slowed unit Advances, it moves 0 hexes instead.
+- **`CORE-TOKEN-REINFORCEMENT` Reinforcement Token** (`CORE` · Unit / Timeline Token) *(Paired: Deploying Unit)*: Placed both on the battlefield and on the Timeline track when an ability deploys a Reinforcement. Reinforcements count as units, but when defeated they are removed from the game board and Timeline completely, take no Timeline penalty, and cannot be redeployed.
 
 ---
 
@@ -763,42 +776,42 @@
 
 | ID | Card Name | Type | Requirement | Cost | Effect | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `DX01-T01` | **Last Shooting** | Response / Attack | Signature: Gundam [Committed to the End] | 4 TL | When Gundam would be defeated by an attacker, before returning it to your Reserve, make this attack (Range 5). Critical: Damage +5. | `verified` |
-| `DX01-T02` | **Cowardly Reflex** | Response | Signature: Guncannon [Bastion of Fire] | None | After an enemy unit ends its movement within [Range 3] of Guncannon, Guncannon moves up to 3 hexes. | `verified` |
-| `DX01-T03` | **Dig In** | Command | Earth Federation / Guntank (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T03) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T04` | **Bold Stand** | Response / Command | Earth Federation (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T04) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T05` | **Ball Reinforcements** | Command | Earth Federation / Ball (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T05) indexed on Bandai Hobby /data/ and gundam-rules.com; deploys/supports Ball reinforcements (full verbatim text pending transcription). | `partial` |
-| `DX01-T06` | **Federation Advance** | Command | Earth Federation | None | Official DX01 Tactics Card (DX01-T06) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T07` | **Pin Down** | Command / Response | Earth Federation | None | Official DX01 Tactics Card (DX01-T07) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T08` | **Three Man Team** | Command / Response | Earth Federation | None | Official DX01 Tactics Card (DX01-T08) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T09` | **White Base Support** | Command | Earth Federation / White Base | None | Official DX01 Tactics Card (DX01-T09) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T10` | **Federation Fire** | Command / Response | Earth Federation | None | Official DX01 Tactics Card (DX01-T10) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T11` | **Federation Shield** | Command | Earth Federation | None | Defensive/Challenge support Tactics card for Earth Federation units (exact printed wording on official Bandai Hobby /data/ DB). | `partial` |
-| `DX01-T12` | **Formation Defense** | Response | None (Generic / Neutral) | None | Defensive Tactics card that mitigates damage / protects clustered allied formations, including against Area of Effect (AoE) attacks (exact printed wording on official Bandai Hobby /data/ DB). | `partial` |
-| `DX01-T13` | **Contest Ground** | Command | None (Generic / Neutral) | None | Neutral objective-control Tactics card interacting with contesting/securing Objectives (exact printed wording on official Bandai Hobby /data/ DB). | `partial` |
-| `DX01-T14` | **Patch System** | Command | None (Generic / Neutral) | None | Official DX01 Tactics Card (DX01-T14) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T15` | **Defensive Matrix** | Response | None (Generic / Neutral) | None | Official DX01 Tactics Card (DX01-T15) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T16` | **Veteran Swing** | Response / Command | Zeon / Zaku I (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T16) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T17` | **Three-Pronged Assault** | Command / Response | Zeon / Rick Dom (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T17) indexed on Bandai Hobby /data/ and gundam-rules.com; full verbatim text pending transcription. | `partial` |
-| `DX01-T18` | **Dominion of Zeong** | Command | Signature: Zeong [Zeon's Final Weapon] | None | Zeong deals Damage 1 to each enemy within Range 3. (Scales to Damage 2 per enemy under Zeong's Judgement of Zeon aura!) | `verified` |
-| `DX01-T19` | **Minefield Cascade** | Command | Signature: Zaku Minelayer [Minefield Architect] | None | Choose any number of allied Space Mines to trigger/resolve their effects. | `verified` |
-| `DX01-T20` | **Oggo Reinforcements** | Command | Zeon / Oggo | None | Official DX01 Tactics Card (DX01-T20) indexed on Bandai Hobby /data/; deploys/supports Oggo reinforcements (full verbatim text pending transcription). | `partial` |
-| `DX01-T21` | **Clean Shot** | Response / Command | Zeon / Any (exact requirement on official DB) | None | Official DX01 Tactics Card (DX01-T21) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T22` | **Guerrilla Tactics** | Command / Response | Zeon | None | Official Zeon Tactics Card (DX01-T22) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T23` | **Through the Debris** | Command | Zeon | None | Official DX01 Tactics Card (DX01-T23) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T24` | **Zeonic Devotion** | Command / Response | Zeon | None | Official DX01 Tactics Card (DX01-T24) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T25` | **Colony Suppression** | Command / Response | Zeon | None | Official DX01 Tactics Card (DX01-T25) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T26` | **Zaku Ambush Tactics** | Command / Response | Zeon | None | Official Zeon Tactics Card (DX01-T26) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T27` | **Zeon Fortification** | Command / Response | Zeon | None | Official DX01 Tactics Card (DX01-T27) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T28` | **Focus** | Command | None (Generic / Neutral) | None | Active unit gains [Energy 1]. | `verified` |
-| `DX01-T29` | **Shoulder Bash** | Command / Response | None (Generic / Neutral) | None | Official DX01 Tactics Card (DX01-T29) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T30` | **Underdog Strike** | Response | None (Generic / Neutral) | None | Official DX01 Tactics Card (DX01-T30) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T31` | **Hyperspeed** | Command | None (Generic / Neutral) | None | Official DX01 Tactics Card (DX01-T31) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T32` | **Amuro's Guidance** | Command | Earth Federation (Scenario / A Baoa Qu) | None | Two allied Evacuation Launches Move 2. Then, draw 1 card. | `verified` |
-| `DX01-T33` | **N Field Assault** | Command / Scenario | Earth Federation (A Baoa Qu Scenario) | None | Official DX01 Scenario Tactics Card (DX01-T33) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T34` | **Casval's Vengeance** | Command / Scenario | Zeon (A Baoa Qu Scenario) | None | Official DX01 Scenario Tactics Card (DX01-T34) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T35` | **Kycilia's Final Stand** | Command / Scenario | Zeon (A Baoa Qu Scenario) | None | Official DX01 Scenario Tactics Card (DX01-T35) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
-| `DX01-T36` | **N Field Defense** | Response / Scenario | Zeon (A Baoa Qu Scenario) | None | Official DX01 Scenario Tactics Card (DX01-T36) indexed on Bandai Hobby /data/; full verbatim text pending transcription. | `partial` |
+| `DX01-T01` | **Last Shooting** | Attack / Response | Signature: Gundam (Committed to the End) | TL 0 | Attack (TL 0 \| Range 4 \| Strength 5). When Gundam would be defeated by an attacker, before returning it to your Reserve, make this attack. Critical: Damage +5. | `verified` |
+| `DX01-T02` | **Cowardly Reflex** | Response | Signature: Guncannon (Bastion of Fire) | None | After an enemy ends its movement within Range 3 of Guncannon: Guncannon Moves 3. | `verified` |
+| `DX01-T03` | **Dig In** | Command | Signature: Guntank (Long-Range Support) | None | Guntank captures an Objective it is on or adjacent to. Then, it makes an additional Quadruple Bop Missile attack at Timeline 1. | `verified` |
+| `DX01-T04` | **Bold Stand** | Response | Signature: GM (Federation Backbone) | None | Before Attack Roll: GM may use Challenge on units within Range 4 for this attack. GM is dealt Damage -2 this attack. | `verified` |
+| `DX01-T05` | **Ball Reinforcements** | Command | Signature: Ball (Tactical Pod) | None | Add a Ball Reinforcement (DX01-U05A) to your Reserve and place its Timeline token at the end of the next round. After it is defeated, remove both the unit and its Timeline token from the game. | `verified` |
+| `DX01-T06` | **Federation Advance** | Command | Requires Earth Federation | None | Each allied Earth Federation unit Moves 1, ignoring Engagement and terrain penalties. Your active unit's next attack this activation gains Strength +2. | `verified` |
+| `DX01-T07` | **Pin Down** | Command | Requires Earth Federation | None | Your active unit applies Slow to an enemy unit within Range 2. Then, your active unit and each other allied unit within Range 2 of that unit gains Energy 1. | `verified` |
+| `DX01-T08` | **Three Man Team** | Command | Requires Earth Federation | None | Your allied (RX-78-2) Gundam, (RX-77-2) Guncannon, and (RX-75) Guntank may each make an additional Timeline 2 attack at Timeline 1. | `verified` |
+| `DX01-T09` | **White Base Support** | Command | Requires Earth Federation | None | An allied Garrison Moves 2. Then, if it is adjacent to an allied unit, Rescue it. If you've Rescued 3 or more Garrisons, draw 1 card. | `verified` |
+| `DX01-T10` | **Federation Fire** | Response | Requires Earth Federation | None | Before Attack Roll: The attacking Earth Federation unit gains Strength +4 this attack. | `verified` |
+| `DX01-T11` | **Federation Shield** | Response | Requires Earth Federation | None | After Attack Roll: An allied Earth Federation defender is dealt Damage -2 this attack and gains 1 Shield Upgrade. | `verified` |
+| `DX01-T12` | **Formation Defense** | Response | Requires Earth Federation | None | After Attack Roll: Each defender is dealt Damage -3 this attack. | `verified` |
+| `DX01-T13` | **Contest Ground** | Command | None (Generic / Any squad) | None | Your active unit contests an Objective it is on or adjacent to. | `verified` |
+| `DX01-T14` | **Patch System** | Command | None (Generic / Any squad) | None | Your active unit Repairs Damage 2 and removes all status effects. | `verified` |
+| `DX01-T15` | **Defensive Matrix** | Response | None (Generic / Any squad) | None | After Attack Roll: If this attack is Timeline 3 or less, it deals Damage -4. | `verified` |
+| `DX01-T16` | **Veteran Swing** | Response | Signature: Zaku I (Early Prototype) | None | After Attack Roll: If Zaku I is attacking, set 1 die to a Critical. Increase collision Damage dealt by it this activation by 1. | `verified` |
+| `DX01-T17` | **Three-Pronged Assault** | Attack | Signature: Rick Dom (Charging Bulwark) | TL 2 | Attack (TL 2 \| Range 3 \| Strength 5). After Combat Damage: Each other allied unit within Range 3 of this unit Moves 2 towards the target, then may make an attack against the target. Critical: Damage +2. | `verified` |
+| `DX01-T18` | **Dominion of Zeong** | Command | Signature: Zeong (Zeon's Final Weapon) | None | Zeong deals Damage 1 to each enemy within Range 3. (Scales to Damage 2 per enemy under Zeong's Judgement of Zeon aura.) | `verified` |
+| `DX01-T19` | **Minefield Cascade** | Command | Signature: Zaku Minelayer (Minefield Architect) | None | Up to two allied Space Mines Move 1 ignoring terrain penalties. Then, Detonate any number of allied Space Mines. | `verified` |
+| `DX01-T20` | **Oggo Reinforcements** | Command | Signature: Oggo (Last Reserves) | None | Add an Oggo Reinforcement (DX01-U11A) to your Reserve and place its Timeline token at the end of the next round. After it is defeated, remove both the unit and its Timeline token from the game. | `verified` |
+| `DX01-T21` | **Clean Shot** | Command | Requires Zeon | None | Your active unit deals Damage 1 to an enemy unit within Range 3. If this defeats it, draw 1 card. | `verified` |
+| `DX01-T22` | **Guerrilla Tactics** | Command | Requires Zeon | None | An allied Garrison Moves 2. Then, it deals Damage 2 to an adjacent enemy. | `verified` |
+| `DX01-T23` | **Through the Debris** | Command | Requires Zeon | None | Your active Zeon unit's next attack this activation gains Strength +2 and ignores Line of Sight. | `verified` |
+| `DX01-T24` | **Zeonic Devotion** | Command | Requires Zeon | None | Each allied Zeon unit deals Damage 1 to an enemy within Range 2. | `verified` |
+| `DX01-T25` | **Colony Suppression** | Response | Requires Zeon | None | After an enemy unit is dealt non-combat Damage: Fracture and Slow it. | `verified` |
+| `DX01-T26` | **Zaku Ambush Tactics** | Response | Requires Zeon | None | After an enemy ends its movement within Range 3 of an allied Zeon unit: That allied unit makes an attack against that enemy. | `verified` |
+| `DX01-T27` | **Zeon Fortification** | Response | Requires Zeon | None | After Attack Roll: A defender is dealt Damage -2 this attack. Then, if it survives this attack, it deals Damage 2 to the attacker. | `verified` |
+| `DX01-T28` | **Focus** | Command | None (Generic / Any squad) | None | Your active unit gains Energy 1. | `verified` |
+| `DX01-T29` | **Shoulder Bash** | Command | None (Generic / Any squad) | None | Your active unit Pushes 2 an adjacent enemy. | `verified` |
+| `DX01-T30` | **Underdog Strike** | Response | None (Generic / Any squad) | None | Before Attack Roll: The attacker gains Strength +4 this attack if it is worth fewer VP than any defenders. | `verified` |
+| `DX01-T31` | **Hyperspeed** | Command | Signature: Gundam (Committed to the End) / Scenario: Operation Star One | None | Gundam's Hyper Bazooka costs Timeline -3 this activation (min. 1). | `verified` |
+| `DX01-T32` | **Amuro's Guidance** | Command | Earth Federation (Scenario: Operation Star One) | None | Two allied Evacuation Launches Move 2. Then, draw 1 card. | `verified` |
+| `DX01-T33` | **N Field Assault** | Command | Earth Federation (Scenario: Operation Star One) | None | Your active unit gains 1 Upgrade of your choice. If you control the Vantage Point, that unit gains 1 Upgrade of each type instead. | `verified` |
+| `DX01-T34` | **Casval's Vengeance** | Command | Zeon / Zeong (Scenario: Operation Star One) | None | Zeong Moves 2. If Zeong is adjacent to Kycilia's Command Post and it is Phase 2, remove Kycilia's Command Post from the battlefield and gain 10 VP. | `verified` |
+| `DX01-T35` | **Kycilia's Final Stand** | Command | Zeon (Scenario: Operation Star One) | None | Deal Damage 1 to up to two enemy units within Range 3 of an Objective you control. If Kycilia's Command Post is still on the battlefield, draw 1 card. | `verified` |
+| `DX01-T36` | **N Field Defense** | Response | Zeon (Scenario: Operation Star One) | None | When an allied unit redeploys: It redeploys on or adjacent to the Vantage Point. | `verified` |
 
 ### EX03 - Expansion Pack 03 Tactics Cards
 
@@ -925,6 +938,7 @@
 - **Main Data Portal:** https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/
 - **Enrich Gameplay Downloads:** https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/enrich-gameplay/
 - **Core Rulebook:** GUNDAM ASSEMBLE Official Core Rulebook (Ver. 1.1)
+- **Last Compendium Audit:** December 13, 2026 (DX01 officially released December 12, 2026; all 13 DX01 units, 2 Reinforcement flip sides, Space Mine token, and 36 Tactics cards verified)
 - **DX01 New Rules Update:** 2026-11-27 (adds Battleship/Carrier rules and Impassable Terrain rules applying to DX01 and online scenarios)
 - **Data Usage Guidelines:** Official Bandai Spirits personal-use license for downloadable 2D data (unit cards, maps, tokens), 3D data (terrain STLs), modified data, and 3D-printed models. Intended for ages 15+ (minors require parental/guardian consent); non-exclusive, non-transferable; IP retained by Bandai Spirits.
 

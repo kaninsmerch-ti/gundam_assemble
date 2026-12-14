@@ -1,0 +1,471 @@
+{
+  "episode": "EP 02 V4",
+  "title": "ST01-U04 Char's Zaku II — HP แค่ 12 ทำไมถึงเป็น S-TIER?! (Fenrir + Hybrid Kit-First)",
+  "voice": "gemini-3.8-flash-tts:Fenrir (1.04x, vo_segments)",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.30,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep02_v4_fenrir_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-DRAFT.mp4",
+  "output_srt": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-DRAFT.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubLine",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "assets/ep02-visuals/keyframes/ep02-s01-solo-zaku.jpg",
+      "motion": "zoom_in_slow",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.02,
+          "anim": "frame0",
+          "chunks": [
+            "เลือดแค่ 12",
+            "\\Nบางสุดในกล่อง ",
+            "ST01"
+          ],
+          "ass_text": "เลือดแค่ 12\\Nบางสุดในกล่อง ST01",
+          "text": "เลือดแค่ 12, บางสุดในกล่อง ST01"
+        },
+        {
+          "start": 3.02,
+          "end": 5.82,
+          "anim": "pop",
+          "chunks": [
+            "แต่ทำไม ",
+            "Char's Zaku II",
+            "\\Nใน ",
+            "Gundam Assemble"
+          ],
+          "ass_text": "แต่ทำไม Char's Zaku II\\Nใน Gundam Assemble",
+          "text": "แต่ทำไม Char's Zaku II ใน Gundam Assemble"
+        },
+        {
+          "start": 5.82,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เป็นตัว 7 VP ",
+            "ระดับ S-Tier",
+            "\\Nที่คนใส่แทบทุกบอร์ด?"
+          ],
+          "ass_text": "เป็นตัว 7 VP ระดับ S-Tier\\Nที่คนใส่แทบทุกบอร์ด?",
+          "text": "ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?"
+        }
+      ],
+      "caption": "เลือดแค่ 12, บางสุดในกล่อง ST01 แต่ทำไม Char's Zaku II ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep02-visuals/clips/ep02-s03.mp4",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 6.00,
+          "anim": "slide_up",
+          "chunks": [
+            "สแตตหลัก: ",
+            "เลือด 12",
+            "\\Nราคา 7 VP · ",
+            "เริ่ม Timeline 2"
+          ],
+          "ass_text": "สแตตหลัก: เลือด 12\\Nราคา 7 VP · เริ่ม Timeline 2",
+          "text": "ดูสแตตหลักก่อนครับ เลือด 12, ราคา 7 VP, เริ่ม Timeline 2"
+        },
+        {
+          "start": 6.00,
+          "end": 9.13,
+          "anim": "pop",
+          "chunks": [
+            "อาวุธแรก ",
+            "Heat Hawk",
+            "\\Nฟัน 4 เต๋า ",
+            "แปะ Fracture"
+          ],
+          "ass_text": "อาวุธแรก Heat Hawk\\Nฟัน 4 เต๋า แปะ Fracture",
+          "text": "อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture"
+        },
+        {
+          "start": 9.13,
+          "end": 13.82,
+          "anim": "pop",
+          "chunks": [
+            "อาวุธหลัก ",
+            "Zaku Bazooka",
+            "\\Nระยะ 4 ยิง 7 เต๋า ",
+            "คริ +2"
+          ],
+          "ass_text": "อาวุธหลัก Zaku Bazooka\\Nระยะ 4 ยิง 7 เต๋า คริ +2",
+          "text": "อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2"
+        },
+        {
+          "start": 13.82,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แถมยิงเข้า",
+            "\\Nได้ฟรี Dash ที่ TL 0!"
+          ],
+          "ass_text": "แถมยิงเข้า\\Nได้ฟรี Dash ที่ TL 0!",
+          "text": "แถมยิงเข้า ได้แดชฟรีที่ Timeline 0!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "ดูสแตตหลักก่อนครับ เลือด 12, ราคา 7 VP, เริ่ม Timeline 2 อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2 แถมยิงเข้า ได้แดชฟรีที่ Timeline 0!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep02-visuals/clips/ep02-s02.mp4",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 8.53,
+          "anim": "pop",
+          "chunks": [
+            "สกิล 1 ",
+            "Checkmate (1E)",
+            "\\Nแม่น +2 ",
+            "ลบอัปเกรด 1 ชิ้น"
+          ],
+          "ass_text": "สกิล 1 Checkmate (1E)\\Nแม่น +2 ลบอัปเกรด 1 ชิ้น",
+          "text": "3 สกิลเด็ดของตัวนี้ครับ สกิล 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น"
+        },
+        {
+          "start": 8.53,
+          "end": 13.80,
+          "anim": "pop",
+          "chunks": [
+            "สกิล 2 ",
+            "Three-Times Faster",
+            "\\Nเวลา Dash ",
+            "ไกลขึ้น +1 ช่อง"
+          ],
+          "ass_text": "สกิล 2 Three-Times Faster\\Nเวลา Dash ไกลขึ้น +1 ช่อง",
+          "text": "สกิล 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง"
+        },
+        {
+          "start": 13.80,
+          "end": 19.64,
+          "anim": "pop",
+          "chunks": [
+            "สกิล 3 ",
+            "Char Kick",
+            "\\Nหลัง Dash ",
+            "ฟรี 1 ดาเมจช่องติดกัน"
+          ],
+          "ass_text": "สกิล 3 Char Kick\\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน",
+          "text": "และสกิล 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน"
+        },
+        {
+          "start": 19.64,
+          "end": 24.23,
+          "anim": "pop",
+          "chunks": [
+            "คอมโบ: อ้อมข้าง ",
+            "กด Checkmate",
+            "\\Nยิง Bazooka ",
+            "เอาฟรี Dash"
+          ],
+          "ass_text": "คอมโบ: อ้อมข้าง กด Checkmate\\Nยิง Bazooka เอาฟรี Dash",
+          "text": "คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash"
+        },
+        {
+          "start": 24.23,
+          "end": null,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "{\\c&H0041B8F5&}พุ่งเตะชิ่งหนีเลย!{\\c&H00FFFFFF&}",
+            "\\Nห้ามเอาไปชนตรงๆ!"
+          ],
+          "ass_text": "{\\c&H0041B8F5&}พุ่งเตะชิ่งหนีเลย!{\\c&H00FFFFFF&}\\Nห้ามเอาไปชนตรงๆ!",
+          "text": "แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "3 สกิลเด็ดของตัวนี้ครับ สกิล 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น สกิล 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง และสกิล 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep02-visuals/clips/ep02-s04.mp4",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": true,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-a.png",
+          "start": 0.0,
+          "end": 7.00
+        },
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-b.png",
+          "start": 7.00,
+          "end": 10.18
+        },
+        {
+          "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-c.png",
+          "start": 10.18,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.38,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "การ์ดคู่ใจในกล่องแรก",
+            "\\Nหยิบ 3 ใบนี้เลยครับ!"
+          ],
+          "ass_text": "การ์ดคู่ใจในกล่องแรก\\Nหยิบ 3 ใบนี้เลยครับ!",
+          "text": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ"
+        },
+        {
+          "start": 2.38,
+          "end": 5.15,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Crimson Execution: ",
+            "ฟรี Dash",
+            "\\Nฟันแปะ ",
+            "Fracture ที่ TL 0"
+          ],
+          "ass_text": "Crimson Execution: ฟรี Dash\\Nฟันแปะ Fracture ที่ TL 0",
+          "text": "Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0"
+        },
+        {
+          "start": 5.15,
+          "end": 7.00,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "เตะ Char Kick",
+            "\\Nเบิ้ลได้อีกรอบ!"
+          ],
+          "ass_text": "เตะ Char Kick\\Nเบิ้ลได้อีกรอบ!",
+          "text": "เตะชาร์คิกเบิ้ลได้อีกรอบ!"
+        },
+        {
+          "start": 7.00,
+          "end": 10.18,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "เสริมด้วย ",
+            "Breaking Blow",
+            "\\Nบวก 2 เต๋า",
+            "ลบอัปเกรด"
+          ],
+          "ass_text": "เสริมด้วย Breaking Blow\\Nบวก 2 เต๋าลบอัปเกรด",
+          "text": "เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด"
+        },
+        {
+          "start": 10.18,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "กับ Thrust Boosters",
+            "\\Nเติมสปีดครับ"
+          ],
+          "ass_text": "กับ Thrust Boosters\\Nเติมสปีดครับ",
+          "text": "กับ Thrust Boosters เติมสปีดครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 7.00,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 10.18,
+          "volume": 0.18
+        }
+      ],
+      "caption": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep02-visuals/clips/ep02-s05.mp4",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.81,
+          "anim": "pop",
+          "chunks": [
+            "จัดทีม 22 VP",
+            "\\Nจบในกล่อง ST01"
+          ],
+          "ass_text": "จัดทีม 22 VP\\Nจบในกล่อง ST01",
+          "text": "จัดทีม 22 VP จบใน ST01"
+        },
+        {
+          "start": 2.81,
+          "end": 6.22,
+          "anim": "pop",
+          "chunks": [
+            "Char's Zaku II ",
+            "ลบอัปเกรด",
+            "\\Nแปะ Fracture ",
+            "เปิดทาง"
+          ],
+          "ass_text": "Char's Zaku II ลบอัปเกรด\\Nแปะ Fracture เปิดทาง",
+          "text": "ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง"
+        },
+        {
+          "start": 6.22,
+          "end": 10.57,
+          "anim": "pop",
+          "chunks": [
+            "ให้ Gundam Vidar ",
+            "ฟันปิดเกม",
+            "\\Nและ RX-78-2 ",
+            "ยืนคุมจุด"
+          ],
+          "ass_text": "ให้ Gundam Vidar ฟันปิดเกม\\Nและ RX-78-2 ยืนคุมจุด",
+          "text": "ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุดครับ"
+        },
+        {
+          "start": 10.57,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "กล่องเสริม DX01 ",
+            "คู่ Zeong",
+            "\\Nชาร์คิกแรงขึ้นเป็น ",
+            "2 ดาเมจ!"
+          ],
+          "ass_text": "กล่องเสริม DX01 คู่ Zeong\\Nชาร์คิกแรงขึ้นเป็น 2 ดาเมจ!",
+          "text": "ถ้ามีกล่องเสริม DX01, จับคู่ Zeong ยิ่งโหด! ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.14
+        }
+      ],
+      "caption": "จัดทีม 22 VP จบใน ST01 ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01, จับคู่ Zeong ยิ่งโหด! ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep02-visuals/clips/ep02-s06.mp4",
+      "audio_file": "assets/audio/ep02_v4_fenrir_scenes/trimmed/v4_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s06.png",
+      "overlay_mode": "climax_pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 5.69,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "blur_snap",
+          "chunks": [
+            "สรุป: ",
+            "HP 12 ไม่ใช่จุดอ่อน",
+            "\\Nลบอัปเกรด ",
+            "ยิง-เตะชิ่งได้"
+          ],
+          "ass_text": "สรุป: HP 12 ไม่ใช่จุดอ่อน\\Nลบอัปเกรด ยิง-เตะชิ่งได้",
+          "text": "สรุปเลยครับ HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้"
+        },
+        {
+          "start": 5.69,
+          "end": 9.68,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&}",
+            "\\Nคุ้มสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&}\\Nคุ้มสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}",
+          "text": "Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP!"
+        },
+        {
+          "start": 9.68,
+          "end": null,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "pop",
+          "chunks": [
+            "เซฟคลิปนี้",
+            "ไว้เปิดดู",
+            "\\Nก่อนลงสนาม",
+            "ตาหน้าได้เลยครับ!"
+          ],
+          "ass_text": "เซฟคลิปนี้ไว้เปิดดู\\Nก่อนลงสนามตาหน้าได้เลยครับ!",
+          "text": "เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุปเลยครับ HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!",
+      "transition_after": "fade"
+    }
+  ]
+}

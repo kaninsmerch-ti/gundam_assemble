@@ -82,6 +82,20 @@ Over-the-desk close-up on the Gundam Assemble hex map: an adult hobbyist's thumb
 RIGID PLASTIC STATUE LOCK: The miniature stays 100% solid, static, and non-articulated on its black hex base throughout the entire clip — ZERO limb animation, ZERO joint bending, ZERO weapon movement, ZERO flight-peg flexing. Maintain authentic ~1/360 miniature scale (fingertip ~17mm wide = ~1/3 of hex base; mini stands ~[EXACT_MM]mm tall). Realistic tabletop lighting, crisp focus, 9:16 vertical.
 ```
 
+**Template C — High-Ground Elevation Shot (`TE01` Terrain Advantage):**
+```text
+Low-to-mid 3/4 tabletop angle looking up slightly toward the Gundam Assemble miniature perched cleanly centered inside ONE 48x42mm black hex base atop an elevated 35-40mm TE01 rocky cardboard/plastic hex terrain pillar overlooking lower GM01 map hexes and an acrylic Objective/Bit token below. Camera performs a slow, steady 12-degree crane-down or push-in while warm hobby-desk light glints along the painted plastic edges.
+
+RIGID PLASTIC STATUE LOCK: The Gundam Assemble miniature is a solid, glued, one-piece non-articulated plastic tabletop figurine permanently frozen in the exact sculpt pose of the Start frame. ZERO joint bending, ZERO limb movement, ZERO head turning, ZERO weapon re-aiming, ZERO wing flapping. Only the camera and subtle ambient light reflections move. Realistic tabletop macro photography, shallow depth of field, 9:16 vertical.
+```
+
+**Template D — Live 2-Player Full-Board Spatial Overview:**
+```text
+High-angle 45-degree tabletop overview across the full Gundam Assemble GM01/GM02 hex mat populated with multi-tiered TE01 elevated hex pillars, numbered Objective markers, Timeline strip at the top edge, and two players' hands at opposite edges of the table—one adult hand pinching a 48x42mm black hex base to reposition a rigid painted miniature while the other hand rests near a dice tray and sleeved Tactics cards. Camera performs a slow, smooth horizontal drift across the battlefield.
+
+RIGID PLASTIC STATUE LOCK: Every miniature on the board stays 100% solid, static, and non-articulated on its black hex base throughout the entire clip — ZERO self-propelled walking, ZERO limb animation, ZERO joint bending, ZERO weapon movement. Maintain authentic ~1/360 miniature scale (fingertip ~17mm wide = ~1/3 of hex base; 1-hex minis ~56-93mm tall vs 35-40mm TE01 tiers). Realistic tabletop lighting, 9:16 vertical.
+```
+
 > **Banned Verbs Check:** Before submitting any prompt to Flow, ensure it contains **NONE** of: `leaps`, `charges`, `swings`, `slashes`, `strikes`, `kicks`, `aims`, `fires`, `walks`, `runs`, `turns`, `flies`, `reaches`, `flaps`, `comes alive`.
 
 ### Step 5 — 3-Frame Pose-Drift & Scale QA Gate

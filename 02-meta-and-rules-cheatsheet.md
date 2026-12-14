@@ -25,7 +25,7 @@ Use this quick-reference sheet when writing scripts so your Timeline numbers, D1
 
 ---
 
-## 2. Product Box Contents & 2026–2027 Official Roadmap (Synced Dec 5, 2026)
+## 2. Product Box Contents & 2026–2027 Official Roadmap (Synced Dec 13, 2026)
 
 | Product Code | Box Name | Release / MSRP | Key Units Included | Best Script Angle |
 | :--- | :--- | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ Use this quick-reference sheet when writing scripts so your Timeline numbers, D1
 | **`PA01`** | **Paint Pack 01** | Oct 31, 2026 (Released) | Gundam [Elite Mobile Suit], Guncannon, Guntank (+ 9 Tactics Cards, 4 Mr. Hobby/Gundam Assemble paints & brush) | Add-on for hobbyists + secret meta twist (*PA01 Gundam has 17 HP, TL 1 & Challenge!*). |
 | **`EX01`** | **Expansion Pack 01 (*Unicorn*)** | Oct 31, 2026 (Released) | Unicorn Gundam (Destroy Mode), Delta Plus, Torohachi (+ 3 Unit Cards, 9 Tactics Cards) | Late-game scaling & rule-restriction control (*Unicorn Gundam* S-Tier + *Torohachi* Shield trick). |
 | **`EX02`** | **Expansion Pack 02 (*Witch from Mercury*)** | Oct 31, 2026 (Released) | Gundam Aerial, Gundam Pharact, Darilbalde (+ 3 Unit Cards, 3 RWS Cards, 9 Tactics Cards) | Best 1st competitive upgrade (*Aerial* + *Darilbalde* teleport slingshot). |
-| **`DX01`** | **Deluxe Set 01 (*One Year War*)** | Dec 2026 (Releasing · \$100) | 13 miniatures (RX-78-2, Guncannon, Guntank, GM, Ball, White Base, Zaku I, Rick Dom, Zeong + Zeong Head, Zaku Minelayer, Oggo, Musai) + 36 Tactics (`DX01-T01`–`T36`) + 5v5 scenarios | Capital ship Carriers, *Zeong* hazard death-zone & 5v5 historic Battle of A Baoa Qu. |
+| **`DX01`** | **Deluxe Set 01 (*One Year War*)** | Dec 12, 2026 (Released · \$100 / ¥9,900) | 13 miniatures (RX-78-2, Guncannon, Guntank, GM, Ball + Ball Reinforcement, White Base, Zaku I, Rick Dom, Zeong + Zeong Head, Zaku Minelayer, Oggo + Oggo Reinforcement, Musai) + 36 Tactics (`DX01-T01`–`T36`) + *Operation Star One* 5v5 scenarios | Capital ship Carriers, *Zeong* hazard death-zone, Reinforcement units & 5v5 historic Battle of A Baoa Qu. |
 | **`EX03`–`EX05`** | **Expansions 03–05 (*Zeon Ground / Wing*)** | Jan–Feb 2027 | `EX03` Gouf & Magella · `EX04` Wing, Deathscythe & Heavyarms · `EX05` Tallgeese & 2x Leo | Hype previews (*0-penalty swarms*, *Heavyarms Ammo*, *Deathscythe anti-Response*). |
 | **`DX02`** | **Deluxe Set 02 (*Gundam SEED*)** | Q1 / Mar 2027 | 14 miniatures (Strike + 3 Striker Packs, Archangel, Buster, Blitz, Aegis, Duel, Skygrasper, Moebius Zero, CGUE, ZnO, LaGOWE) | Mid-battle Striker Pack swapping, *Blitz* stealth & 5v3 asymmetric battles. |
 | **`EX06` / `EX07`** | **Expansions 06 (*SEED FREEDOM*) & 07 (*GQuuuuuuX*)** | Mar 2027 (¥3,300 / \$40 each) | `EX06`: Mighty Strike Freedom & Infinite Justice Type II (10 Tactics) · `EX07`: GQuuuuuuX, GFReD & Red Gundam (**MAV Tactics**, playable 3-unit squad!) | Massive modern anime hook — `EX07` is a complete 3-unit *GQuuuuuuX* squad in 1 box! |

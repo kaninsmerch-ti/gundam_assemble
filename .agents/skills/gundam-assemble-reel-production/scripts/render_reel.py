@@ -52,9 +52,9 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: SubLine,Prompt SemiBold,62,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,5.0,3.0,5,85,205,0,1
+Style: SubLine,Prompt SemiBold,70,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,6.0,3.5,5,85,205,0,1
 Style: SubBox,Prompt SemiBold,58,&H00FFFFFF,&H000000FF,&H440A0C10,&H440A0C10,0,0,0,0,100,100,0,0,3,16.0,0.0,5,85,205,0,1
-Style: SubClimax,Kanit ExtraBold,76,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,1,6.0,3.5,5,85,205,0,1
+Style: SubClimax,Kanit ExtraBold,82,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,1,6.5,4.0,5,85,205,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -425,31 +425,58 @@ def build_zoompan_expr(motion: str, n_frames: int) -> str:
     return f"1.0+0.07*(on/{n_frames})"
 
 
-def build_base_video_filter(src_dur: float, clip_dur_exact: float, fps: int, blur_backdrop: bool) -> tuple[str, bool]:
+def build_base_video_filter(
+    src_dur: float,
+    clip_dur_exact: float,
+    fps: int,
+    blur_backdrop: bool,
+    fit_mode: str = "cover",
+) -> tuple[str, bool]:
     """Return filter string producing `[vbase]` (uses ping-pong when stretch > 1.56x)."""
     ratio = clip_dur_exact / max(0.1, src_dur)
     grade = "eq=contrast=1.04:saturation=1.06:brightness=0.01"
     if blur_backdrop:
         grade = f"{grade},gblur=sigma=8,eq=brightness=-0.10"
 
+    if fit_mode == "bezel_16x9":
+        geom = (
+            "scale=1080:608:force_original_aspect_ratio=decrease:flags=lanczos,"
+            "pad=1080:1920:(ow-iw)/2:472+(608-ih)/2:color=#07161C"
+        )
+    else:
+        geom = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
+
     if ratio <= 1.56:
         flt = (
             f"[0:v]setpts={ratio:.6f}*PTS,"
-            f"scale=1080:1920:force_original_aspect_ratio=increase,"
-            f"crop=1080:1920,fps={fps},setsar=1,{grade},"
+            f"{geom},fps={fps},setsar=1,{grade},"
             f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
         )
         return flt, False
 
-    flt = (
-        f"[0:v]setpts=1.45*PTS,"
-        f"scale=1080:1920:force_original_aspect_ratio=increase,"
-        f"crop=1080:1920,fps={fps},setsar=1,{grade},"
-        f"split[vf][vr];"
-        f"[vr]reverse,setpts=PTS-STARTPTS[vrev];"
-        f"[vf][vrev]concat=n=2:v=1:a=0,"
-        f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
-    )
+    pingpong_cycle = src_dur * 1.45 * 2.0
+    cycles = max(1, math.ceil((clip_dur_exact + 0.5) / max(0.5, pingpong_cycle)))
+    if cycles == 1:
+        flt = (
+            f"[0:v]setpts=1.45*PTS,"
+            f"{geom},fps={fps},setsar=1,{grade},"
+            f"split[vf][vr];"
+            f"[vr]reverse,setpts=PTS-STARTPTS[vrev];"
+            f"[vf][vrev]concat=n=2:v=1:a=0,"
+            f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
+        )
+    else:
+        fwd_labels = "".join(f"[vf{i}]" for i in range(cycles))
+        rev_labels = "".join(f"[vr{i}]" for i in range(cycles))
+        pair_labels = "".join(f"[vf{i}][vr{i}]" for i in range(cycles))
+        flt = (
+            f"[0:v]setpts=1.45*PTS,"
+            f"{geom},fps={fps},setsar=1,{grade},"
+            f"split={cycles + 1}{fwd_labels}[vrsrc];"
+            f"[vrsrc]reverse,setpts=PTS-STARTPTS,split={cycles}{rev_labels};"
+            f"{pair_labels}concat=n={cycles * 2}:v=1:a=0,"
+            f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
+        )
     return flt, True
 
 
@@ -465,6 +492,7 @@ def render_scene_clip(
     ass_defaults: dict[str, Any] | None = None,
 ) -> tuple[float, str]:
     blur = bool(sc.get("blur_backdrop", False))
+    fit_mode = str(sc.get("fit_mode", "cover"))
     grade = "eq=contrast=1.04:saturation=1.06:brightness=0.01"
     if blur:
         grade = f"{grade},gblur=sigma=8,eq=brightness=-0.10"
@@ -477,22 +505,54 @@ def render_scene_clip(
         if not src_media.exists():
             raise FileNotFoundError(f"Missing scene image: {src_media}")
         z_expr = build_zoompan_expr(str(sc.get("motion", "zoom_in_slow")), n_frames)
-        vbase_flt = (
-            f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,"
-            f"crop=2160:3840,"
-            f"zoompan=z='{z_expr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-            f"d={n_frames}:s=1080x1920:fps={fps},setsar=1,{grade},"
-            f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
-        )
+        if fit_mode == "bezel_16x9":
+            vbase_flt = (
+                f"[0:v]scale=2160:1216:force_original_aspect_ratio=decrease:flags=lanczos,"
+                f"pad=2160:1216:(ow-iw)/2:(oh-ih)/2:color=#07161C,"
+                f"zoompan=z='{z_expr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+                f"d={n_frames}:s=1080x608:fps={fps},setsar=1,{grade},"
+                f"pad=1080:1920:0:472:color=#07161C,"
+                f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
+            )
+            mode_tag = "ken-burns-bezel"
+        else:
+            vbase_flt = (
+                f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,"
+                f"crop=2160:3840,"
+                f"zoompan=z='{z_expr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+                f"d={n_frames}:s=1080x1920:fps={fps},setsar=1,{grade},"
+                f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
+            )
+            mode_tag = "ken-burns"
         src_dur = clip_dur_exact
-        mode_tag = "ken-burns"
     else:
         src_media = resolve_path(root_dir, sc["video"])
         if not src_media.exists():
             raise FileNotFoundError(f"Missing scene video: {src_media}")
         src_dur = get_duration(src_media)
-        vbase_flt, used_pingpong = build_base_video_filter(src_dur, clip_dur_exact, fps, blur)
+        vbase_flt, used_pingpong = build_base_video_filter(
+            src_dur, clip_dur_exact, fps, blur, fit_mode=fit_mode
+        )
         mode_tag = "ping-pong" if used_pingpong else f"{clip_dur_exact / src_dur:.2f}x"
+        if fit_mode == "bezel_16x9":
+            mode_tag = f"{mode_tag}+bezel"
+
+    inputs: list[str] = ["-i", str(src_media)]
+    next_idx = 1
+    parts: list[str] = [vbase_flt]
+    cur_v = "[vbase]"
+
+    if fit_mode == "bezel_16x9":
+        bezel_raw = str(sc.get("bezel_png") or "assets/overlays/mecha-tech-bezel-9x16.png")
+        bezel_path = resolve_path(root_dir, bezel_raw)
+        if not bezel_path.exists():
+            raise FileNotFoundError(f"Missing bezel PNG: {bezel_path}")
+        inputs.extend(["-loop", "1", "-t", f"{clip_dur_exact:.4f}", "-i", str(bezel_path)])
+        bezel_idx = next_idx
+        next_idx += 1
+        parts.append(f"[{bezel_idx}:v]format=rgba[vbezelframe]")
+        parts.append(f"{cur_v}[vbezelframe]overlay=0:0:shortest=1:format=auto[vbezel]")
+        cur_v = "[vbezel]"
 
     ass_flt = ""
     if sc.get("ass_subs"):
@@ -510,16 +570,14 @@ def render_scene_clip(
         overlays = sc["overlays"]
         is_phrase = mode == "phrase_subs"
         xf = 0.10 if is_phrase else 0.15
-        inputs = ["-i", str(src_media)]
-        for ov in overlays:
+        for i, ov in enumerate(overlays, start=1):
             ov_path = resolve_path(root_dir, ov["path"])
             if not ov_path.exists():
                 raise FileNotFoundError(f"Missing overlay: {ov_path}")
             inputs.extend(["-loop", "1", "-t", f"{clip_dur_exact:.4f}", "-i", str(ov_path)])
+            ov_idx = next_idx
+            next_idx += 1
 
-        parts = [vbase_flt]
-        cur_v = "[vbase]"
-        for i, ov in enumerate(overlays, start=1):
             st = float(ov["start"])
             en = float(ov["end"]) if ov["end"] is not None else clip_dur_exact
             ov_lbl = f"[ov{i}]"
@@ -538,7 +596,7 @@ def render_scene_clip(
             else:
                 fades.append(f"fade=t=out:st={max(0.0, clip_dur_exact - 0.15):.4f}:d=0.13:alpha=1")
 
-            parts.append(f"[{i}:v]format=rgba,{','.join(fades)}{ov_lbl}")
+            parts.append(f"[{ov_idx}:v]format=rgba,{','.join(fades)}{ov_lbl}")
             tail_fmt = f"{ass_flt},format=yuv420p" if i == len(overlays) else ""
             parts.append(f"{cur_v}{ov_lbl}overlay=0:0:shortest=1:format=auto{tail_fmt}{next_v}")
             cur_v = next_v
@@ -570,43 +628,38 @@ def render_scene_clip(
         ov_path = resolve_path(root_dir, sc["overlay"])
         if not ov_path.exists():
             raise FileNotFoundError(f"Missing overlay: {ov_path}")
+        inputs.extend(["-loop", "1", "-t", f"{clip_dur_exact:.4f}", "-i", str(ov_path)])
+        ov_idx = next_idx
+        next_idx += 1
 
         out_start = max(0.0, clip_dur_exact - 0.15)
         if mode == "frame0_instant":
-            ov_filter = f"[1:v]format=rgba,fade=t=out:st={out_start:.4f}:d=0.13:alpha=1[ov]"
+            ov_filter = f"[{ov_idx}:v]format=rgba,fade=t=out:st={out_start:.4f}:d=0.13:alpha=1[ov]"
             ov_y = "0"
         elif mode == "climax_pop":
             ov_filter = (
-                f"[1:v]format=rgba,"
+                f"[{ov_idx}:v]format=rgba,"
                 f"fade=t=in:st=0:d=0.14:alpha=1,"
                 f"fade=t=out:st={out_start:.4f}:d=0.13:alpha=1[ov]"
             )
             ov_y = "if(lt(t,0.16),16*(1-t/0.16)*(1-t/0.16),0)"
         else:  # slide_up (200-230ms snappy motion)
             ov_filter = (
-                f"[1:v]format=rgba,"
+                f"[{ov_idx}:v]format=rgba,"
                 f"fade=t=in:st=0:d=0.20:alpha=1,"
                 f"fade=t=out:st={out_start:.4f}:d=0.13:alpha=1[ov]"
             )
             ov_y = "if(lt(t,0.23),14*(1-t/0.23)*(1-t/0.23),0)"
 
-        filter_complex = (
-            f"{vbase_flt};"
-            f"{ov_filter};"
-            f"[vbase][ov]overlay=x=0:y='{ov_y}':eval=frame:shortest=1:format=auto{ass_flt},format=yuv420p[vout]"
+        parts.append(ov_filter)
+        parts.append(
+            f"{cur_v}[ov]overlay=x=0:y='{ov_y}':eval=frame:shortest=1:format=auto{ass_flt},format=yuv420p[vout]"
         )
         run_ffmpeg(
             [
-                "-i",
-                str(src_media),
-                "-loop",
-                "1",
-                "-t",
-                f"{clip_dur_exact:.4f}",
-                "-i",
-                str(ov_path),
+                *inputs,
                 "-filter_complex",
-                filter_complex,
+                ";".join(parts),
                 "-map",
                 "[vout]",
                 "-an",
@@ -625,13 +678,13 @@ def render_scene_clip(
         )
         return src_dur, mode_tag
 
-    # No PNG overlay (pure footage/image + optional `.ass` captions)
+    # No PNG overlay (pure footage/image or bezel + optional `.ass` captions)
+    parts.append(f"{cur_v}null{ass_flt},format=yuv420p[vout]")
     run_ffmpeg(
         [
-            "-i",
-            str(src_media),
+            *inputs,
             "-filter_complex",
-            f"{vbase_flt};[vbase]null{ass_flt},format=yuv420p[vout]",
+            ";".join(parts),
             "-map",
             "[vout]",
             "-an",
@@ -753,6 +806,8 @@ def render_video(manifest: dict[str, Any], root_dir: Path) -> None:
         if bgm_src and bgm_src.exists():
             run_ffmpeg(
                 [
+                    "-stream_loop",
+                    "-1",
                     "-i",
                     str(bgm_src),
                     "-af",

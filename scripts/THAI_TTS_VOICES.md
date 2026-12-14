@@ -1,15 +1,87 @@
 # Thai TTS Voices Catalog & Tuning Guide
 
-Complete reference of all **Thai-capable voices** usable with [generate_thai_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_thai_tts.py) (free `edge-tts`), plus external Thai TTS alternatives if you want more character voices later.
+Complete reference for **Gemini 3.8 Flash TTS** (Primary Studio Engine — used in **EP 02 V4**) and **free local `edge-tts`** ([generate_thai_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_thai_tts.py)), plus external Thai TTS alternatives.
 
 ---
 
-## 1. Free Local `edge-tts` Voices (12 Total)
+## 1. Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts` — Primary Studio Engine)
+
+Used in [prepare_ep02_v4_fenrir_audio.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/prepare_ep02_v4_fenrir_audio.py) and [test_gemini_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/test_gemini_tts.py). Outputs native `24 kHz` WAV (`audio/wav`) and handles mixed Thai + English Gundam names naturally.
+
+### A. Chosen & Recommended Studio Voices
+| Voice ID | Character / Vibe | Best For | Audition File |
+| :--- | :--- | :--- | :--- |
+| **`Fenrir`** *(Chosen Default)* | Excitable, punchy gamer energy | Action combos, tier verdicts, enthusiast hooks | `assets/audio/gemini_tts_tests/02-fenrir-excitable-mixed.wav` |
+| **`Puck`** | Upbeat, friendly, conversational | Casual peer-to-peer storytelling & beginner tips | `assets/audio/gemini_tts_tests/01-puck-upbeat-mixed.wav` |
+| **`Charon`** | Informative, clear, grounded | Rules explainers & structured unit breakdowns | `assets/audio/gemini_tts_tests/03-charon-informative-mixed.wav` |
+
+### B. `vo_thai` vs. `vo_phonetic` Rule
+- **Gemini 3.8 Flash TTS (`Fenrir`) reads `vo_thai` (mixed Thai + English):** e.g., `Char's Zaku II`, `Gundam Assemble`, `ST01`, `Checkmate`, `Fracture`, `Timeline 0`, `S-Tier`.
+- **`edge-tts` (`th-TH-NiwatNeural`) reads `vo_phonetic` (Thai-only phonetics):** e.g., `แซ็คทูของชาร์`, `เอสทีศูนย์หนึ่ง`, `เช็คเมต`.
+- If Gemini mispronounces one specific English term during review, replace *only that term* with Thai phonetics inside `vo_thai`.
+
+### C. Verbatim Transcript Rule & Inline Pause / Vocal Tags (`<...>`)
+Gemini 3.8 TTS reads input text **strictly verbatim** — **never** write stage directions like `(พูดตื่นเต้น)` or `[เน้นเสียง]` inside plain text, or it will read them aloud. Separate **point-in-time pauses/vocalizations** (`<...>`) from **turn-level tone/emotion** (`speech_metadata.style`):
+
+| Control Type | Syntax in `vo_thai` | Approx. Pause / Effect |
+| :--- | :--- | :--- |
+| Space (` `) | `"เลือด 12"` | `~0.05–0.10 s` (minimal break) |
+| Comma (`,`) | `"เลือด 12, แค่ 7 VP, เริ่ม Timeline 2"` | `~0.15–0.22 s` (short list separator) |
+| Ellipsis / Period (`...` / `.`) | `"บางสุดในกล่อง ST01..."` | `~0.30–0.45 s` (clear breath pause) |
+| Newline (`\n`) | `"จบ 3 สกิล\nพอเล่นจริง..."` | `~0.45–0.65 s` (topic shift) |
+| Inline Pause Tag | `<short pause>` / `<long pause>` | Explicit controlled pause without changing text |
+| Inline Vocal Tag | `<breath>`, `<sigh>`, `<laugh>`, `<cough>` | Point-in-time human vocalization *(never use SFX tags like `<clap>`)* |
+
+- **Avoid in `vo_thai`:** `→` (write `,` or `แล้ว`), `+2`/`+1` (write `บวก 2`/`บวก 1`), and `:` before long clauses (prefer `...`).
+
+### D. Free-Form `speech_metadata.style` Cheat Sheet (Per-Scene or Per-Sentence)
+`style` accepts **free-form English instructions**. Combine with the formula **`[Emotion], [Pacing], [Pitch/Prosody]`**:
+
+| Category | Proven `style` Phrases |
+| :--- | :--- |
+| **Emotion / Vibe** | `curious and intrigued` · `slightly surprised` · `calm and informative` · `excited and enthusiastic` · `hyped, punchy gamer tone` · `firm, serious warning tone` · `confident and bold` · `playful and teasing` · `whispering` · `warm, casual, friendly closing tone` |
+| **Pacing** | `speaking slowly` · `moderate, steady pace` · `unhurried, clear enunciation` · `speaking rapidly` · `fast-paced` |
+| **Pitch / Prosody** | `high pitch, cheerful and excited inflection` · `low pitch, dramatic and bold` · `rising inflection` · `bold climax emphasis` · `monotone and flat` |
+
+To **shift emotion mid-scene** in a single seamless turn, split the scene into multiple `content` items (`vo_segments`), each with its own `speech_metadata.style`:
+```json
+{
+  "id": "S03",
+  "vo_segments": [
+    {
+      "style": "calm and informative, moderate steady pace, clear enunciation",
+      "text": "มาดู 3 สกิลก่อนเข้าคอมโบครับ <short pause> Checkmate จ่าย 1 Energy แม่น บวก 2 แถมลบอัปเกรด"
+    },
+    {
+      "style": "excited, punchy gamer tone",
+      "text": "<short pause> พอเล่นจริงให้อ้อมข้างครับ กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย!"
+    },
+    {
+      "style": "firm, serious warning tone, speaking slowly",
+      "text": "<short pause> ห้ามเอาไปชนตรงๆ นะครับ!"
+    }
+  ]
+}
+```
+
+### E. Post-TTS Speed (`--tempo`) & Scene Gap Tuning (0 API Calls)
+- **Pitch-preserved speed adjustment** in `prepare_ep02_v4_fenrir_audio.py`:
+  ```powershell
+  python "c:\Time\Project\Gundam Assemble\scripts\prepare_ep02_v4_fenrir_audio.py" --trim-only --tempo 1.00
+  ```
+  - `1.00` = natural Fenrir speed (best when script already uses `<short pause>` + concise phrasing)
+  - `1.12` = slightly brisk (`EP 02 V4` current draft)
+  - `1.24` = rapid Reels cadence
+- **Inter-scene breathing room** in `<ep>-manifest.json`: set `"gap_between": 0.14` (snappy) up to `0.30–0.35` (relaxed pauses between scenes).
+
+---
+
+## 2. Free Local `edge-tts` Voices (12 Total)
 
 ### A. Native Thai Voices (2 — Authentic Thai Tones)
 | Voice ID | Gender | Content Category | Personality / Style | Notes |
 | :--- | :---: | :--- | :--- | :--- |
-| `th-TH-NiwatNeural` | Male | General | Friendly, Positive | **Recommended default** — crisp, reliable, great at `+10%` to `+15%` speed. |
+| `th-TH-NiwatNeural` | Male | General | Friendly, Positive | **Recommended `edge-tts` default** — crisp, reliable, great at `+8%` to `+15%` speed. |
 | `th-TH-PremwadeeNeural` | Female | General | Friendly, Positive | Clear female Thai voice *(Microsoft's free endpoint occasionally drops with error `1006` — retry or use a multilingual voice if unavailable)*. |
 
 ### B. Multilingual Neural Voices (10 — Speak Thai + Mixed English)
@@ -30,7 +102,7 @@ These voices can read Thai scripts and pronounce English Gundam names naturally,
 
 ---
 
-## 2. How to Adjust Speed, Pitch & Volume
+## 3. How to Adjust `edge-tts` Speed, Pitch & Volume
 
 ### In [generate_thai_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_thai_tts.py)
 Edit `rate` (speed) and optionally pass `pitch` or `volume` into `edge_tts.Communicate(...)`:
@@ -60,11 +132,11 @@ python -m edge_tts --voice th-TH-NiwatNeural --rate="+15%" --pitch="-3Hz" --text
 
 ---
 
-## 3. Phonetic Thai Pronunciation Cheat Sheet (Gundam Assemble)
+## 4. Phonetic Thai Pronunciation Cheat Sheet (For `vo_phonetic` / `edge-tts`)
 
-Write the **Thai TTS input** using the middle column so voices pronounce every term cleanly, while keeping the **on-screen caption** in the right column:
+Write the **Thai TTS input** using the middle column for `edge-tts` (`vo_phonetic`), while keeping the **on-screen caption** (`vo_thai` / `.srt` / `.ass`) in the right column:
 
-| Term | Write in TTS Script (Audio) | Show on Screen (Caption) |
+| Term | Write in `vo_phonetic` (`edge-tts`) | Show on Screen / `vo_thai` |
 | :--- | :--- | :--- |
 | `Gundam Assemble` | กันดั้ม แอสเซมเบิล | `Gundam Assemble` |
 | `ST01` / `EX01` / `EX02` | เอสทีศูนย์หนึ่ง / อีเอ็กซ์ศูนย์หนึ่ง / อีเอ็กซ์ศูนย์สอง | `ST01` / `EX01` / `EX02` |
@@ -86,12 +158,12 @@ Write the **Thai TTS input** using the middle column so voices pronounce every t
 
 ---
 
-## 4. External Thai TTS Platforms (If You Want Even More Voices Later)
+## 5. External Thai TTS Platforms (If You Want Even More Voices Later)
 
 | Platform | Thai Voice Count | Pricing | Strengths |
 | :--- | :--- | :--- | :--- |
 | **Botnoi Voice** (`voice.botnoi.ai`) | **100+ native Thai voices** | Free trial / credit packs | Built specifically for Thailand; gamer, excited reviewer, narrator, and casual Thai slang tones. |
 | **ElevenLabs** (`elevenlabs.io`) | Dozens of Multilingual v2 / Flash v2.5 voices + cloning | Free tier (~10k chars/mo = ~10–15 Reels) | Most human-sounding emotion and natural Thai + English mixing. |
 | **Microsoft Azure Speech** | **3 native Thai** (`Niwat`, `Premwadee`, **`th-TH-AcharaNeural`**) + Multilingual | Free tier (500k chars/mo) | Adds `AcharaNeural` (female) with official API stability (no `1006` drops). |
-| **Google Cloud TTS / Gemini TTS** | `th-TH-Standard-A`, `th-TH-Neural2-C`, Gemini Chirp/Multilingual | Free monthly quota | Very clean Thai intonation and reliable API. |
+| **Google Cloud TTS / Gemini TTS** | `th-TH-Standard-A`, `th-TH-Neural2-C`, Gemini 3.8 TTS | Free monthly quota | Very clean Thai intonation, per-sentence `style` control, and `<short pause>` tags. |
 | **TikTok Native TTS** | Built-in Thai TikTok voices | Free inside TikTok app | Zero setup, familiar TikTok feel — though tied to TikTok upload workflow. |
