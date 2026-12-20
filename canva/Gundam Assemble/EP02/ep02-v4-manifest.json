@@ -150,7 +150,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 8.53,
+          "end": 8.66,
           "anim": "pop",
           "chunks": [
             "Ability 1 ",
@@ -162,8 +162,8 @@
           "text": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น"
         },
         {
-          "start": 8.53,
-          "end": 13.80,
+          "start": 8.66,
+          "end": 14.16,
           "anim": "pop",
           "chunks": [
             "Ability 2 ",
@@ -175,8 +175,8 @@
           "text": "Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง"
         },
         {
-          "start": 13.80,
-          "end": 19.64,
+          "start": 14.16,
+          "end": 19.88,
           "anim": "pop",
           "chunks": [
             "Ability 3 ",
@@ -185,11 +185,11 @@
             "ฟรี 1 ดาเมจช่องติดกัน"
           ],
           "ass_text": "Ability 3 Char Kick\\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน",
-          "text": "และAbility 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน"
+          "text": "และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน"
         },
         {
-          "start": 19.64,
-          "end": 24.23,
+          "start": 19.88,
+          "end": 24.29,
           "anim": "pop",
           "chunks": [
             "คอมโบ: อ้อมข้าง ",
@@ -201,7 +201,7 @@
           "text": "คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash"
         },
         {
-          "start": 24.23,
+          "start": 24.29,
           "end": null,
           "style": "SubClimax",
           "display_mode": "rapid_pop",
@@ -221,7 +221,7 @@
           "volume": 0.16
         }
       ],
-      "caption": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง และAbility 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!",
+      "caption": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!",
       "transition_after": "smoothleft"
     },
     {
