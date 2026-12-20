@@ -67,19 +67,19 @@ Selected Default is **Hook #1 (Underrated Sleeper)**. Pick another option before
 - **Caption:**
   > ส่งให้เพื่อนที่กำลังเปิดกล่อง ST01 แล้วมองข้าม Gundam Vidar ดูด่วน 👀
   >
-  > ใน Gundam Assemble ตัวนี้ราคาแค่ 7 VP แต่เริ่ม Timeline 1 ไวสุดในกล่อง เลือด 13 ยิง Handguns เบิ้ล TL 0 ได้ แถมมี Burst Saber 8 เต๋า + 2 สกิลคุมจุดทั้ง Alaya-Vijnana Type-E และ Hunter's Edge ผลักศัตรูหลุดจุด!
+  > ใน Gundam Assemble ตัวนี้ราคาแค่ 7 VP แต่เริ่ม Timeline 1 ไวสุดในกล่อง เลือด 13 ยิง Handguns เบิ้ล TL 0 ได้ แถมมี Burst Saber 8 เต๋า + 2 Ability คุมจุดทั้ง Alaya-Vijnana Type-E และ Hunter's Edge ผลักศัตรูหลุดจุด!
   >
-  > โพยสแตต + สกิล + 3 การ์ดแนะนำในกล่อง ST01 อยู่ในคอมเมนต์ปักหมุดครับ (เซฟเก็บไว้จัดทีมตาหน้าได้เลย)
+  > โพยสแตต + Ability + 3 การ์ดแนะนำในกล่อง ST01 อยู่ในคอมเมนต์ปักหมุดครับ (เซฟเก็บไว้จัดทีมตาหน้าได้เลย)
   > `#GundamAssemble #กันดั้มแอสเซมเบิล #ST01 #TabletopThailand`
 
 ### TikTok *(Primary Action: **Save** + In-App Search SEO)*
 - **Caption:**
-  > ตัวที่หลายคนมองข้ามใน ST01 แต่โคตรโกง! รีวิวสแตต + สกิล Gundam Vidar (7 VP · HP 13 · Start TL 1) ใน Gundam Assemble — เดินไวสุดในกล่อง ยิงเบิ้ล TL 0 ขโมยจุดระยะ 3 + ฟัน Burst Saber สูงสุด 12 เต๋า เซฟไว้จัดทีม ST01 ตาหน้าได้เลย 👇 `#GundamAssemble #ST01 #บอร์ดเกม #กันพลา`
+  > ตัวที่หลายคนมองข้ามใน ST01 แต่โคตรโกง! รีวิวสแตต + Ability Gundam Vidar (7 VP · HP 13 · Start TL 1) ใน Gundam Assemble — เดินไวสุดในกล่อง ยิงเบิ้ล TL 0 ขโมยจุดระยะ 3 + ฟัน Burst Saber สูงสุด 12 เต๋า เซฟไว้จัดทีม ST01 ตาหน้าได้เลย 👇 `#GundamAssemble #ST01 #บอร์ดเกม #กันพลา`
 
 ### YouTube Shorts *(Primary Action: **Search SEO Title + Description** + `#Shorts`)*
 - **Title (`<= 60 chars`):** `รีวิว Gundam Vidar (7 VP) ตัวไวสุดใน Gundam Assemble ST01!`
 - **Description (first 125 chars carry SEO):**
-  > สรุปสแตต อาวุธ และสกิล ST01-U06 Gundam Vidar (7 VP · 13 HP · Start TL 1) ใน Gundam Assemble: Handguns ยิงเบิ้ล TL 0, Burst Saber 8 เต๋า, Alaya-Vijnana Type-E, Hunter's Edge + การ์ด Claiming Vengeance ขโมยจุดระยะ 3 ในกล่อง ST01 ล้วน #Shorts #GundamAssemble #ST01 #TabletopGaming
+  > สรุปสแตต อาวุธ และ Ability ST01-U06 Gundam Vidar (7 VP · 13 HP · Start TL 1) ใน Gundam Assemble: Handguns ยิงเบิ้ล TL 0, Burst Saber 8 เต๋า, Alaya-Vijnana Type-E, Hunter's Edge + การ์ด Claiming Vengeance ขโมยจุดระยะ 3 ในกล่อง ST01 ล้วน #Shorts #GundamAssemble #ST01 #TabletopGaming
 
 ### Shopee Video *(Soft `ST01` Product Tag)*
 - **Caption:**

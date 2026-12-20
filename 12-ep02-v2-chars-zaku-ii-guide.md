@@ -27,8 +27,8 @@ Selected Default is **Hook #5 (Stats-Shock / Teacher Cost)**. Pick another optio
 | # | Archetype | Visual Hook (Frame 0, Solo `ST01-U04`) | Spoken Thai Verbal Hook (`0–3s`) | On-Screen Band 1 Text (`Kanit ExtraBold`) |
 | :-: | :--- | :--- | :--- | :--- |
 | **1** | **Contrarian** | Solo `ST01-U04` tucked beside `TE01` rocky cover + 2 orange Damage tokens | *"ถ้าคุณเอา Char's Zaku II ใน Gundam Assemble วิ่งชนกลางวงแล้วแตกตั้งแต่เทิร์นแรก — คุณกำลังเล่นตัว 7 VP ที่เก่งสุดในกล่อง ST01 ผิดวิธีอยู่!"* | **`หยุดเอา`**` Char's Zaku II ไปชนตรงๆ!` |
-| **2** | **Investigator** *(High Baseline)* | Close-up on `ST01-U04` + bright yellow `TO01` Energy token beside black hex base | *"คนส่วนใหญ่หยิบ Char's Zaku II ใน Gundam Assemble มาใช้แค่เตะ +1... แต่พลาดสกิลที่ลบอัปเกรดฝั่งตรงข้ามทิ้งฟรีๆ ในเทิร์นเดียว!"* | `สกิลลับของ `**`Char's Zaku II`** |
-| **3** | **Negative Constraint** *(Hormozi Pain)* | Adult fingertips pinching black hex base holding `ST01-U04` over `GM01` map | *"อย่าเพิ่งกดเปิดคอมโบ Char's Zaku II ใน Gundam Assemble ถ้ายังไม่เหลือ 1 Energy ไว้ให้สกิลนี้!"* | **`อย่าเพิ่งเล่น`**` ถ้าขาด 1 Energy!` |
+| **2** | **Investigator** *(High Baseline)* | Close-up on `ST01-U04` + bright yellow `TO01` Energy token beside black hex base | *"คนส่วนใหญ่หยิบ Char's Zaku II ใน Gundam Assemble มาใช้แค่เตะ +1... แต่พลาดสกิลที่ลบอัปเกรดฝั่งตรงข้ามทิ้งฟรีๆ ในเทิร์นเดียว!"* | `Ability ลับของ `**`Char's Zaku II`** |
+| **3** | **Negative Constraint** *(Hormozi Pain)* | Adult fingertips pinching black hex base holding `ST01-U04` over `GM01` map | *"อย่าเพิ่งกดเปิดคอมโบ Char's Zaku II ใน Gundam Assemble ถ้ายังไม่เหลือ 1 Energy ไว้ให้ Ability นี้!"* | **`อย่าเพิ่งเล่น`**` ถ้าขาด 1 Energy!` |
 | **4** | **Magician / Proof** *(Visual Lead)* | Two 20mm D10 dice beside `ST01-U04` (`65 mm`) + `ST01-T10` card silhouette | *"ดูให้ดี — หุ่น 7 VP ใน Gundam Assemble ตัวนี้ยิง 1 ทีแล้วพุ่งเตะเบิ้ลได้ 2 รอบในเทิร์นเดียว!"* | `7 VP ที่`**`เตะฟรี 2 รอบ`**`ใน 1 เทิร์น?!` |
 | **5 ✅** | **Stats-Shock / Teacher Cost** *(Default)* | Solo `ST01-U04` (`65 mm`) on `GM01` hex mat beside `TE01` rocky cover (`ep02-s01-solo-zaku.jpg`) | *"เลือดแค่ 12 บางสุดในกล่อง ST01 — แต่ทำไม Char's Zaku II ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?"* | `HP แค่ 12 ทำไมถึงเป็น `**`S-TIER?!`** |
 | **6** | **Experimenter** *(Deck Test)* | `ST01-U04` on dark `GM02` board with 3 fanned `ST01` Tactics cards behind | *"ผมลองจัดคอมโบ Char's Zaku II ด้วยการ์ดจากกล่อง ST01 ล้วน — แล้วเจอ 3 ใบที่เปลี่ยนตัวบางให้ป่วนสุดในโต๊ะ!"* | `จัดให้จบใน `**`ST01`**` ไม่ต้องเปิดเสริม!` |
@@ -50,7 +50,7 @@ Selected Default is **Hook #5 (Stats-Shock / Teacher Cost)**. Pick another optio
 | :-: | :-: | :--- | :--- | :--- | :--- |
 | **S01** | `0:00–0:04` | **Solo** `ST01-U04`<br>*♻️ `ep02-s01-solo-zaku.jpg`* | HP แค่ 12 ทำไมถึงเป็น **S-TIER?!**<br>*Gundam Assemble · ST01-U04 Char's Zaku II* | **Frame 0 Instant:** `7 VP · HP 12 · TL 2` / `บางสุดในกล่อง ST01 — แต่คนจัดทีมท็อปใส่แทบทุกบอร์ด!` | **Frame 0 Instant (`0 ms`):** `opacity: 1` immediately (no fade-in). Clean `5f` exit. |
 | **S02** | `0:04–0:13` | **Solo** `ST01-U04`<br>*♻️ `ep02-s03.mp4`* | สแตต + 2 อาวุธ: ป่วนไวแถม**ยิง 7 เต๋า!**<br>*7 VP · HP 12 · Start TL 2 สายป่วนประหยัดแต้ม* | `STATS & WEAPONS`<br>Heat Hawk (TL2 · 4 เต๋า · Fracture) / Bazooka (TL4 · Rng4 · 7 เต๋า → ฟรี Dash TL0) | Title slide-up `14 px` (`7–8f`), Pill lift `16 px` (`8f`), `60 ms` soft `Pop` SFX (`-16 dB`). |
-| **S03** | `0:13–0:24` | **Solo** `ST01-U04`<br>*♻️ `ep02-s02.mp4`* | 3 สกิลเด็ด → สูตรคอมโบ**เตะฟรี!**<br>*1. Checkmate · 2. Three-Times Faster · 3. Char Kick* | `3 ABILITIES → COMBO` · **`SubClimax #1`: `เตะฟรี!`**<br>1. Checkmate (1E แม่น+2 ลบอัปเกรด 1 ชิ้น) · 2. Three-Times Faster (Dash+1) · 3. Char Kick (+1 Dmg ช่องติดกัน) / ยิง-แดช-เตะแล้วชิ่ง! | Title slide-up (`7–8f`), `80 ms` dice/base `Whoosh` SFX (`-16 dB`) on base slide. |
+| **S03** | `0:13–0:24` | **Solo** `ST01-U04`<br>*♻️ `ep02-s02.mp4`* | 3 Ability เด็ด → สูตรคอมโบ**เตะฟรี!**<br>*1. Checkmate · 2. Three-Times Faster · 3. Char Kick* | `3 ABILITIES → COMBO` · **`SubClimax #1`: `เตะฟรี!`**<br>1. Checkmate (1E แม่น+2 ลบอัปเกรด 1 ชิ้น) · 2. Three-Times Faster (Dash+1) · 3. Char Kick (+1 Dmg ช่องติดกัน) / ยิง-แดช-เตะแล้วชิ่ง! | Title slide-up (`7–8f`), `80 ms` dice/base `Whoosh` SFX (`-16 dB`) on base slide. |
 | **S04** | `0:24–0:33` | **Solo** `ST01-U04` + Official `ST01` Cards<br>*♻️ `ep02-s04.mp4`* | 3 การ์ด ST01 ที่ทำให้**เตะเบิ้ล!**<br>*การ์ดจริงในกล่องแรก ไม่ต้องซื้อเสริม* | **Beat-Synced 1-by-1 (`ST01-T10`, `T08`, `T07`):**<br>Card spotlight `495 px` (`y: -148`), dim tuck (`-285` / `+165`, `0.42`, `±8°`) | `10f` smooth card spotlight + tuck; `80 ms` `Card Whoosh` + `Pop` SFX (`-15 dB`) per beat switch. |
 | **S05** | `0:33–0:41` | `ST01-U04` + `ST01-U06` + `ST01-U01`<br>*♻️ `ep02-s05.mp4`* | ทีม 22 VP: แซ็คเปิด **วิดาร์ปิด!**<br>*จัดครบ 3 ตัวใน ST01 (ชาร์ 7 · วิดาร์ 7 · 78 8)* | `ST01 KILL TEAM`<br>Zaku II ลบอัปเกรด+Fracture → Vidar ปิดเกม / RX-78-2 คุมจุด (+DX01 Zeong) | Title slide-up (`7–8f`), subtle `70 ms` transition `Click/Pop` (`-17 dB`). |
 | **S06** | `0:41–0:47` | **Solo** `ST01-U04`<br>*♻️ `ep02-s06.mp4`* | สรุป: **S-TIER** คุ้มสุดใน 7 VP!<br>*HP 12 ไม่ใช่จุดอ่อน ถ้าเล่นถูกจังหวะ* | **`SubClimax #2`: `S-TIER 7 VP!`**<br>เซฟไว้เปิดดูก่อนลงสนามตาหน้า! / (โพยสแตต+การ์ดอยู่ในคอมเมนต์ปักหมุด) | Title **Snappy Pop** (`0.88 → 1.04 → 1.0` over `5f`) + soft `Impact` SFX (`-15 dB`). |
@@ -69,12 +69,12 @@ Selected Default is **Hook #5 (Stats-Shock / Teacher Cost)**. Pick another optio
   >  
   > ใน Gundam Assemble เลือดแค่ 12 แต่ราคาแค่ 7 VP แถมเริ่ม Timeline 2! เล่นให้เก่งต้องเริ่มจากเก็บ 1 Energy กด Checkmate (แม่น +2 + ลบอัปเกรด) แล้วยิง Zaku Bazooka 7 เต๋าเอาฟรี Dash TL0 (เดินไกลขึ้น +1 ช่อง) พุ่งเข้าไปแถม Char Kick ฟรี +1 ดาเมจแล้วชิ่ง!  
   >  
-  > โพยสแตต อาวุธ 3 สกิล และสูตรการ์ด ST01 อยู่ในคอมเมนต์ปักหมุดครับ (เซฟเก็บไว้ใช้ก่อนลงโต๊ะตาหน้าได้เลย)  
+  > โพยสแตต อาวุธ 3 Ability และสูตรการ์ด ST01 อยู่ในคอมเมนต์ปักหมุดครับ (เซฟเก็บไว้ใช้ก่อนลงโต๊ะตาหน้าได้เลย)  
   > `#GundamAssemble #กันดั้มแอสเซมเบิล #ST01 #TabletopThailand`
 
 ### TikTok *(Primary Action: **Save** + In-App Search SEO)*
 - **Caption:**
-  > HP แค่ 12 บางสุดในกล่อง ST01 — แต่ทำไม Char's Zaku II ถึงเป็นตัว 7 VP ระดับ S-Tier?! สรุปสแตต + 2 อาวุธ + คอมโบ 3 สกิล (Checkmate ลบอัปเกรด + Bazooka 7 เต๋า + เตะฟรี 2 รอบ) เซฟเก็บไว้ดูก่อนจัดเด็ค ST01 ตาหน้าได้เลย 👇 `#GundamAssemble #ST01 #บอร์ดเกม #กันพลา`
+  > HP แค่ 12 บางสุดในกล่อง ST01 — แต่ทำไม Char's Zaku II ถึงเป็นตัว 7 VP ระดับ S-Tier?! สรุปสแตต + 2 อาวุธ + คอมโบ 3 Ability (Checkmate ลบอัปเกรด + Bazooka 7 เต๋า + เตะฟรี 2 รอบ) เซฟเก็บไว้ดูก่อนจัดเด็ค ST01 ตาหน้าได้เลย 👇 `#GundamAssemble #ST01 #บอร์ดเกม #กันพลา`
 
 ### YouTube Shorts *(Primary Action: **Search SEO Title + Description** + `#Shorts`)*
 - **Title (`<= 60 chars`):** `รีวิว Char's Zaku II (7 VP) HP 12 ทำไมติด S-Tier ST01?!`
@@ -89,9 +89,9 @@ Selected Default is **Hook #5 (Stats-Shock / Teacher Cost)**. Pick another optio
 > 📌 **โพยสแตต & คอมโบ Char's Zaku II (ST01-U04 · 7 VP · 12 HP · Start TL 2)**  
 > • **อาวุธ 1 (`Heat Hawk`):** `TL 2 | Rng 1 | Str 4` — ฟันโดนแปะ **`Fracture`** ให้เพื่อนปิดเกมง่ายขึ้น  
 > • **อาวุธ 2 (`Zaku Bazooka`):** `TL 4 | Rng 4 | Str 7` (`Crit: +2 Dmg`) — ยิงโดนได้ **ฟรี Dash TL 0**  
-> • **สกิล 1 (`Checkmate · 1 Energy`):** `Acc +2` + **ลบอัปเกรดศัตรู 1 ชิ้น** (ต้องเก็บ 1E ไว้เปิดก่อนยิง!)  
-> • **สกิล 2 (`Three-Times Faster · Ongoing`):** เวลา `Dash` เดินได้ไกลขึ้นอีก **`+1` ช่อง**  
-> • **สกิล 3 (`Char Kick · Response`):** หลัง `Dash` สร้าง **`+1` ดาเมจฟรี** ใส่ศัตรูช่องติดกัน  
+> • **Ability 1 (`Checkmate · 1 Energy`):** `Acc +2` + **ลบอัปเกรดศัตรู 1 ชิ้น** (ต้องเก็บ 1E ไว้เปิดก่อนยิง!)  
+> • **Ability 2 (`Three-Times Faster · Ongoing`):** เวลา `Dash` เดินได้ไกลขึ้นอีก **`+1` ช่อง**  
+> • **Ability 3 (`Char Kick · Response`):** หลัง `Dash` สร้าง **`+1` ดาเมจฟรี** ใส่ศัตรูช่องติดกัน  
 > • **3 การ์ดแนะนำในกล่อง ST01:** `ST01-T10 Crimson Execution` (Signature เตะเบิ้ล TL 0!), `ST01-T08 Breaking Blow`, `ST01-T07 Thrust Boosters`  
 > • **ทีม 22 VP (ST01 ล้วน):** Char's Zaku II (7) + Gundam Vidar (7) + RX-78-2 (8) *(อัปเกรด: `DX01-U09` Zeong เพิ่ม non-combat Dmg +1 → `Char Kick` แรงขึ้นเป็น **2 Dmg**!)*  
 > *(คำถาม: เพื่อนๆ เอาแซ็คชาร์ไปจับคู่กับตัวไหนใน ST01 หรือกล่องเสริมอยู่ครับ?)*

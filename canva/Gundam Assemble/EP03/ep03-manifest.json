@@ -68,13 +68,13 @@
           "anim": "pop",
           "chunks": [
             "มาดูสแตต",
-            "กับสกิลกันครับ"
+            "กับ Ability กันครับ"
           ],
-          "ass_text": "มาดูสแตตกับสกิลกันครับ",
-          "text": "มาดูสแตตกับสกิลกันครับ"
+          "ass_text": "มาดูสแตตกับ Ability กันครับ",
+          "text": "มาดูสแตตกับ Ability กันครับ"
         }
       ],
-      "caption": "เปิดกล่อง ST01 ใน Gundam Assemble หลายคนมองข้าม Gundam Vidar… แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้เก่งติด S-Tier ไวสุดในกล่อง! มาดูสแตตกับสกิลกันครับ",
+      "caption": "เปิดกล่อง ST01 ใน Gundam Assemble หลายคนมองข้าม Gundam Vidar… แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้เก่งติด S-Tier ไวสุดในกล่อง! มาดูสแตตกับ Ability กันครับ",
       "transition_after": "smoothleft"
     },
     {
@@ -323,10 +323,10 @@
           "anim": "pop",
           "chunks": [
             "RX-78-2 เดินยึดจุด",
-            "\\Nเปิดสกิล Type-E"
+            "\\Nเปิด Ability Type-E"
           ],
-          "ass_text": "RX-78-2 เดินยึดจุด\\Nเปิดสกิล Type-E",
-          "text": "RX-78-2 เดินยึดจุด เปิดสกิล Type-E"
+          "ass_text": "RX-78-2 เดินยึดจุด\\Nเปิด Ability Type-E",
+          "text": "RX-78-2 เดินยึดจุด เปิด Ability Type-E"
         },
         {
           "start": 5.15,
@@ -357,7 +357,7 @@
       "sfx": [
         { "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav", "offset": 0.0, "volume": 0.14 }
       ],
-      "caption": "จัดทีม 22 VP ใน ST01 ให้ RX-78-2 เดินยึดจุดเปิดสกิล Type-E ให้ Char's Zaku II วิ่งลบอัปเกรดแปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริม DX01 จับคู่ Guncannon สายผลักชนยิ่งป่วนครับ",
+      "caption": "จัดทีม 22 VP ใน ST01 ให้ RX-78-2 เดินยึดจุดเปิด Ability Type-E ให้ Char's Zaku II วิ่งลบอัปเกรดแปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริม DX01 จับคู่ Guncannon สายผลักชนยิ่งป่วนครับ",
       "transition_after": "fade"
     },
     {

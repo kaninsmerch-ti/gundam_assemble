@@ -17,6 +17,9 @@ EDGE_CANDIDATES = [
     Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
     Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
     Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+    Path("/usr/bin/google-chrome"),
+    Path("/usr/bin/chromium"),
+    Path("/usr/bin/chromium-browser"),
 ]
 
 
@@ -24,6 +27,9 @@ def find_browser() -> Path:
     for p in EDGE_CANDIDATES:
         if p.exists():
             return p
+    which = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("msedge")
+    if which:
+        return Path(which)
     raise FileNotFoundError("Microsoft Edge or Chrome not found.")
 
 
@@ -211,7 +217,7 @@ SCENES = [
           </div>
           <div class="list-row">
             <span class="badge-tag tag-gold">45 วิ</span>
-            <span>สรุปสกิลทีเด็ด · ข้อดี-ข้อควรระวัง · การ์ด &amp; สูตรจัดทีม ST01!</span>
+            <span>สรุป Ability ทีเด็ด · ข้อดี-ข้อควรระวัง · การ์ด &amp; สูตรจัดทีม ST01!</span>
           </div>
         """,
     },
