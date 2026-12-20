@@ -1,0 +1,189 @@
+{
+  "episode_code": "EP 04",
+  "episode_title": "ST01-U03 Gundam Barbatos Lupus Rex — ยิ่งใกล้ตาย ยิ่งตีแรง!",
+  "hero_unit_id": "ST01-U03",
+  "target_runtime": "~48s",
+  "hook_pattern": "Warning / Mistake + Hybrid Kit-First Breakdown (Pattern #4 — Rotated from EP 02 #1 & EP 03 #3)",
+  "scenes": [
+    {
+      "id": "S01",
+      "time": "0:00–0:04",
+      "beat": "Warning / Mistake SEO Hook (3-Layer)",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero" }
+      ],
+      "upper_headline": "อย่าเพิ่งเล่น Barbatos ถ้ายังไม่รู้ทริคตีตัวเอง!",
+      "upper_accent": "ทริคตีตัวเอง!",
+      "upper_sub": "Gundam Assemble · ST01-U03 Barbatos Lupus Rex",
+      "lower_tag": "10 VP · HP 17 · BERSERKER",
+      "lower_callout": "หุ่น 10 VP ที่ยิ่งใกล้ตายยิ่งตีแรง แถมเลือด 1 ไม่ยอมตาย!",
+      "vo_thai": "อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด เพราะหุ่น 10 VP ตัวนี้ยิ่งใกล้ตายยิ่งตีแรง แถมเลือดเหลือ 1 ไม่ยอมตาย!",
+      "vo_segments": [
+        {
+          "style": "firm, intrigued warning tone, moderate crisp pace",
+          "text": "อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble <short pause> ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด <long pause>"
+        },
+        {
+          "style": "excited, rising hook inflection, punchy gamer energy",
+          "text": "เพราะหุ่น 10 VP ตัวนี้ยิ่งใกล้ตายยิ่งตีแรง <short pause> แถมเลือดเหลือ 1 ไม่ยอมตาย!"
+        }
+      ],
+      "vo_phonetic": "อย่าเพิ่งหยิบบาร์บาทอสลูปัสเร็กซ์ลงสนามกันดั้มแอสเซมเบิล ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด เพราะหุ่นสิบวีพีตัวนี้ยิ่งใกล้ตายยิ่งตีแรง แถมเลือดเหลือหนึ่งไม่ยอมตาย!",
+      "props": "Solo ST01-U03 Gundam Barbatos Lupus Rex (grounded low beast crouch, ~50mm head height, upward-sweeping white-and-gold Tail Blade reaching ~79mm total height, ~60mm wide, both feet planted directly on ONE 48×42mm black hex base with NO flight peg) on GM01 hex mat beside red Damage tokens stacking toward 12+ and a 10 VP marker (no other miniatures)",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): Frame-0 instant hook (0 ms fade), low-angle macro dolly push-in showing rigid static crouched Barbatos (gold V-fin, reaching right Rex Claws, splayed left claws, diagonal Tail Blade) beside glowing red Damage tokens; ZERO joint or limb movement."
+    },
+    {
+      "id": "S02",
+      "time": "0:04–0:13",
+      "beat": "Stats & 2 Weapons Breakdown (Kit Intro First)",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero" }
+      ],
+      "upper_headline": "สแตต + 2 อาวุธ: ถึกสุดแถมดึงเข้าฟัน!",
+      "upper_accent": "ดึงเข้าฟัน!",
+      "upper_sub": "10 VP · HP 17 ถึกสุดใน ST01 · Start TL 2",
+      "lower_tag": "STATS & WEAPONS",
+      "lower_callout": "Rex Claws (TL2 · 3 เต๋า · Crit Slow) | Tail Blade (TL4 · Pull 1 + 7 เต๋า!)",
+      "vo_thai": "ดูสแตตก่อนเลย: เลือด 17 ถึกสุดในกล่อง ST01 ราคา 10 VP เริ่ม Timeline 2 อาวุธแรก Rex Claws ระยะประชิด 3 เต๋า ติดคริแปะ Slow ส่วนอาวุธสอง Tail Blade ระยะ 2 ดึงศัตรูเข้ามาก่อนทอย 7 เต๋า ติดคริบวก 1 ดาเมจ!",
+      "vo_segments": [
+        {
+          "style": "calm and informative Thai gamer tone, moderate steady pace, clear enunciation",
+          "text": "ดูสแตตก่อนเลย, เลือด 17 ถึกสุดในกล่อง ST01 <short pause> ราคา 10 VP เริ่ม Timeline 2 <long pause>"
+        },
+        {
+          "style": "clear, upbeat tactical explainer pace",
+          "text": "อาวุธแรก Rex Claws ระยะประชิด 3 เต๋า <short pause> ติดคริแปะ Slow <short pause>"
+        },
+        {
+          "style": "punchy, energetic gamer highlight",
+          "text": "ส่วนอาวุธสอง Tail Blade ระยะ 2 <short pause> ดึงศัตรูเข้ามาก่อนทอย 7 เต๋า, ติดคริบวก 1 ดาเมจ!"
+        }
+      ],
+      "vo_phonetic": "ดูสแตตก่อนเลย: เลือดสิบเจ็ดถึกสุดในกล่องเอสทีศูนย์หนึ่ง ราคาสิบวีพีเริ่มไทม์ไลน์สอง อาวุธแรกเร็กซ์คลอว์สระยะประชิดสามเต๋า ติดคริแปะสโลว์ ส่วนอาวุธสองเทลเบลดระยะสอง ดึงศัตรูเข้ามาก่อนทอยเจ็ดเต๋า ติดคริบวกหนึ่งดาเมจ!",
+      "props": "Solo ST01-U03 Gundam Barbatos Lupus Rex (grounded ~50mm crouched head / ~79mm Tail Blade on 48×42mm black hex base, NO peg) on GM01 hex mat + adult fingertips (~17mm wide) sliding rigid black hex base + glossy 20mm red/amber D10 dice tumbling beside it (no other miniatures)",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): smooth overhead tabletop follow as adult hand slides the rigid Barbatos hex base across two hex tiles like a chess piece while seven glossy 20mm D10 dice roll onto the mat; ZERO limb or tail animation."
+    },
+    {
+      "id": "S03",
+      "time": "0:13–0:25",
+      "beat": "3 Abilities Intro → Berserker Combo + Honest Caveat",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero" }
+      ],
+      "upper_headline": "3 Ability + คอมโบสายคลั่ง (กับข้อควรระวัง!)",
+      "upper_accent": "คอมโบสายคลั่ง",
+      "upper_sub": "แนะนำ 3 Ability → คอมโบเจ็บ 12 ฟัน 9 + ข่วน 5 เต๋า",
+      "lower_tag": "3 ABILITIES → COMBO",
+      "lower_callout": "แนะนำ 3 Ability → คอมโบเจ็บ 12 ฟัน 9 + ข่วนฟรี 5 เต๋า | ระวัง: 10 VP · ไม่มี Hover",
+      "vo_thai": "มาดู 3 Ability เรียงตามการ์ดเลย: หนึ่ง Annihilate จ่าย 1 Energy ถ้าฟัน Tail Blade ได้ข่วน Rex Claws ซ้ำฟรีที่ Timeline 0 สอง Alaya-Vijnana Exertion ยอมเจ็บ 3 เดินฟรี 2 ช่อง และสาม Fight to the End เจ็บ 6 บวก 1 เต๋า เจ็บ 12 บวก 2 เต๋า! พอเอามาคอมโบกันคือยอมตีตัวเองเร่งเจ็บครบ 12 แล้วพุ่งฟัน 9 เต๋า ข่วนซ้ำอีก 5 เต๋าฟรี! ข้อควรระวังคือแพงสุด 10 VP ระยะสั้น แถมไม่มี Hover ครับ",
+      "vo_segments": [
+        {
+          "style": "calm and informative Thai gamer tone, clear step-by-step ability intro",
+          "text": "มาดู 3 Ability เรียงตามการ์ดเลย <short pause> หนึ่ง, Annihilate จ่าย 1 Energy ถ้าฟัน Tail Blade ได้ข่วน Rex Claws ซ้ำฟรีที่ Timeline 0 <short pause> สอง, Alaya-Vijnana Exertion ยอมเจ็บ 3 เดินฟรี 2 ช่อง <short pause> และสาม, Fight to the End เจ็บ 6 บวก 1 เต๋า, เจ็บ 12 บวก 2 เต๋า <long pause>"
+        },
+        {
+          "style": "excited, punchy climax gamer tone",
+          "text": "พอเอามาคอมโบกัน <short pause> คือยอมตีตัวเองเร่งเจ็บครบ 12 <short pause> แล้วพุ่งฟัน 9 เต๋า, ข่วนซ้ำอีก 5 เต๋าฟรี! <long pause>"
+        },
+        {
+          "style": "firm, honest warning tone, slightly slower",
+          "text": "ข้อควรระวังคือแพงสุด 10 VP <short pause> ระยะสั้น, แถมไม่มี Hover ครับ"
+        }
+      ],
+      "vo_phonetic": "มาดูสามอะบิลิตี้เรียงตามการ์ดเลย: หนึ่ง แอนไนฮิเลต จ่ายหนึ่งเอ็นเนอร์จี้ ถ้าฟันเทลเบลดได้ข่วนเร็กซ์คลอว์สซ้ำฟรีที่ไทม์ไลน์ศูนย์ สอง อาลายาวิจญานะเอกซ์เซอร์ชัน ยอมเจ็บสามเดินฟรีสองช่อง และสาม ไฟต์ทูดิเอนด์ เจ็บหกบวกหนึ่งเต๋า เจ็บสิบสองบวกสองเต๋า! พอเอามาคอมโบกันคือยอมตีตัวเองเร่งเจ็บครบสิบสอง แล้วพุ่งฟันเก้าเต๋า ข่วนซ้ำอีกห้าเต๋าฟรี! ข้อควรระวังคือแพงสุดสิบวีพี ระยะสั้น แถมไม่มีโฮเวอร์ครับ",
+      "props": "Solo ST01-U03 Gundam Barbatos Lupus Rex (grounded ~50mm head / ~79mm Tail Blade on 48×42mm hex base) macro beside TE01 rocky terrain (35–40mm tier), yellow TO01 Energy token, and stacked red Damage tokens on GM01 mat (no other miniatures)",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): slow 15-degree macro arc around static rigid Barbatos and TE01 rock cover with subtle rack focus from red Damage tokens + Energy token to Barbatos's gold Rex Claws and Tail Blade."
+    },
+    {
+      "id": "S04",
+      "time": "0:25–0:34",
+      "beat": "Must-Have ST01 Tactics Cards (1-HP Immortality + 12-Dice Tail)",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero" }
+      ],
+      "upper_headline": "3 การ์ด ST01 เลือด 1 ไม่ตาย + ฟัน 12 เต๋า!",
+      "upper_accent": "เลือด 1 ไม่ตาย!",
+      "upper_sub": "การ์ดจริงในกล่องแรก เล่นคอมโบได้ทันที",
+      "lower_tag": "ST01 CARD COMBO",
+      "lower_callout": "T03 Iron-Blooded Tenacity (เหลือ HP 1 สวนฟรี!) · T16 Limiter Release (+3 เต๋า) · T09 Quick Block",
+      "vo_thai": "การ์ดคู่ใจใน ST01 ต้องติด 3 ใบนี้: ใบแรก Iron-Blooded Tenacity ถ้ากำลังจะตาย ล็อกเลือดเหลือ 1 เดิน 2 ช่องแล้วสวน Rex Claws ฟรีที่ Timeline 0! เสริมด้วย Limiter Release บวก 3 เต๋า ดันหางฟาดไป 12 เต๋า กับ Quick Block ลดดาเมจ 3 กันโดนปิดเกมก่อนตั้งตัว!",
+      "vo_segments": [
+        {
+          "style": "confident, enthusiastic deck-builder tone",
+          "text": "การ์ดคู่ใจใน ST01 ต้องติด 3 ใบนี้ <short pause>"
+        },
+        {
+          "style": "bold climax emphasis, excited anime-lore punch",
+          "text": "ใบแรก Iron-Blooded Tenacity <short pause> ถ้ากำลังจะตาย, ล็อกเลือดเหลือ 1 เดิน 2 ช่อง แล้วสวน Rex Claws ฟรีที่ Timeline 0! <long pause>"
+        },
+        {
+          "style": "snappy, informative combo breakdown",
+          "text": "เสริมด้วย Limiter Release บวก 3 เต๋า ดันหางฟาดไป 12 เต๋า <short pause> กับ Quick Block ลดดาเมจ 3 กันโดนปิดเกมก่อนตั้งตัว!"
+        }
+      ],
+      "vo_phonetic": "การ์ดคู่ใจในเอสทีศูนย์หนึ่งต้องติดสามใบนี้: ใบแรกไอรอนบลัดเด็ดเทนาซิตี้ ถ้ากำลังจะตาย ล็อกเลือดเหลือหนึ่งเดินสองช่องแล้วสวนเร็กซ์คลอว์สฟรีที่ไทม์ไลน์ศูนย์! เสริมด้วยลิมิเตอร์รีลีส บวกสามเต๋า ดันหางฟาดไปสิบสองเต๋า กับควิกบล็อก ลดดาเมจสามกันโดนปิดเกมก่อนตั้งตัว!",
+      "props": "Blurred & dimmed GM02 tabletop backdrop behind Solo ST01-U03 Gundam Barbatos Lupus Rex (~50mm head / ~79mm Tail Blade, 48×42mm black hex base) + 1-by-1 large official Bandai Tactics Card spotlight overlays (ST01-T03 Iron-Blooded Tenacity, ST01-T16 Limiter Release, ST01-T09 Quick Block, 495px height) + beat-synced Band 3 captions",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): softly blurred slow top-down push-in backdrop behind static rigid Solo ST01-U03; crisp 1-by-1 card spotlight tuck animation (10f ease-out) paired with 80ms card-whoosh Micro-SFX."
+    },
+    {
+      "id": "S05",
+      "time": "0:34–0:42",
+      "beat": "The 24 VP Box-Only IBO + S-Tier Rush Team (ST01 + DX01 Upgrade)",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero", "keywords": ["บาร์บาทอส", "barbatos"] },
+        { "unit_id": "ST01-U06", "role": "teammate", "keywords": ["วิดาร์", "vidar"] },
+        { "unit_id": "ST01-U04", "role": "teammate", "keywords": ["แซ็คชาร์", "ชาร์", "zaku"] }
+      ],
+      "upper_headline": "ทีม 24 VP: คู่หู IBO + แซ็คชาร์!",
+      "upper_accent": "คู่หู IBO",
+      "upper_sub": "จัดจบใน ST01 (บาร์บาทอส 10 · วิดาร์ 7 · ชาร์ 7)",
+      "lower_tag": "ST01 BERSERKER SQUAD",
+      "lower_callout": "Vidar ยึดจุด TL 1 → Char แปะ Fracture → Barbatos ดึงปิดเกม (+DX01 Guncannon)",
+      "vo_thai": "จัดทีม 24 VP ใน ST01 จับคู่หูภาค Iron Blood Orphan: ให้ Gundam Vidar เปิดเกมยึดจุดที่ Timeline 1 ให้ Char's Zaku II ลบอัปเกรดแปะ Fracture แล้วส่ง Barbatos พุ่งดึงปิดเกม! ถ้ามีกล่องเสริม DX01 ลองคู่ Guncannon ดึงศัตรูติดช่องโดนยิงสวนฟรีอีก 2 ดาเมจครับ",
+      "vo_segments": [
+        {
+          "style": "clear, enthusiastic team-builder tone",
+          "text": "จัดทีม 24 VP ใน ST01 จับคู่หูภาค Iron Blood Orphan <short pause> ให้ Gundam Vidar เปิดเกมยึดจุดที่ Timeline 1 <short pause> ให้ Char's Zaku II ลบอัปเกรดแปะ Fracture <short pause> แล้วส่ง Barbatos พุ่งดึงปิดเกม! <long pause>"
+        },
+        {
+          "style": "friendly insider tip tone, moderate pace",
+          "text": "ถ้ามีกล่องเสริม DX01 <short pause> ลองคู่ Guncannon ดึงศัตรูติดช่อง โดนยิงสวนฟรีอีก 2 ดาเมจครับ"
+        }
+      ],
+      "vo_phonetic": "จัดทีมยี่สิบสี่วีพีในเอสทีศูนย์หนึ่งจับคู่หูภาคไอรอนบลัดออร์แฟน: ให้กันดั้มวิดาร์เปิดเกมยึดจุดที่ไทม์ไลน์หนึ่ง ให้แซ็คชาร์ลบอัปเกรดแปะแฟร็กเจอร์ แล้วส่งบาร์บาทอสพุ่งดึงปิดเกม! ถ้ามีกล่องเสริมดีเอ็กซ์ศูนย์หนึ่ง ลองคู่กันแคนนอนดึงศัตรูติดช่องโดนยิงสวนฟรีอีกสองดาเมจครับ",
+      "props": "Exact 3-unit ST01 triangle on dark GM02 hex mat: ST01-U03 Gundam Barbatos Lupus Rex (crouched ~50mm head / ~79mm Tail Blade grounded, front-center), ST01-U06 Gundam Vidar (~93mm tall on vertical flight peg, back-left — tallest of the 3), and ST01-U04 Char's Zaku II (~65mm on flight peg, back-right — shortest of the 3), all on identical 48×42mm black hex bases + TE01 terrain + two 20mm D10 dice (NO DX01 Guncannon miniature on board)",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): steady straight-in center push-in with shallow rack focus from foreground 20mm D10 dice onto the 3 rigid static miniatures at accurate relative heights (Char 65mm < Barbatos tail 79mm < Vidar peg 93mm)."
+    },
+    {
+      "id": "S06",
+      "time": "0:42–0:48",
+      "beat": "Honest A-TIER Verdict Stamp + Single Save CTA",
+      "cast": [
+        { "unit_id": "ST01-U03", "role": "hero" }
+      ],
+      "upper_headline": "สรุป: A-TIER สายแลกเลือดที่มันส์สุด!",
+      "upper_accent": "A-TIER",
+      "upper_sub": "ถึก 17 HP · ดึงฟันสะใจ · เลือด 1 พลิกเกม",
+      "lower_tag": "SAVE FOR GAME NIGHT",
+      "lower_callout": "เซฟไว้จัดทีม ST01 ตาหน้า! (โพยสแตต + การ์ดเต็มอยู่ในคอมเมนต์ปักหมุด)",
+      "vo_thai": "สรุปเลย: Gundam Barbatos Lupus Rex ให้ระดับ A-Tier สายแลกเลือดที่เล่นมันส์สุดในกล่อง ST01 — ถึก ดึงศัตรูได้ แถมเลือดเหลือ 1 พลิกเกม! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!",
+      "vo_segments": [
+        {
+          "style": "bold, decisive verdict punch, excited tone",
+          "text": "สรุปเลย, Gundam Barbatos Lupus Rex ให้ระดับ A-Tier <short pause> สายแลกเลือดที่เล่นมันส์สุดในกล่อง ST01 <short pause>"
+        },
+        {
+          "style": "punchy rhythm summarizing 3 strengths",
+          "text": "ถึก, ดึงศัตรูได้, แถมเลือดเหลือ 1 พลิกเกม! <long pause>"
+        },
+        {
+          "style": "warm, casual, friendly closing tone, unhurried",
+          "text": "เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!"
+        }
+      ],
+      "vo_phonetic": "สรุปเลย: กันดั้มบาร์บาทอสลูปัสเร็กซ์ให้ระดับเอเทียร์ สายแลกเลือดที่เล่นมันส์สุดในกล่องเอสทีศูนย์หนึ่ง — ถึก ดึงศัตรูได้ แถมเลือดเหลือหนึ่งพลิกเกม! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีมเอสทีศูนย์หนึ่งตาหน้าได้เลยครับ!",
+      "props": "Solo ST01-U03 Gundam Barbatos Lupus Rex (grounded ~50mm crouched head / ~79mm Tail Blade tip, 48×42mm black hex base, NO peg) dead-center hero portrait on dark matte hex mat with Tekkadan crimson-red and warm gold bokeh rim light (no other miniatures)",
+      "camera_plan": "Fresh Google Flow (Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): slow smooth macro push-in onto rigid static solo Barbatos Lupus Rex; Snappy Pop/Scale (5f) on A-TIER headline + soft Impact Micro-SFX (-15 dB)."
+    }
+  ]
+}

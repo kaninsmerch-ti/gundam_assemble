@@ -34,7 +34,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 3.02,
+          "end": 3.72,
           "anim": "frame0",
           "chunks": [
             "เลือดแค่ 12",
@@ -45,20 +45,20 @@
           "text": "เลือดแค่ 12, บางสุดในกล่อง ST01"
         },
         {
-          "start": 3.02,
-          "end": 5.82,
+          "start": 3.72,
+          "end": 6.12,
           "anim": "pop",
           "chunks": [
             "แต่ทำไม ",
-            "Char's Zaku II",
+            "Char's Zaku",
             "\\Nใน ",
             "Gundam Assemble"
           ],
-          "ass_text": "แต่ทำไม Char's Zaku II\\Nใน Gundam Assemble",
-          "text": "แต่ทำไม Char's Zaku II ใน Gundam Assemble"
+          "ass_text": "แต่ทำไม Char's Zaku\\Nใน Gundam Assemble",
+          "text": "แต่ทำไม Char's Zaku ใน Gundam Assemble"
         },
         {
-          "start": 5.82,
+          "start": 6.12,
           "end": null,
           "anim": "pop",
           "chunks": [
@@ -70,7 +70,7 @@
           "text": "ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?"
         }
       ],
-      "caption": "เลือดแค่ 12, บางสุดในกล่อง ST01 แต่ทำไม Char's Zaku II ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?",
+      "caption": "เลือดแค่ 12 บางสุดในกล่อง ST01 — แต่ทำไม Char's Zaku ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?",
       "transition_after": "smoothleft"
     },
     {
@@ -82,45 +82,45 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 6.00,
+          "end": 7.27,
           "anim": "slide_up",
           "chunks": [
-            "สแตตหลัก: ",
-            "เลือด 12",
-            "\\Nราคา 7 VP · ",
-            "เริ่ม Timeline 2"
+            "สแตทไวๆ: ",
+            "เลือด 12 · 7 VP",
+            "\\Nเริ่ม ",
+            "Timeline 2 เดินไว!"
           ],
-          "ass_text": "สแตตหลัก: เลือด 12\\Nราคา 7 VP · เริ่ม Timeline 2",
-          "text": "ดูสแตตหลักก่อนครับ เลือด 12, ราคา 7 VP, เริ่ม Timeline 2"
+          "ass_text": "สแตทไวๆ: เลือด 12 · 7 VP\\Nเริ่ม Timeline 2 เดินไว!",
+          "text": "ดูสแตทไวๆ ก่อนเลย เลือด 12, ราคาแค่ 7 VP, เริ่ม Timeline 2 เดินไวกลางกระดาน"
         },
         {
-          "start": 6.00,
-          "end": 9.13,
+          "start": 7.27,
+          "end": 11.58,
           "anim": "pop",
           "chunks": [
             "อาวุธแรก ",
             "Heat Hawk",
             "\\Nฟัน 4 เต๋า ",
-            "แปะ Fracture"
+            "แปะ Fracture ได้"
           ],
-          "ass_text": "อาวุธแรก Heat Hawk\\Nฟัน 4 เต๋า แปะ Fracture",
-          "text": "อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture"
+          "ass_text": "อาวุธแรก Heat Hawk\\Nฟัน 4 เต๋า แปะ Fracture ได้",
+          "text": "อาวุธแรก Heat Hawk ฟัน 4 เต๋า แปะ Fracture ได้"
         },
         {
-          "start": 9.13,
-          "end": 13.82,
+          "start": 11.58,
+          "end": 18.57,
           "anim": "pop",
           "chunks": [
             "อาวุธหลัก ",
             "Zaku Bazooka",
-            "\\Nระยะ 4 ยิง 7 เต๋า ",
+            "\\Nไกล 4 ช่อง 7 เต๋า ",
             "คริ +2"
           ],
-          "ass_text": "อาวุธหลัก Zaku Bazooka\\Nระยะ 4 ยิง 7 เต๋า คริ +2",
-          "text": "อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2"
+          "ass_text": "อาวุธหลัก Zaku Bazooka\\Nไกล 4 ช่อง 7 เต๋า คริ +2",
+          "text": "ส่วนอาวุธหลัก Zaku Bazooka ยิงไกล 4 ช่อง 7 เต๋า, ติดคริแรงขึ้น บวก 2"
         },
         {
-          "start": 13.82,
+          "start": 18.57,
           "end": null,
           "anim": "pop",
           "chunks": [
@@ -138,7 +138,7 @@
           "volume": 0.16
         }
       ],
-      "caption": "ดูสแตตหลักก่อนครับ เลือด 12, ราคา 7 VP, เริ่ม Timeline 2 อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2 แถมยิงเข้า ได้แดชฟรีที่ Timeline 0!",
+      "caption": "ดูสแตทไวๆ ก่อนเลย: เลือด 12 ราคาแค่ 7 VP เริ่ม Timeline 2 เดินไวกลางกระดาน อาวุธแรก Heat Hawk ฟัน 4 เต๋าแปะ Fracture ได้ ส่วนอาวุธหลัก Zaku Bazooka ยิงไกล 4 ช่อง 7 เต๋า ติดคริแรงขึ้น +2 แถมยิงเข้าได้แดชฟรีที่ Timeline 0!",
       "transition_after": "smoothleft"
     },
     {
@@ -150,68 +150,68 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 8.66,
+          "end": 7.66,
           "anim": "pop",
           "chunks": [
             "Ability 1 ",
             "Checkmate (1E)",
             "\\Nแม่น +2 ",
-            "ลบอัปเกรด 1 ชิ้น"
+            "แถมลบอัปเกรด"
           ],
-          "ass_text": "Ability 1 Checkmate (1E)\\Nแม่น +2 ลบอัปเกรด 1 ชิ้น",
-          "text": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น"
+          "ass_text": "Ability 1 Checkmate (1E)\\Nแม่น +2 แถมลบอัปเกรด",
+          "text": "มาดูความสามารถก่อนเข้าคอมโบครับ อันแรก Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรด"
         },
         {
-          "start": 8.66,
-          "end": 14.16,
+          "start": 7.66,
+          "end": 12.07,
           "anim": "pop",
           "chunks": [
             "Ability 2 ",
-            "Three-Times Faster",
-            "\\Nเวลา Dash ",
-            "ไกลขึ้น +1 ช่อง"
+            "เร็วกว่า 3 เท่า",
+            "\\NDash ไกลขึ้น ",
+            "+1 ช่อง"
           ],
-          "ass_text": "Ability 2 Three-Times Faster\\Nเวลา Dash ไกลขึ้น +1 ช่อง",
-          "text": "Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง"
+          "ass_text": "Ability 2 เร็วกว่า 3 เท่า\\NDash ไกลขึ้น +1 ช่อง",
+          "text": "อันสอง เร็วกว่า 3 เท่า, Dash ไกลขึ้น บวก 1 ช่อง"
         },
         {
-          "start": 14.16,
-          "end": 19.88,
+          "start": 12.07,
+          "end": 15.91,
           "anim": "pop",
           "chunks": [
             "Ability 3 ",
             "Char Kick",
             "\\Nหลัง Dash ",
-            "ฟรี 1 ดาเมจช่องติดกัน"
+            "ฟรี 1 ดาเมจ!"
           ],
-          "ass_text": "Ability 3 Char Kick\\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน",
-          "text": "และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน"
+          "ass_text": "Ability 3 Char Kick\\Nหลัง Dash ฟรี 1 ดาเมจ!",
+          "text": "และ Char Kick, หลัง Dash แถมฟรี 1 ดาเมจ!"
         },
         {
-          "start": 19.88,
-          "end": 24.29,
+          "start": 15.91,
+          "end": 20.67,
           "anim": "pop",
           "chunks": [
-            "คอมโบ: อ้อมข้าง ",
-            "กด Checkmate",
+            "เล่นจริงอ้อมข้าง: ",
+            "Checkmate",
             "\\Nยิง Bazooka ",
             "เอาฟรี Dash"
           ],
-          "ass_text": "คอมโบ: อ้อมข้าง กด Checkmate\\Nยิง Bazooka เอาฟรี Dash",
-          "text": "คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash"
+          "ass_text": "เล่นจริงอ้อมข้าง: Checkmate\\Nยิง Bazooka เอาฟรี Dash",
+          "text": "พอเล่นจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash"
         },
         {
-          "start": 24.29,
+          "start": 20.67,
           "end": null,
           "style": "SubClimax",
           "display_mode": "rapid_pop",
           "anim": "climax",
           "chunks": [
-            "{\\c&H0041B8F5&}พุ่งเตะชิ่งหนีเลย!{\\c&H00FFFFFF&}",
+            "{\\c&H0041B8F5&}พุ่งเตะแล้วชิ่ง!{\\c&H00FFFFFF&}",
             "\\Nห้ามเอาไปชนตรงๆ!"
           ],
-          "ass_text": "{\\c&H0041B8F5&}พุ่งเตะชิ่งหนีเลย!{\\c&H00FFFFFF&}\\Nห้ามเอาไปชนตรงๆ!",
-          "text": "แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!"
+          "ass_text": "{\\c&H0041B8F5&}พุ่งเตะแล้วชิ่ง!{\\c&H00FFFFFF&}\\Nห้ามเอาไปชนตรงๆ!",
+          "text": "พุ่งเตะแล้วชิ่ง! ห้ามเอาไปชนตรงๆ นะครับ!"
         }
       ],
       "sfx": [
@@ -221,7 +221,7 @@
           "volume": 0.16
         }
       ],
-      "caption": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!",
+      "caption": "มาดูความสามารถก่อนเข้าคอมโบครับ: อันแรก Checkmate จ่าย 1 Energy แม่น +2 แถมลบอัปเกรด, อันสอง เร็วกว่า 3 เท่า Dash ไกลขึ้น +1 ช่อง, และ Char Kick หลัง Dash แถมฟรี 1 ดาเมจ! พอเล่นจริงให้อ้อมข้าง: กด Checkmate → ยิง Bazooka เอาฟรี Dash → พุ่งเตะแล้วชิ่ง ห้ามเอาไปชนตรงๆ นะครับ!",
       "transition_after": "smoothleft"
     },
     {
@@ -234,36 +234,36 @@
         {
           "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-a.png",
           "start": 0.0,
-          "end": 7.00
+          "end": 9.18
         },
         {
           "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-b.png",
-          "start": 7.00,
-          "end": 10.18
+          "start": 9.18,
+          "end": 12.48
         },
         {
           "path": "canva/Gundam Assemble/EP02/overlays_v4_top/ep02-v4-top-s04-c.png",
-          "start": 10.18,
+          "start": 12.48,
           "end": null
         }
       ],
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 2.38,
+          "end": 3.73,
           "display_mode": "soft_typewriter",
           "style": "SubLine",
           "anim": "blur_snap",
           "chunks": [
-            "การ์ดคู่ใจในกล่องแรก",
-            "\\Nหยิบ 3 ใบนี้เลยครับ!"
+            "อยากป่วนหนักในกล่องแรก",
+            "\\Nหยิบ 3 ใบนี้เลย!"
           ],
-          "ass_text": "การ์ดคู่ใจในกล่องแรก\\Nหยิบ 3 ใบนี้เลยครับ!",
-          "text": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ"
+          "ass_text": "อยากป่วนหนักในกล่องแรก\\Nหยิบ 3 ใบนี้เลย!",
+          "text": "อยากป่วนหนักขึ้นในกล่องแรก, หยิบ 3 ใบนี้เลย"
         },
         {
-          "start": 2.38,
-          "end": 5.15,
+          "start": 3.73,
+          "end": 7.31,
           "display_mode": "soft_typewriter",
           "style": "SubLine",
           "anim": "pop",
@@ -274,11 +274,11 @@
             "Fracture ที่ TL 0"
           ],
           "ass_text": "Crimson Execution: ฟรี Dash\\Nฟันแปะ Fracture ที่ TL 0",
-          "text": "Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0"
+          "text": "Crimson Execution ให้แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0"
         },
         {
-          "start": 5.15,
-          "end": 7.00,
+          "start": 7.31,
+          "end": 9.18,
           "display_mode": "soft_typewriter",
           "style": "SubLine",
           "anim": "pop",
@@ -290,8 +290,8 @@
           "text": "เตะชาร์คิกเบิ้ลได้อีกรอบ!"
         },
         {
-          "start": 7.00,
-          "end": 10.18,
+          "start": 9.18,
+          "end": 12.48,
           "display_mode": "soft_typewriter",
           "style": "SubLine",
           "anim": "pop",
@@ -302,10 +302,10 @@
             "ลบอัปเกรด"
           ],
           "ass_text": "เสริมด้วย Breaking Blow\\Nบวก 2 เต๋าลบอัปเกรด",
-          "text": "เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด"
+          "text": "เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด"
         },
         {
-          "start": 10.18,
+          "start": 12.48,
           "end": null,
           "display_mode": "soft_typewriter",
           "style": "SubLine",
@@ -326,16 +326,16 @@
         },
         {
           "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
-          "offset": 7.00,
+          "offset": 9.18,
           "volume": 0.18
         },
         {
           "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
-          "offset": 10.18,
+          "offset": 12.48,
           "volume": 0.18
         }
       ],
-      "caption": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
+      "caption": "อยากป่วนหนักขึ้นในกล่องแรก หยิบ 3 ใบนี้เลย: Crimson Execution ให้แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
       "transition_after": "smoothleft"
     },
     {
@@ -347,7 +347,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 2.81,
+          "end": 3.65,
           "anim": "pop",
           "chunks": [
             "จัดทีม 22 VP",
@@ -357,21 +357,20 @@
           "text": "จัดทีม 22 VP จบใน ST01"
         },
         {
-          "start": 2.81,
-          "end": 6.22,
+          "start": 3.65,
+          "end": 7.27,
           "anim": "pop",
           "chunks": [
-            "Char's Zaku II ",
-            "ลบอัปเกรด",
+            "Zaku วิ่งลบอัปเกรด",
             "\\Nแปะ Fracture ",
             "เปิดทาง"
           ],
-          "ass_text": "Char's Zaku II ลบอัปเกรด\\Nแปะ Fracture เปิดทาง",
-          "text": "ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง"
+          "ass_text": "Zaku วิ่งลบอัปเกรด\\Nแปะ Fracture เปิดทาง",
+          "text": "ให้ Zaku วิ่งลบอัปเกรดแล้วแปะ Fracture เปิดทาง"
         },
         {
-          "start": 6.22,
-          "end": 10.57,
+          "start": 7.27,
+          "end": 13.30,
           "anim": "pop",
           "chunks": [
             "ให้ Gundam Vidar ",
@@ -380,10 +379,10 @@
             "ยืนคุมจุด"
           ],
           "ass_text": "ให้ Gundam Vidar ฟันปิดเกม\\Nและ RX-78-2 ยืนคุมจุด",
-          "text": "ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุดครับ"
+          "text": "ให้ Gundam Vidar พุ่งเข้ามาฟันปิดเกม และให้ RX-78-2 ยืนคุมจุดครับ"
         },
         {
-          "start": 10.57,
+          "start": 13.30,
           "end": null,
           "anim": "pop",
           "chunks": [
@@ -403,7 +402,7 @@
           "volume": 0.14
         }
       ],
-      "caption": "จัดทีม 22 VP จบใน ST01 ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01, จับคู่ Zeong ยิ่งโหด! ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!",
+      "caption": "จัดทีม 22 VP จบใน ST01: ให้ Zaku วิ่งลบอัปเกรดแล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar พุ่งเข้ามาฟันปิดเกม และให้ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01 จับคู่ Zeong ยิ่งโหด — ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!",
       "transition_after": "fade"
     },
     {
@@ -415,7 +414,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 5.69,
+          "end": 6.76,
           "style": "SubLine",
           "display_mode": "soft_typewriter",
           "anim": "blur_snap",
@@ -426,11 +425,11 @@
             "ยิง-เตะชิ่งได้"
           ],
           "ass_text": "สรุป: HP 12 ไม่ใช่จุดอ่อน\\Nลบอัปเกรด ยิง-เตะชิ่งได้",
-          "text": "สรุปเลยครับ HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้"
+          "text": "สรุปคำตอบเลย HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้"
         },
         {
-          "start": 5.69,
-          "end": 9.68,
+          "start": 6.76,
+          "end": 10.90,
           "style": "SubClimax",
           "display_mode": "rapid_pop",
           "anim": "climax",
@@ -442,7 +441,7 @@
           "text": "Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP!"
         },
         {
-          "start": 9.68,
+          "start": 10.90,
           "end": null,
           "style": "SubLine",
           "display_mode": "soft_typewriter",
@@ -464,7 +463,7 @@
           "volume": 0.18
         }
       ],
-      "caption": "สรุปเลยครับ HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!",
+      "caption": "สรุปคำตอบเลย: HP 12 ไม่ใช่จุดอ่อน ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!",
       "transition_after": "fade"
     }
   ]

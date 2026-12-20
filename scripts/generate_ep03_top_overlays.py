@@ -154,7 +154,7 @@ SCENES: list[dict[str, object]] = [
     {
         "filename": "ep03-top-s03.png",
         "title": '2 Ability ที่<span class="hl-gold">ทำให้โกง</span><br>(กับข้อควรระวัง!)',
-        "sub": "Type-E เดินฟรี+1 · Hunter's Edge ผลัก 2 ช่อง",
+        "sub": "1. Hunter's Edge ผลัก 2 ช่อง · 2. Type-E เดินฟรี+1",
     },
     {
         "filename": "ep03-top-s04-a.png",

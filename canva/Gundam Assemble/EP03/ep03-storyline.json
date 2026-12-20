@@ -17,8 +17,18 @@
       "upper_sub": "Gundam Assemble · ST01-U06 Gundam Vidar",
       "lower_tag": "SLEEPER S-TIER",
       "lower_callout": "7 VP · HP 13 · Start TL 1 เก่งติด S-Tier ไวสุดในกล่อง!",
-      "vo_thai": "เปิดกล่อง ST01 ใน Gundam Assemble หลายคนมองข้าม Gundam Vidar… แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้เก่งติด S-Tier ไวสุดในกล่อง! มาดูสแตตกับ Ability กันครับ",
-      "vo_phonetic": "เปิดกล่องเอสทีศูนย์หนึ่งในกันดั้มแอสเซมเบิล หลายคนมองข้ามกันดั้มวิดาร์… แต่รู้ไหมว่าหุ่นเจ็ดวีพีตัวนี้เก่งติดเอสเทียร์ไวสุดในกล่อง! มาดูสแตตกับอะบิลิตี้กันครับ",
+      "vo_thai": "เปิดกล่อง ST01 ใน Gundam Assemble, หลายคนมองข้าม Gundam Vidar แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้ เก่งติด S-Tier ไวสุดในกล่อง!",
+      "vo_segments": [
+        {
+          "style": "calm, slightly surprised Thai gamer tone, moderate steady pace",
+          "text": "เปิดกล่อง ST01 ใน Gundam Assemble, หลายคนมองข้าม Gundam Vidar <short pause>"
+        },
+        {
+          "style": "curious and intrigued, rising inflection, engaging hook",
+          "text": "แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้ <short pause> เก่งติด S-Tier ไวสุดในกล่อง!"
+        }
+      ],
+      "vo_phonetic": "เปิดกล่องเอสทีศูนย์หนึ่งในกันดั้มแอสเซมเบิล หลายคนมองข้ามกันดั้มวิดาร์… แต่รู้ไหมว่าหุ่นเจ็ดวีพีตัวนี้เก่งติดเอสเทียร์ไวสุดในกล่อง!",
       "props": "Solo ST01-U06 Gundam Vidar (~50mm MS body on stock short-medium ~24mm vertical black flight peg, ~88–93mm tip-to-base, 48×42mm black hex base) on GM01 hex mat beside TL 1 Timeline marker and an Objective token (no other miniatures)",
       "camera_plan": "Fresh Google Flow (Video -> Frames, Omni 1.2 Flash 720p): Frame-0 instant hook (0 ms fade), low-angle macro dolly push-in showing rigid static Vidar (raised right Handgun, left leg Hunter's Edge blade kicked high-right, thin Burst Saber angled down-right, stock peg) beside TL 1 marker."
     },
@@ -34,25 +44,49 @@
       "upper_sub": "7 VP · HP 13 · Start TL 1 ไวสุดใน ST01",
       "lower_tag": "STATS & WEAPONS",
       "lower_callout": "Handguns (TL3 · 3 เต๋า → ยิงเบิ้ลฟรี TL0) | Burst Saber (TL4 · 8 เต๋า · Crit+2)",
-      "vo_thai": "เริ่มที่สแตตก่อนเลย: เลือด 13 ราคาแค่ 7 VP แต่เริ่มที่ Timeline 1 เดินเปิดก่อนใครในกล่อง! อาวุธแรก Handguns ระยะ 2 ทอย 3 เต๋า ถ้ายิงเข้าได้ยิงซ้ำฟรีที่ Timeline 0 ส่วนอาวุธสอง Burst Saber ฟันประชิด 8 เต๋า ติดคริบวกอีก 2 ดาเมจ!",
-      "vo_phonetic": "เริ่มที่สแตตก่อนเลย: เลือดสิบสาม ราคาแค่เจ็ดวีพี แต่เริ่มที่ไทม์ไลน์หนึ่ง เดินเปิดก่อนใครในกล่อง! อาวุธแรกแฮนด์กันส์ระยะสอง ทอยสามเต๋า ถ้ายิงเข้าได้ยิงซ้ำฟรีที่ไทม์ไลน์ศูนย์ ส่วนอาวุธสองเบิร์สต์เซเบอร์ฟันประชิดแปดเต๋า ติดคริบวกอีกสองดาเมจ!",
+      "vo_thai": "สแตตหลักครับ เลือด 13, แค่ 7 VP, เริ่ม Timeline 1 ไวสุดในกล่อง อาวุธแรก Handguns ระยะ 2 ทอย 3 เต๋า ยิงเข้ายิงซ้ำฟรีที่ Timeline 0 อาวุธสอง Burst Saber ฟันประชิด 8 เต๋า ติดคริ บวก 2 ดาเมจ!",
+      "vo_segments": [
+        {
+          "style": "clear, crisp, lively informative pace, clear enunciation",
+          "text": "สแตตหลักครับ, เลือด 13, แค่ 7 VP, เริ่ม Timeline 1 ไวสุดในกล่อง <short pause> อาวุธแรก Handguns ระยะ 2, ทอย 3 เต๋า, ยิงเข้ายิงซ้ำฟรีที่ Timeline 0 <short pause>"
+        },
+        {
+          "style": "excited, punchy, energetic emphasis",
+          "text": "อาวุธสอง Burst Saber, ฟันประชิด 8 เต๋า, ติดคริ บวก 2 ดาเมจ!"
+        }
+      ],
+      "vo_phonetic": "สแตตหลักครับ เลือดสิบสาม แค่เจ็ดวีพี เริ่มไทม์ไลน์หนึ่งไวสุดในกล่อง อาวุธแรกแฮนด์กันส์ระยะสอง ทอยสามเต๋า ยิงเข้ายิงซ้ำฟรีที่ไทม์ไลน์ศูนย์ อาวุธสองเบิร์สต์เซเบอร์ฟันประชิดแปดเต๋า ติดคริบวกสองดาเมจ!",
       "props": "Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm vertical peg, 48×42mm black hex base) on GM01 hex board + adult fingertips (~17mm wide) sliding rigid black hex base + glossy 20mm black D10 dice rolling beside it (no other miniatures)",
       "camera_plan": "Fresh Google Flow (Video -> Frames, Omni 1.2 Flash 720p): overhead tabletop follow as hand slides rigid Vidar piece by its black hex base like a chess piece while glossy 20mm black D10 dice tumble onto mat; zero limb/joint movement."
     },
     {
       "id": "S03",
       "time": "0:13–0:23",
-      "beat": "2 Abilities + Why It's OP + Honest Caveat",
+      "beat": "2 Abilities (Official Card Order) + Why It's OP + Honest Caveat",
       "cast": [
         { "unit_id": "ST01-U06", "role": "hero" }
       ],
       "upper_headline": "2 Ability ที่ทำให้โกง (กับข้อควรระวัง!)",
       "upper_accent": "ทำให้โกง",
-      "upper_sub": "Type-E เดินฟรี+1 เต๋า · Hunter's Edge ผลักหลุดจุด",
+      "upper_sub": "1. Hunter's Edge ผลัก 2 ช่อง · 2. Type-E เดินฟรี+1 เต๋า",
       "lower_tag": "ABILITIES & WHY OP",
-      "lower_callout": "คุม 2 จุด = เดินฟรี +2 ตี 9 เต๋า + ผลัก 2 ช่อง | ระวัง: ไม่มี Hover + ดาบ TL 4",
-      "vo_thai": "ต่อด้วย 2 Ability: ถ้าทีมเราคุมครบ 2 จุด กด Alaya-Vijnana Type-E เดินฟรี 2 ช่องแถมบวก 1 เต๋า และจ่าย 1 Energy กด Hunter's Edge ผลักศัตรูหลุดจุด 2 ช่องแถม 1 ดาเมจ! ที่มันโกงเพราะแค่ 7 VP แต่ทำได้ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟัน 9 เต๋า — ข้อเสียเดียวคือไม่มี Hover แถมดาบกิน TL 4 ครับ",
-      "vo_phonetic": "ต่อด้วยสองอะบิลิตี้: ถ้าทีมเราคุมครบสองจุด กดอาลายาวิจญานะไทป์อี เดินฟรีสองช่องแถมบวกหนึ่งเต๋า และจ่ายหนึ่งเอ็นเนอร์จี้กดฮันเตอร์สเอดจ์ ผลักศัตรูหลุดจุดสองช่องแถมหนึ่งดาเมจ! ที่มันโกงเพราะแค่เจ็ดวีพี แต่ทำได้ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟันเก้าเต๋า — ข้อเสียเดียวคือไม่มีโฮเวอร์ แถมดาบกินไทม์ไลน์สี่ครับ",
+      "lower_callout": "1. Hunter's Edge (1E ผลัก 2 ช่อง +1 Dmg) · 2. Type-E (คุม 2 จุด เดิน+2 ตี+1) | ระวัง: ไม่มี Hover + ดาบ TL 4",
+      "vo_thai": "2 Ability เด็ดเรียงตามการ์ดครับ Ability 1 จ่าย 1 Energy กด Hunter's Edge ผลักหลุดจุด 2 ช่อง แถม 1 ดาเมจ Ability 2 ถ้าคุมครบ 2 จุด กด Alaya-Vijnana Type-E เดินฟรี 2 ช่อง แถมบวก 1 เต๋า โกงตรง 7 VP แต่ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟัน 9 เต๋า! ระวังแค่ไม่มี Hover กับดาบกิน Timeline 4 นะครับ!",
+      "vo_segments": [
+        {
+          "style": "clear, crisp, lively informative pace, clear enunciation",
+          "text": "2 Ability เด็ดเรียงตามการ์ดครับ <short pause> Ability 1, จ่าย 1 Energy กด Hunter's Edge, ผลักหลุดจุด 2 ช่อง แถม 1 ดาเมจ <long pause> Ability 2, ถ้าคุมครบ 2 จุด, กด Alaya-Vijnana Type-E, เดินฟรี 2 ช่อง แถมบวก 1 เต๋า <long pause>"
+        },
+        {
+          "style": "excited, lively, punchy gamer tone",
+          "text": "โกงตรง 7 VP แต่ครบทั้งเดินไว, ยิงเบิ้ล, คุมจุด, และฟัน 9 เต๋า!"
+        },
+        {
+          "style": "firm, serious warning tone, steady pace",
+          "text": "<short pause> ระวังแค่ไม่มี Hover กับดาบกิน Timeline 4 นะครับ!"
+        }
+      ],
+      "vo_phonetic": "สองอะบิลิตี้เด็ดเรียงตามการ์ดครับ อะบิลิตี้หนึ่ง จ่ายหนึ่งเอ็นเนอร์จี้กดฮันเตอร์สเอดจ์ ผลักหลุดจุดสองช่องแถมหนึ่งดาเมจ, อะบิลิตี้สอง ถ้าคุมครบสองจุด กดอาลายาวิจญานะไทป์อี เดินฟรีสองช่องแถมบวกหนึ่งเต๋า! โกงตรงเจ็ดวีพี แต่ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟันเก้าเต๋า ระวังแค่ไม่มีโฮเวอร์กับดาบกินไทม์ไลน์สี่นะครับ!",
       "props": "Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm peg, 48×42mm hex base) macro beside TE01 rocky terrain (35–40mm tier), yellow TO01 Energy token, and Objective marker on GM01 mat (no other miniatures)",
       "camera_plan": "Fresh Google Flow (Video -> Frames, Omni 1.2 Flash 720p): slow 15-degree macro arc around static rigid Vidar and TE01 rock cover with subtle rack focus from Energy/Objective token to Vidar's raised Handgun."
     },
@@ -68,8 +102,22 @@
       "upper_sub": "การ์ดจริงในกล่องแรก ไม่ต้องซื้อเสริม",
       "lower_tag": "ST01 CARD COMBO",
       "lower_callout": "T12 Claiming Vengeance (ขโมยจุดระยะ 3!) · T16 Limiter Release (+3 เต๋า) · T04 Armor Shatter",
-      "vo_thai": "การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลย: ใบแรก Claiming Vengeance ยิงระยะ 3 แล้วยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริมด้วย Limiter Release บวก 3 เต๋า ดัน Burst Saber ไปถึง 12 เต๋า กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกม!",
-      "vo_phonetic": "การ์ดคู่ใจในเอสทีศูนย์หนึ่ง หยิบสามใบนี้เลย: ใบแรกเคลมมิ่งเวนเจียนซ์ ยิงระยะสามแล้วยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริมด้วยลิมิเตอร์รีลีส บวกสามเต๋า ดันเบิร์สต์เซเบอร์ไปถึงสิบสองเต๋า กับอาร์เมอร์แชตเตอร์ แปะแฟร็กเจอร์ก่อนฟันปิดเกม!",
+      "vo_thai": "การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลยครับ Claiming Vengeance ยิงระยะ 3 ยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริม Limiter Release บวก 3 เต๋า ดัน Burst Saber ถึง 12 เต๋า กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกมครับ",
+      "vo_segments": [
+        {
+          "style": "friendly, clear, upbeat pace",
+          "text": "การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลยครับ <short pause>"
+        },
+        {
+          "style": "excited, punchy, enthusiastic gamer delivery",
+          "text": "Claiming Vengeance, ยิงระยะ 3 ยึดจุดศัตรูฟรี, แถมติดคริปลดอาวุธ! <short pause>"
+        },
+        {
+          "style": "clear, hyped, energetic delivery",
+          "text": "เสริม Limiter Release บวก 3 เต๋า, ดัน Burst Saber ถึง 12 เต๋า <short pause> กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกมครับ"
+        }
+      ],
+      "vo_phonetic": "การ์ดคู่ใจในเอสทีศูนย์หนึ่ง หยิบสามใบนี้เลยครับ เคลมมิ่งเวนเจียนซ์ ยิงระยะสามยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริมลิมิเตอร์รีลีส บวกสามเต๋า ดันเบิร์สต์เซเบอร์ถึงสิบสองเต๋า กับอาร์เมอร์แชตเตอร์ แปะแฟร็กเจอร์ก่อนฟันปิดเกมครับ",
       "props": "Blurred & dimmed GM02 tabletop backdrop behind Solo ST01-U06 (~50mm MS body on stock ~24mm peg, 48×42mm hex base) + 1-by-1 large official Bandai Tactics Card spotlight overlays (ST01-T12, ST01-T16, ST01-T04, 495px height) + beat-synced Band 3 captions",
       "camera_plan": "Fresh Google Flow (Video -> Frames, Omni 1.2 Flash 720p): softly blurred slow top-down push-in backdrop behind static rigid Solo ST01-U06; crisp 1-by-1 card spotlight tuck animation (10f ease-out) paired with 80ms card-whoosh Micro-SFX."
     },
@@ -87,8 +135,18 @@
       "upper_sub": "จัดจบใน ST01 (วิดาร์ 7 · ชาร์ 7 · 78 8)",
       "lower_tag": "ST01 KILL TEAM",
       "lower_callout": "RX-78-2 ยึดจุดเปิด Type-E → Char แปะ Fracture → Vidar ปิดเกม (+DX01 Guncannon)",
-      "vo_thai": "จัดทีม 22 VP ใน ST01 ให้ RX-78-2 เดินยึดจุดเปิด Ability Type-E ให้ Char's Zaku II วิ่งลบอัปเกรดแปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริม DX01 จับคู่ Guncannon สายผลักชนยิ่งป่วนครับ",
-      "vo_phonetic": "จัดทีมยี่สิบสองวีพีในเอสทีศูนย์หนึ่ง ให้อาร์เอ็กซ์เจ็ดแปดเดินยึดจุดเปิดอะบิลิตี้ไทป์อี ให้แซ็คชาร์วิ่งลบอัปเกรดแปะแฟร็กเจอร์ แล้วส่งกันดั้มวิดาร์พุ่งเข้าฟันปิดเกม! ถ้ามีกล่องเสริมดีเอ็กซ์ศูนย์หนึ่ง จับคู่กันแคนนอนสายผลักชนยิ่งป่วนครับ",
+      "vo_thai": "จัดทีม 22 VP จบใน ST01 ให้ RX-78-2 เดินยึดจุด เปิด Ability Type-E ให้ Char's Zaku II วิ่งลบอัปเกรด แปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกมครับ ถ้ามีกล่องเสริม DX01, จับคู่ Guncannon สายผลักชน ยิ่งป่วนเลย!",
+      "vo_segments": [
+        {
+          "style": "confident, clear, steady Thai tabletop reviewer pace",
+          "text": "จัดทีม 22 VP จบใน ST01 <short pause> ให้ RX-78-2 เดินยึดจุด เปิด Ability Type-E <short pause> ให้ Char's Zaku II วิ่งลบอัปเกรด แปะ Fracture <short pause> แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกมครับ <long pause>"
+        },
+        {
+          "style": "excited, hyped, punchy emphasis",
+          "text": "ถ้ามีกล่องเสริม DX01, จับคู่ Guncannon สายผลักชน ยิ่งป่วนเลย!"
+        }
+      ],
+      "vo_phonetic": "จัดทีมยี่สิบสองวีพีจบในเอสทีศูนย์หนึ่ง ให้อาร์เอ็กซ์เจ็ดแปดเดินยึดจุดเปิดอะบิลิตี้ไทป์อี ให้แซ็คชาร์วิ่งลบอัปเกรดแปะแฟร็กเจอร์ แล้วส่งกันดั้มวิดาร์พุ่งเข้าฟันปิดเกมครับ ถ้ามีกล่องเสริมดีเอ็กซ์ศูนย์หนึ่ง จับคู่กันแคนนอนสายผลักชนยิ่งป่วนเลย!",
       "props": "Exact 3-unit ST01 triangle on dark hex mat: Gundam Vidar, Char's Zaku II (65mm), RX-78-2 (69mm) + TE01 terrain + two 20mm glossy black D10 dice",
       "camera_plan": "REUSE verified assets/ep02-visuals/clips/ep02-s05.mp4 (0 Flow credits) — steady straight-in center push-in with shallow rack focus from foreground 20mm glossy black D10 dice onto the 3 rigid miniatures."
     },
@@ -104,8 +162,22 @@
       "upper_sub": "เร็วสุด · ขโมยจุดได้ · ฟันปิดเกมโหด",
       "lower_tag": "SAVE FOR GAME NIGHT",
       "lower_callout": "เซฟไว้จัดทีม ST01 ตาหน้า! (โพยการ์ดเต็มอยู่ในคอมเมนต์ปักหมุด)",
-      "vo_thai": "สรุปเลย: Gundam Vidar คือระดับ S-Tier ใน 7 VP ที่ครบเครื่องที่สุดในกล่อง ST01 — เดินไว ขโมยจุดได้ แถมฟันปิดเกมโหด! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!",
-      "vo_phonetic": "สรุปเลย: กันดั้มวิดาร์คือระดับเอสเทียร์ในเจ็ดวีพี ที่ครบเครื่องที่สุดในกล่องเอสทีศูนย์หนึ่ง — เดินไว ขโมยจุดได้ แถมฟันปิดเกมโหด! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีมเอสทีศูนย์หนึ่งตาหน้าได้เลยครับ!",
+      "vo_thai": "สรุปเลยครับ เดินไว ขโมยจุดได้ ฟันปิดเกมโหด Gundam Vidar คือ S-Tier 7 VP ที่ครบเครื่องสุดใน ST01! เซฟไว้จัดทีมตาหน้าได้เลยครับ!",
+      "vo_segments": [
+        {
+          "style": "confident, crisp, upbeat pace",
+          "text": "สรุปเลยครับ, เดินไว, ขโมยจุดได้, ฟันปิดเกมโหด <short pause>"
+        },
+        {
+          "style": "excited, bold climax emphasis",
+          "text": "Gundam Vidar คือ S-Tier 7 VP ที่ครบเครื่องสุดใน ST01!"
+        },
+        {
+          "style": "warm, casual, friendly closing tone",
+          "text": "<short pause> เซฟไว้จัดทีมตาหน้าได้เลยครับ!"
+        }
+      ],
+      "vo_phonetic": "สรุปเลยครับ เดินไว ขโมยจุดได้ ฟันปิดเกมโหด กันดั้มวิดาร์คือเอสเทียร์เจ็ดวีพีที่ครบเครื่องสุดในเอสทีศูนย์หนึ่ง! เซฟไว้จัดทีมตาหน้าได้เลยครับ!",
       "props": "Solo ST01-U06 Gundam Vidar (~50mm MS body on stock ~24mm vertical peg, ~88–93mm tip-to-base, 48×42mm black hex base) dead-center hero portrait on dark matte hex mat with icy sky-blue and warm gold bokeh rim light (no other miniatures)",
       "camera_plan": "Fresh Google Flow (Video -> Frames, Omni 1.2 Flash 720p): slow smooth macro push-in onto rigid solo Gundam Vidar; Snappy Pop/Scale (5f) on S-TIER headline + soft Impact Micro-SFX (-15 dB)."
     }

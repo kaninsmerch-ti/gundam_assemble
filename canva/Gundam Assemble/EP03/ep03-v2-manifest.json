@@ -1,0 +1,451 @@
+{
+  "episode": "EP 03 V2",
+  "title": "ST01-U06 Gundam Vidar — ม้ามืด 7 VP ที่ไวสุดใน ST01! (Fenrir + Style A)",
+  "voice": "gemini-3.8-flash-tts:Fenrir (1.05x, vo_segments)",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.25,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep03_v2_fenrir_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP03/EP03-V2-Gundam-Assemble-DRAFT.mp4",
+  "output_srt": "canva/Gundam Assemble/EP03/EP03-V2-Gundam-Assemble-DRAFT.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubLine",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "video": "assets/ep03-visuals/clips/ep03-s01.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.63,
+          "anim": "frame0",
+          "chunks": [
+            "เปิดกล่อง ST01",
+            "\\Nใน ",
+            "Gundam Assemble"
+          ],
+          "ass_text": "เปิดกล่อง ST01\\Nใน Gundam Assemble",
+          "text": "เปิดกล่อง ST01 ใน Gundam Assemble"
+        },
+        {
+          "start": 2.63,
+          "end": 5.10,
+          "anim": "pop",
+          "chunks": [
+            "หลายคนมองข้าม",
+            "\\NGundam Vidar"
+          ],
+          "ass_text": "หลายคนมองข้าม\\NGundam Vidar",
+          "text": "หลายคนมองข้าม Gundam Vidar"
+        },
+        {
+          "start": 5.10,
+          "end": 7.70,
+          "anim": "pop",
+          "chunks": [
+            "แต่รู้ไหมว่า",
+            "\\Nหุ่น 7 VP ตัวนี้"
+          ],
+          "ass_text": "แต่รู้ไหมว่า\\Nหุ่น 7 VP ตัวนี้",
+          "text": "แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้"
+        },
+        {
+          "start": 7.70,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เก่งติด S-Tier",
+            "\\Nไวสุดในกล่อง!"
+          ],
+          "ass_text": "เก่งติด S-Tier\\Nไวสุดในกล่อง!",
+          "text": "เก่งติด S-Tier ไวสุดในกล่อง!"
+        }
+      ],
+      "caption": "เปิดกล่อง ST01 ใน Gundam Assemble, หลายคนมองข้าม Gundam Vidar แต่รู้ไหมว่าหุ่น 7 VP ตัวนี้ เก่งติด S-Tier ไวสุดในกล่อง!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep03-visuals/clips/ep03-s02.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 5.20,
+          "anim": "slide_up",
+          "chunks": [
+            "สแตตหลัก: ",
+            "เลือด 13 · 7 VP",
+            "\\Nเริ่ม ",
+            "Timeline 1 ไวสุด!"
+          ],
+          "ass_text": "สแตตหลัก: เลือด 13 · 7 VP\\Nเริ่ม Timeline 1 ไวสุด!",
+          "text": "สแตตหลักครับ, เลือด 13, แค่ 7 VP, เริ่ม Timeline 1 ไวสุดในกล่อง"
+        },
+        {
+          "start": 5.20,
+          "end": 10.60,
+          "anim": "pop",
+          "chunks": [
+            "อาวุธแรก ",
+            "Handguns ระยะ 2",
+            "\\Nทอย 3 เต๋า ",
+            "ยิงซ้ำฟรี TL 0"
+          ],
+          "ass_text": "อาวุธแรก Handguns ระยะ 2\\Nทอย 3 เต๋า ยิงซ้ำฟรี TL 0",
+          "text": "อาวุธแรก Handguns ระยะ 2, ทอย 3 เต๋า, ยิงเข้ายิงซ้ำฟรีที่ Timeline 0"
+        },
+        {
+          "start": 10.60,
+          "end": 13.53,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "Burst Saber",
+            "\\Nฟันประชิด {\\c&H0041B8F5&}8 เต๋า!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "Burst Saber\\Nฟันประชิด {\\c&H0041B8F5&}8 เต๋า!{\\c&H00FFFFFF&}",
+          "text": "อาวุธสอง Burst Saber, ฟันประชิด 8 เต๋า"
+        },
+        {
+          "start": 13.53,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ติดคริ",
+            "\\Nบวก 2 ดาเมจ!"
+          ],
+          "ass_text": "ติดคริ\\Nบวก 2 ดาเมจ!",
+          "text": "ติดคริ บวก 2 ดาเมจ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "สแตตหลักครับ เลือด 13, แค่ 7 VP, เริ่ม Timeline 1 ไวสุดในกล่อง อาวุธแรก Handguns ระยะ 2 ทอย 3 เต๋า ยิงเข้ายิงซ้ำฟรีที่ Timeline 0 อาวุธสอง Burst Saber ฟันประชิด 8 เต๋า ติดคริ บวก 2 ดาเมจ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep03-visuals/clips/ep03-s03.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 7.82,
+          "anim": "pop",
+          "chunks": [
+            "Ability 1 ",
+            "Hunter's Edge (1E)",
+            "\\Nผลักหลุดจุด 2 ช่อง ",
+            "+1 Dmg"
+          ],
+          "ass_text": "Ability 1 Hunter's Edge (1E)\\Nผลักหลุดจุด 2 ช่อง +1 Dmg",
+          "text": "2 Ability เด็ดเรียงตามการ์ดครับ Ability 1 จ่าย 1 Energy กด Hunter's Edge ผลักหลุดจุด 2 ช่อง แถม 1 ดาเมจ"
+        },
+        {
+          "start": 7.82,
+          "end": 14.54,
+          "anim": "pop",
+          "chunks": [
+            "Ability 2 ",
+            "Type-E (คุม 2 จุด)",
+            "\\Nเดินฟรี 2 ช่อง ",
+            "บวก 1 เต๋า"
+          ],
+          "ass_text": "Ability 2 Type-E (คุม 2 จุด)\\Nเดินฟรี 2 ช่อง บวก 1 เต๋า",
+          "text": "Ability 2 ถ้าคุมครบ 2 จุด กด Alaya-Vijnana Type-E เดินฟรี 2 ช่อง แถมบวก 1 เต๋า"
+        },
+        {
+          "start": 14.54,
+          "end": 19.64,
+          "anim": "pop",
+          "chunks": [
+            "โกงตรง 7 VP ",
+            "ทำได้ครบ",
+            "\\Nเดินไว · คุมจุด ",
+            "· ฟัน 9 เต๋า!"
+          ],
+          "ass_text": "โกงตรง 7 VP ทำได้ครบ\\Nเดินไว · คุมจุด · ฟัน 9 เต๋า!",
+          "text": "โกงตรง 7 VP แต่ครบทั้งเดินไว, ยิงเบิ้ล, คุมจุด, และฟัน 9 เต๋า!"
+        },
+        {
+          "start": 19.64,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ข้อควรระวัง: ",
+            "ไม่มี Hover",
+            "\\Nแถมดาบกิน ",
+            "Timeline 4!"
+          ],
+          "ass_text": "ข้อควรระวัง: ไม่มี Hover\\Nแถมดาบกิน Timeline 4!",
+          "text": "ระวังแค่ไม่มี Hover กับดาบกิน Timeline 4 นะครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "2 Ability เด็ดเรียงตามการ์ดครับ Ability 1 จ่าย 1 Energy กด Hunter's Edge ผลักหลุดจุด 2 ช่อง แถม 1 ดาเมจ Ability 2 ถ้าคุมครบ 2 จุด กด Alaya-Vijnana Type-E เดินฟรี 2 ช่อง แถมบวก 1 เต๋า โกงตรง 7 VP แต่ครบทั้งเดินไว ยิงเบิ้ล คุมจุด และฟัน 9 เต๋า! ระวังแค่ไม่มี Hover กับดาบกิน Timeline 4 นะครับ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep03-visuals/clips/ep03-s04.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": true,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s04-a.png",
+          "start": 0.0,
+          "end": 7.80
+        },
+        {
+          "path": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s04-b.png",
+          "start": 7.80,
+          "end": 12.05
+        },
+        {
+          "path": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s04-c.png",
+          "start": 12.05,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.80,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "การ์ดคู่ใจใน ST01",
+            "\\Nหยิบ 3 ใบนี้เลยครับ!"
+          ],
+          "ass_text": "การ์ดคู่ใจใน ST01\\Nหยิบ 3 ใบนี้เลยครับ!",
+          "text": "การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลยครับ"
+        },
+        {
+          "start": 2.80,
+          "end": 7.80,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Claiming Vengeance",
+            "\\Nยึดจุดระยะ 3 ",
+            "+ ปลดอาวุธ!"
+          ],
+          "ass_text": "Claiming Vengeance\\Nยึดจุดระยะ 3 + ปลดอาวุธ!",
+          "text": "Claiming Vengeance, ยิงระยะ 3 ยึดจุดศัตรูฟรี, แถมติดคริปลดอาวุธ!"
+        },
+        {
+          "start": 7.80,
+          "end": 12.05,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Limiter Release ",
+            "(+3 เต๋า)",
+            "\\Nดันดาบถึง ",
+            "12 เต๋า!"
+          ],
+          "ass_text": "Limiter Release (+3 เต๋า)\\Nดันดาบถึง 12 เต๋า!",
+          "text": "เสริม Limiter Release บวก 3 เต๋า, ดัน Burst Saber ถึง 12 เต๋า"
+        },
+        {
+          "start": 12.05,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "กับ Armor Shatter",
+            "\\Nแปะ Fracture ",
+            "ปิดเกมครับ!"
+          ],
+          "ass_text": "กับ Armor Shatter\\Nแปะ Fracture ปิดเกมครับ!",
+          "text": "กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกมครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 7.80,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 12.05,
+          "volume": 0.18
+        }
+      ],
+      "caption": "การ์ดคู่ใจใน ST01 หยิบ 3 ใบนี้เลยครับ Claiming Vengeance ยิงระยะ 3 ยึดจุดศัตรูฟรี แถมติดคริปลดอาวุธ! เสริม Limiter Release บวก 3 เต๋า ดัน Burst Saber ถึง 12 เต๋า กับ Armor Shatter แปะ Fracture ก่อนฟันปิดเกมครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep03-visuals/clips/ep03-s05.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.74,
+          "anim": "pop",
+          "chunks": [
+            "จัดทีม 22 VP",
+            "\\Nจบในกล่อง ST01"
+          ],
+          "ass_text": "จัดทีม 22 VP\\Nจบในกล่อง ST01",
+          "text": "จัดทีม 22 VP จบใน ST01"
+        },
+        {
+          "start": 2.74,
+          "end": 6.66,
+          "anim": "pop",
+          "chunks": [
+            "RX-78-2 ",
+            "เดินยึดจุด",
+            "\\Nเปิด Ability ",
+            "Type-E"
+          ],
+          "ass_text": "RX-78-2 เดินยึดจุด\\Nเปิด Ability Type-E",
+          "text": "ให้ RX-78-2 เดินยึดจุด เปิด Ability Type-E"
+        },
+        {
+          "start": 6.66,
+          "end": 11.94,
+          "anim": "pop",
+          "chunks": [
+            "Zaku II ",
+            "แปะ Fracture",
+            "\\Nส่ง Vidar ",
+            "ฟันปิดเกม!"
+          ],
+          "ass_text": "Zaku II แปะ Fracture\\Nส่ง Vidar ฟันปิดเกม!",
+          "text": "ให้ Char's Zaku II วิ่งลบอัปเกรด แปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกมครับ"
+        },
+        {
+          "start": 11.94,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "DX01 ",
+            "คู่ Guncannon",
+            "\\Nสายผลักชน ",
+            "ยิ่งป่วน!"
+          ],
+          "ass_text": "DX01 คู่ Guncannon\\Nสายผลักชน ยิ่งป่วน!",
+          "text": "ถ้ามีกล่องเสริม DX01, จับคู่ Guncannon สายผลักชน ยิ่งป่วนเลย!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.14
+        }
+      ],
+      "caption": "จัดทีม 22 VP จบใน ST01 ให้ RX-78-2 เดินยึดจุด เปิด Ability Type-E ให้ Char's Zaku II วิ่งลบอัปเกรด แปะ Fracture แล้วส่ง Gundam Vidar พุ่งเข้าฟันปิดเกมครับ ถ้ามีกล่องเสริม DX01, จับคู่ Guncannon สายผลักชน ยิ่งป่วนเลย!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep03-visuals/clips/ep03-s06.mp4",
+      "audio_file": "assets/audio/ep03_v2_fenrir_scenes/trimmed/v2_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP03/overlays_v2_top/ep03-v2-top-s06.png",
+      "overlay_mode": "climax_pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.35,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "blur_snap",
+          "chunks": [
+            "สรุป: เดินไว ",
+            "ขโมยจุดได้",
+            "\\Nแถมฟันปิดเกมโหด!"
+          ],
+          "ass_text": "สรุป: เดินไว ขโมยจุดได้\\Nแถมฟันปิดเกมโหด!",
+          "text": "สรุปเลยครับ, เดินไว, ขโมยจุดได้, ฟันปิดเกมโหด"
+        },
+        {
+          "start": 3.35,
+          "end": 7.90,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&}",
+            "\\Nครบเครื่องสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "ระดับ {\\c&H0041B8F5&}S-TIER!{\\c&H00FFFFFF&}\\Nครบเครื่องสุดใน {\\c&H0041B8F5&}7 VP!{\\c&H00FFFFFF&}",
+          "text": "Gundam Vidar คือ S-Tier 7 VP ที่ครบเครื่องสุดใน ST01!"
+        },
+        {
+          "start": 7.90,
+          "end": null,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "pop",
+          "chunks": [
+            "เซฟคลิปนี้",
+            "ไว้ดู",
+            "\\Nจัดทีม ST01 ",
+            "ตาหน้าเลย!"
+          ],
+          "ass_text": "เซฟคลิปนี้ไว้ดู\\Nจัดทีม ST01 ตาหน้าเลย!",
+          "text": "เซฟไว้จัดทีมตาหน้าได้เลยครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุปเลยครับ เดินไว ขโมยจุดได้ ฟันปิดเกมโหด Gundam Vidar คือ S-Tier 7 VP ที่ครบเครื่องสุดใน ST01! เซฟไว้จัดทีมตาหน้าได้เลยครับ!",
+      "transition_after": "fade"
+    }
+  ]
+}

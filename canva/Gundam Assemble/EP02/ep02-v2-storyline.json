@@ -16,8 +16,8 @@
       "upper_accent": "S-TIER?!",
       "upper_sub": "Gundam Assemble · ST01-U04 Char's Zaku II",
       "lower_tag": "7 VP · HP 12 · TL 2",
-      "lower_callout": "บางสุดในกล่อง ST01 — แต่คนจัดทีมท็อปใส่แทบทุกบอร์ด!",
-      "vo_thai": "เลือดแค่ 12, บางสุดในกล่อง ST01 แต่ทำไม Char's Zaku II ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?",
+      "lower_callout": "บางสุดในกล่อง ST01 — แต่คนจัดทีมท็อปใส่แทบทุกเกมส์!",
+      "vo_thai": "เลือดแค่ 12 บางสุดในกล่อง ST01 — แต่ทำไม Char's Zaku ใน Gundam Assemble ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?",
       "vo_segments": [
         {
           "style": "calm, slightly surprised Thai gamer tone, moderate steady pace",
@@ -25,7 +25,7 @@
         },
         {
           "style": "curious and intrigued, rising inflection, engaging hook",
-          "text": "แต่ทำไม Char's Zaku II ใน Gundam Assemble <short pause> ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?"
+          "text": "แต่ทำไม Char's Zaku ใน Gundam Assemble <short pause> ถึงเป็นตัว 7 VP ระดับ S-Tier ที่คนใส่แทบทุกบอร์ด?"
         }
       ],
       "vo_phonetic": "เลือดแค่สิบสอง บางสุดในกล่องเอสทีศูนย์หนึ่ง — แต่ทำไมซากุของชาร์ในกันดั้มแอสเซมเบิล ถึงเป็นตัวเจ็ดวีพีระดับเอสเทียร์ที่คนใส่แทบทุกบอร์ด?",
@@ -44,11 +44,11 @@
       "upper_sub": "7 VP · HP 12 · Start TL 2 สายป่วนประหยัดแต้ม",
       "lower_tag": "STATS & WEAPONS",
       "lower_callout": "Heat Hawk (TL2 · 4 เต๋า · Fracture) | Bazooka (TL4 · Rng4 · 7 เต๋า → ฟรี Dash TL0)",
-      "vo_thai": "ดูสแตตหลักก่อนครับ เลือด 12, ราคา 7 VP, เริ่ม Timeline 2 อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2 แถมยิงเข้า ได้แดชฟรีที่ Timeline 0!",
+      "vo_thai": "ดูสแตทไวๆ ก่อนเลย: เลือด 12 ราคาแค่ 7 VP เริ่ม Timeline 2 เดินไวกลางกระดาน อาวุธแรก Heat Hawk ฟัน 4 เต๋าแปะ Fracture ได้ ส่วนอาวุธหลัก Zaku Bazooka ยิงไกล 4 ช่อง 7 เต๋า ติดคริแรงขึ้น +2 แถมยิงเข้าได้แดชฟรีที่ Timeline 0!",
       "vo_segments": [
         {
           "style": "calm and informative, moderate steady pace, clear enunciation",
-          "text": "ดูสแตตหลักก่อนครับ <short pause> เลือด 12, ราคา 7 VP, เริ่ม Timeline 2 <long pause> อาวุธแรก, Heat Hawk ฟัน 4 เต๋า แปะ Fracture <short pause> อาวุธหลัก, Zaku Bazooka ระยะ 4, ยิง 7 เต๋า, ติดคริ บวก 2 <short pause>"
+          "text": "ดูสแตทไวๆ ก่อนเลย <short pause> เลือด 12, ราคาแค่ 7 VP, เริ่ม Timeline 2 เดินไวกลางกระดาน <long pause> อาวุธแรก Heat Hawk ฟัน 4 เต๋า แปะ Fracture ได้ <short pause> ส่วนอาวุธหลัก Zaku Bazooka ยิงไกล 4 ช่อง 7 เต๋า, ติดคริแรงขึ้น บวก 2 <short pause>"
         },
         {
           "style": "excited, punchy emphasis",
@@ -56,7 +56,7 @@
         }
       ],
       "vo_phonetic": "ดูสแตทไวๆ ก่อนเลย: เลือดสิบสอง ราคาแค่เจ็ดวีพี เริ่มไทม์ไลน์สอง เดินไวกลางกระดาน อาวุธแรกฮีตฮอว์กฟันสี่เต๋าแปะแฟร็กเจอร์ได้ ส่วนอาวุธหลักแซ็คบาซูก้ายิงไกลสี่ช่องเจ็ดเต๋า ติดคริแรงขึ้นบวกสอง แถมยิงเข้าได้แดชฟรีที่ไทม์ไลน์ศูนย์!",
-      "props": "Solo ST01-U04 Char's Zaku II (65mm) macro beside yellow TO01 Energy token, orange Damage tokens, 20mm glossy black D10 die, and blurred 44mm paint jar (no extra miniatures)",
+      "props": "Solo ST01-U04 Char's Zaku II (65mm) macro beside yellow TO01 Energy token, orange Damage tokens, glossy 20mm black D10 die, and blurred 44mm paint jar (no extra miniatures)",
       "camera_plan": "REUSE verified assets/ep02-visuals/clips/ep02-s03.mp4 (0 Flow credits): slow 15-degree macro arc around static rigid Char's Zaku II and TO01 tokens/black D10 die."
     },
     {
@@ -68,25 +68,25 @@
       ],
       "upper_headline": "3 Ability เด็ด → สูตรคอมโบเตะฟรี!",
       "upper_accent": "เตะฟรี!",
-      "upper_sub": "1. Checkmate · 2. Three-Times Faster · 3. Char Kick",
+      "upper_sub": "Checkmate · เร็วกว่า 3 เท่า · Char Kick",
       "lower_tag": "3 ABILITIES → COMBO",
-      "lower_callout": "1. Checkmate (1E แม่น+2 ลบอัปเกรด 1 ชิ้น) · 2. Three-Times Faster (Dash+1) · 3. Char Kick (+1 Dmg ช่องติดกัน)",
-      "vo_thai": "3 Ability เด็ดของตัวนี้ครับ Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย! ห้ามเอาไปชนตรงๆ นะครับ!",
+      "lower_callout": "Checkmate (1E แม่น+2 ลบอัปเกรด) · Dash+1 · Char Kick +1 → ยิง-แดช-เตะแล้วชิ่ง!",
+      "vo_thai": "มาดูความสามารถก่อนเข้าคอมโบครับ: อันแรก Checkmate จ่าย 1 Energy แม่น +2 แถมลบอัปเกรด, อันสอง เร็วกว่า 3 เท่า Dash ไกลขึ้น +1 ช่อง, และ Char Kick หลัง Dash แถมฟรี 1 ดาเมจ! พอเล่นจริงให้อ้อมข้าง: กด Checkmate → ยิง Bazooka เอาฟรี Dash → พุ่งเตะแล้วชิ่ง ห้ามเอาไปชนตรงๆ นะครับ!",
       "vo_segments": [
         {
           "style": "calm and informative, moderate steady pace, clear enunciation",
-          "text": "3 Ability เด็ดของตัวนี้ครับ <short pause> Ability 1, Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรดศัตรู 1 ชิ้น <long pause> Ability 2, Three-Times Faster, เวลา Dash เดินไกลขึ้นอีก 1 ช่อง <long pause> และ Ability 3, Char Kick, หลัง Dash แถมฟรี 1 ดาเมจใส่ศัตรูช่องติดกัน <long pause>"
+          "text": "มาดูความสามารถก่อนเข้าคอมโบครับ <short pause> อันแรก Checkmate, จ่าย 1 Energy, แม่น บวก 2, แถมลบอัปเกรด <long pause> อันสอง เร็วกว่า 3 เท่า, Dash ไกลขึ้น บวก 1 ช่อง <long pause> และ Char Kick, หลัง Dash แถมฟรี 1 ดาเมจ! <long pause>"
         },
         {
           "style": "excited, lively, energetic gamer tone",
-          "text": "คอมโบจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, แล้วพุ่งเตะชิ่งหนีเลย!"
+          "text": "พอเล่นจริงให้อ้อมข้างครับ, กด Checkmate, ยิง Bazooka เอาฟรี Dash, พุ่งเตะแล้วชิ่ง!"
         },
         {
           "style": "firm, serious warning tone, speaking slowly",
           "text": "<short pause> ห้ามเอาไปชนตรงๆ นะครับ!"
         }
       ],
-      "vo_phonetic": "สามอะบิลิตี้เด็ดของตัวนี้ครับ อะบิลิตี้หนึ่ง เช็คเมต จ่ายหนึ่งเอ็นเนอร์จี้ แม่นบวกสอง แถมลบอัปเกรดศัตรูหนึ่งชิ้น, อะบิลิตี้สอง ทรีไทม์สฟาสเตอร์ เวลาแดชเดินไกลขึ้นอีกหนึ่งช่อง, และอะบิลิตี้สาม ชาร์คิก หลังแดชแถมฟรีหนึ่งดาเมจใส่ศัตรูช่องติดกัน! คอมโบจริงให้อ้อมข้างครับ กดเช็คเมต ยิงบาซูก้าเอาฟรีแดช แล้วพุ่งเตะชิ่งหนีเลย ห้ามเอาไปชนตรงๆ นะครับ!",
+      "vo_phonetic": "มาดูความสามารถก่อนเข้าคอมโบครับ: อันแรก เช็คเมต จ่ายหนึ่งเอ็นเนอร์จี้ แม่นบวกสองแถมลบอัปเกรด, อันสอง เร็วกว่าสามเท่า แดชไกลขึ้นบวกหนึ่งช่อง, และชาร์คิก หลังแดชแถมฟรีหนึ่งดาเมจ! พอเล่นจริงให้อ้อมข้าง: กดเช็คเมต ยิงบาซูก้าเอาฟรีแดช พุ่งเตะแล้วชิ่ง ห้ามเอาไปชนตรงๆ นะครับ!",
       "props": "Solo ST01-U04 Char's Zaku II (65mm) + adult hobbyist fingers (~17mm width) pinching black hex base + 2 glossy 20mm black D10 dice on GM01 hex mat (no extra miniatures)",
       "camera_plan": "REUSE verified assets/ep02-visuals/clips/ep02-s02.mp4 (0 Flow credits): overhead tabletop follow as hand smoothly slides rigid Char's Zaku II by its black hex base across 3 hexes while two 20mm black D10 dice roll onto mat."
     },
@@ -102,19 +102,19 @@
       "upper_sub": "การ์ดจริงในกล่องแรก ไม่ต้องซื้อเสริม",
       "lower_tag": "ST01 CARD COMBO",
       "lower_callout": "T10 Crimson Execution (Dash+Heat Hawk TL0) · T08 Breaking Blow · T07 Thrust Boosters",
-      "vo_thai": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
+      "vo_thai": "อยากป่วนหนักขึ้นในกล่องแรก หยิบ 3 ใบนี้เลย: Crimson Execution ให้แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด กับ Thrust Boosters เติมสปีดครับ",
       "vo_segments": [
         {
           "style": "friendly, clear, moderate pace",
-          "text": "การ์ดคู่ใจในกล่องแรก, หยิบ 3 ใบนี้เลยครับ <short pause>"
+          "text": "อยากป่วนหนักขึ้นในกล่องแรก, หยิบ 3 ใบนี้เลย <short pause>"
         },
         {
           "style": "excited, punchy, enthusiastic delivery",
-          "text": "Crimson Execution, แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 <short pause> เตะชาร์คิกเบิ้ลได้อีกรอบ!"
+          "text": "Crimson Execution ให้แดชฟรีแล้วฟัน Heat Hawk แปะ Fracture ที่ Timeline 0 <short pause> เตะชาร์คิกเบิ้ลได้อีกรอบ!"
         },
         {
           "style": "clear, upbeat, steady pace",
-          "text": "<long pause> เสริมด้วย Breaking Blow, บวก 2 เต๋าลบอัปเกรด <short pause> กับ Thrust Boosters เติมสปีดครับ"
+          "text": "<long pause> เสริมด้วย Breaking Blow บวก 2 เต๋าลบอัปเกรด <short pause> กับ Thrust Boosters เติมสปีดครับ"
         }
       ],
       "vo_phonetic": "อยากป่วนหนักขึ้นในกล่องแรก หยิบสามใบนี้เลย: คริมสันเอ็กซ์คิวชัน ให้แดชฟรีแล้วฟันฮีตฮอว์กแปะแฟร็กเจอร์ที่ไทม์ไลน์ศูนย์ เตะชาร์คิกเบิ้ลได้อีกรอบ! เสริมด้วยเบรกกิ้งโบลว์ บวกสองเต๋าลบอัปเกรด กับทรัสต์บูสเตอร์เติมสปีดครับ",
@@ -135,11 +135,11 @@
       "upper_sub": "จัดครบ 3 ตัวใน ST01 (ชาร์ 7 · วิดาร์ 7 · 78 8)",
       "lower_tag": "ST01 KILL TEAM",
       "lower_callout": "Zaku II ลบอัปเกรด+Fracture → Vidar ปิดเกม | RX-78-2 คุมจุด (+DX01 Zeong)",
-      "vo_thai": "จัดทีม 22 VP จบใน ST01 ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar ฟันปิดเกม และ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01, จับคู่ Zeong ยิ่งโหด! ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!",
+      "vo_thai": "จัดทีม 22 VP จบใน ST01: ให้ Zaku วิ่งลบอัปเกรดแล้วแปะ Fracture เปิดทาง ให้ Gundam Vidar พุ่งเข้ามาฟันปิดเกม และให้ RX-78-2 ยืนคุมจุดครับ ถ้ามีกล่องเสริม DX01 จับคู่ Zeong ยิ่งโหด — ชาร์คิกแรงขึ้นเป็น 2 ดาเมจเลย!",
       "vo_segments": [
         {
           "style": "confident, clear, steady Thai tabletop reviewer pace",
-          "text": "จัดทีม 22 VP จบใน ST01 <short pause> ให้ Char's Zaku II ลบอัปเกรด แล้วแปะ Fracture เปิดทาง <short pause> ให้ Gundam Vidar ฟันปิดเกม <short pause> และ RX-78-2 ยืนคุมจุดครับ <long pause>"
+          "text": "จัดทีม 22 VP จบใน ST01 <short pause> ให้ Zaku วิ่งลบอัปเกรดแล้วแปะ Fracture เปิดทาง <short pause> ให้ Gundam Vidar พุ่งเข้ามาฟันปิดเกม <short pause> และให้ RX-78-2 ยืนคุมจุดครับ <long pause>"
         },
         {
           "style": "excited, hyped, punchy emphasis",
@@ -162,11 +162,11 @@
       "upper_sub": "HP 12 ไม่ใช่จุดอ่อน ถ้าเล่นถูกจังหวะ",
       "lower_tag": "SAVE FOR GAME NIGHT",
       "lower_callout": "เซฟไว้เปิดดูก่อนลงสนามตาหน้า! (โพยสแตต+การ์ดอยู่ในคอมเมนต์ปักหมุด)",
-      "vo_thai": "สรุปเลยครับ HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!",
+      "vo_thai": "สรุปคำตอบเลย: HP 12 ไม่ใช่จุดอ่อน ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ Char's Zaku II คือระดับ S-Tier ที่คุ้มที่สุดใน 7 VP! เซฟคลิปนี้ไว้เปิดดูก่อนลงสนามตาหน้าได้เลยครับ!",
       "vo_segments": [
         {
           "style": "confident, grounded, clear pace",
-          "text": "สรุปเลยครับ <short pause> HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ <short pause>"
+          "text": "สรุปคำตอบเลย <short pause> HP 12 ไม่ใช่จุดอ่อน, ถ้าคุมจังหวะลบอัปเกรด ยิงแล้วแดชเตะชิ่งได้ <short pause>"
         },
         {
           "style": "excited, bold climax emphasis",

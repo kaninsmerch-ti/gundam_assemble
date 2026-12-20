@@ -156,7 +156,7 @@ SCENES: list[dict[str, object]] = [
     {
         "filename": "ep02-v4-top-s03.png",
         "title": '3 Ability เด็ด →<br>สูตรคอมโบ<span class="hl-gold">เตะฟรี!</span>',
-        "sub": "1. Checkmate · 2. Three-Times Faster · 3. Char Kick",
+        "sub": "1. Checkmate · 2. เร็วกว่า 3 เท่า · 3. Char Kick",
         "band1_top": 130,
         "title_size": 52,
         "sub_size": 25,
