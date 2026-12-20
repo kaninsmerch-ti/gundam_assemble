@@ -4,7 +4,7 @@
 - **Flow Project URL:** https://flow.google.com/project/0fea28c8-2226-4f3e-ae7e-cbadb351e609
 - **Workflow:** **Keyframe-First (`image-generator` 9:16 Locked Start Keyframes → Side-by-Side Pose/Scale QA → Google Flow `Video -> Frames`, `Flow Agent: OFF`, `Omni 1.2 Flash`, `720p`, `9:16`, `x1` → `1080p Upscaled` 0-credit downloads)**
 - **Target Format:** `9:16` Vertical (TikTok / Reels / YouTube Shorts)
-- **Autonomy Mode:** `auto` *(6/6 clips passed 3-Frame Pose-Drift & Scale QA, including rotated `S03` & Start→End turntable `S06`! Total Flow credits spent: `156 credits` [`102` initial + `12` `S06` v1 re-roll + `0` `Nano Banana 2.1` rotated keyframes + `42` rotated `S03`/`S06` clips]; `0` credits for `S05` reuse & `1080p` upscales; `538` credits remaining)*
+- **Autonomy Mode:** `auto` *(Black-dice re-roll complete: `ep03-s02.mp4` regenerated in-app via 0-credit `Nano Banana 3` dice recolor + `Omni 1.2 Flash 720p 8s` `Video -> Frames` + 0-credit `1080p Upscaled` download, and `ep03-s05.mp4` reused from black-dice `ep02-s05.mp4` [`0 credits`]. Both passed 3-Frame Pose-Drift & Black-Dice QA! Live PRO balance: `332 credits` remaining.)*
 - **Audio Policy:** Ambient tabletop sound effects only (`No dialogue, no speech, no music, no text, no watermarks`). Thai TTS (`th-TH-NiwatNeural`) and local FFmpeg `libass` / Edge-headless overlays are layered in Phase 4.
 - **Mandatory Rules (`AGENTS.md` + `database/miniature_scale_reference.md`):**
   1. **Uploads/Images ONLY (NEVER `Characters`):** Never upload miniatures or keyframes into Flow's `Characters` tab.
@@ -29,8 +29,8 @@ RIGID PLASTIC STATUE LOCK: The Gundam Assemble miniature is a solid, glued, one-
 
 ---
 
-### `S02` — Stats & 2 Weapons Breakdown (`0:04–0:13` · Duration: `7.93s` · `1080×1920` · `24 credits` · Status: **`PASSED_QA`** · Local: `assets/ep03-visuals/clips/ep03-s02.mp4`)
-- **Start Keyframe:** `assets/ep03-visuals/keyframes/ep03-s02-start.jpg` (`ep03_s02_start.jpg`)
+### `S02` — Stats & 2 Weapons Breakdown (`0:04–0:13` · Duration: `8.00s` · `1080×1920` · `24 credits` · Status: **`PASSED_QA_BLACK_DICE`** · [Clip](https://flow.google.com/project/0fea28c8-2226-4f3e-ae7e-cbadb351e609/edit/5507b0b9-6e51-4ad3-a299-e5660470e638) · Local: `assets/ep03-visuals/clips/ep03-s02.mp4`)
+- **Start Keyframe:** `assets/ep03-visuals/keyframes/ep03-s02-start.jpg` (0-credit Flow `Nano Banana 3` black-dice edit: `Recolor dice to black plastic`)
 - **Video Type:** `Frames` (`Start` = `ep03_s02_start.jpg`, `End` = empty) · `9:16` · `Omni 1.2 Flash` · `720p` · `x1`
 - **Flow `Video -> Frames` Prompt:**
 ```text
@@ -65,8 +65,8 @@ RIGID PLASTIC STATUE LOCK: The Gundam Assemble miniature is a solid, glued, one-
 
 ---
 
-### `S05` — 22 VP Box-Only Kill Team (`0:32–0:40` · Status: `REUSED_PASSED_QA` · `0 credits` · Local: `assets/ep03-visuals/clips/ep03-s05.mp4`)
-- **Source:** Reused verified EP 02 3-unit kill team clip (`assets/ep02-visuals/clips/ep02-s05.mp4` — `ST01-U04` + `ST01-U06` + `ST01-U01`).
+### `S05` — 22 VP Box-Only Kill Team (`0:32–0:40` · Status: `REUSED_PASSED_QA_BLACK_DICE` · `0 credits` · Local: `assets/ep03-visuals/clips/ep03-s05.mp4`)
+- **Source:** Reused black-dice verified EP 02 3-unit kill team clip (`assets/ep02-visuals/clips/ep02-s05.mp4` — `ST01-U04` + `ST01-U06` + `ST01-U01`, 2 glossy black D10 dice).
 
 ---
 
