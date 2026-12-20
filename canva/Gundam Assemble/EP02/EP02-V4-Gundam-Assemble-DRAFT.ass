@@ -53,27 +53,27 @@ Dialogue: 1,0:00:22.12,0:00:23.47,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55
 Dialogue: 0,0:00:23.47,0:00:24.22,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}แถมยิงเข้า{\c&H00FFFFFF&}{\alpha&HFF&}\Nได้ฟรี Dash ที่ TL 0!
 Dialogue: 0,0:00:24.22,0:00:26.32,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}แถมยิงเข้า{\alpha&HFF&}\Nได้ฟรี Dash ที่ TL 0!
 Dialogue: 1,0:00:24.22,0:00:26.32,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}แถมยิงเข้า{\alpha&H00&}\N{\c&H0041B8F5&}ได้ฟรี Dash ที่ TL 0!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.62,0:00:27.71,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}สกิล 1 {\c&H00FFFFFF&}{\alpha&HFF&}Checkmate (1E)\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
-Dialogue: 0,0:00:27.71,0:00:29.88,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 1 {\alpha&HFF&}Checkmate (1E)\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
-Dialogue: 1,0:00:27.71,0:00:29.88,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 1 {\alpha&H00&}{\c&H0041B8F5&}Checkmate (1E){\c&H00FFFFFF&}{\alpha&HFF&}\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
-Dialogue: 0,0:00:29.88,0:00:31.13,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 1 Checkmate (1E){\alpha&HFF&}\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
-Dialogue: 1,0:00:29.88,0:00:31.13,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 1 Checkmate (1E){\alpha&H00&}\N{\c&H0041B8F5&}แม่น +2 {\c&H00FFFFFF&}{\alpha&HFF&}ลบอัปเกรด 1 ชิ้น
-Dialogue: 0,0:00:31.13,0:00:35.15,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}สกิล 1 Checkmate (1E)\Nแม่น +2 {\alpha&HFF&}ลบอัปเกรด 1 ชิ้น
-Dialogue: 1,0:00:31.13,0:00:35.15,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}สกิล 1 Checkmate (1E)\Nแม่น +2 {\alpha&H00&}{\c&H0041B8F5&}ลบอัปเกรด 1 ชิ้น{\c&H00FFFFFF&}
-Dialogue: 0,0:00:35.15,0:00:35.75,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}สกิล 2 {\c&H00FFFFFF&}{\alpha&HFF&}Three-Times Faster\Nเวลา Dash ไกลขึ้น +1 ช่อง
-Dialogue: 0,0:00:35.75,0:00:37.31,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 2 {\alpha&HFF&}Three-Times Faster\Nเวลา Dash ไกลขึ้น +1 ช่อง
-Dialogue: 1,0:00:35.75,0:00:37.31,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 2 {\alpha&H00&}{\c&H0041B8F5&}Three-Times Faster{\c&H00FFFFFF&}{\alpha&HFF&}\Nเวลา Dash ไกลขึ้น +1 ช่อง
-Dialogue: 0,0:00:37.31,0:00:38.17,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 2 Three-Times Faster{\alpha&HFF&}\Nเวลา Dash ไกลขึ้น +1 ช่อง
-Dialogue: 1,0:00:37.31,0:00:38.17,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 2 Three-Times Faster{\alpha&H00&}\N{\c&H0041B8F5&}เวลา Dash {\c&H00FFFFFF&}{\alpha&HFF&}ไกลขึ้น +1 ช่อง
-Dialogue: 0,0:00:38.17,0:00:40.42,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}สกิล 2 Three-Times Faster\Nเวลา Dash {\alpha&HFF&}ไกลขึ้น +1 ช่อง
-Dialogue: 1,0:00:38.17,0:00:40.42,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}สกิล 2 Three-Times Faster\Nเวลา Dash {\alpha&H00&}{\c&H0041B8F5&}ไกลขึ้น +1 ช่อง{\c&H00FFFFFF&}
-Dialogue: 0,0:00:40.42,0:00:41.13,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}สกิล 3 {\c&H00FFFFFF&}{\alpha&HFF&}Char Kick\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 0,0:00:41.13,0:00:42.05,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 3 {\alpha&HFF&}Char Kick\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 1,0:00:41.13,0:00:42.05,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 3 {\alpha&H00&}{\c&H0041B8F5&}Char Kick{\c&H00FFFFFF&}{\alpha&HFF&}\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 0,0:00:42.05,0:00:43.07,SubLine,,0,0,0,,{\an5\pos(480,1215)}สกิล 3 Char Kick{\alpha&HFF&}\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 1,0:00:42.05,0:00:43.07,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}สกิล 3 Char Kick{\alpha&H00&}\N{\c&H0041B8F5&}หลัง Dash {\c&H00FFFFFF&}{\alpha&HFF&}ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 0,0:00:43.07,0:00:46.26,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}สกิล 3 Char Kick\Nหลัง Dash {\alpha&HFF&}ฟรี 1 ดาเมจช่องติดกัน
-Dialogue: 1,0:00:43.07,0:00:46.26,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}สกิล 3 Char Kick\Nหลัง Dash {\alpha&H00&}{\c&H0041B8F5&}ฟรี 1 ดาเมจช่องติดกัน{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.62,0:00:27.71,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Ability 1 {\c&H00FFFFFF&}{\alpha&HFF&}Checkmate (1E)\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
+Dialogue: 0,0:00:27.71,0:00:29.88,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 1 {\alpha&HFF&}Checkmate (1E)\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
+Dialogue: 1,0:00:27.71,0:00:29.88,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 1 {\alpha&H00&}{\c&H0041B8F5&}Checkmate (1E){\c&H00FFFFFF&}{\alpha&HFF&}\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
+Dialogue: 0,0:00:29.88,0:00:31.13,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 1 Checkmate (1E){\alpha&HFF&}\Nแม่น +2 ลบอัปเกรด 1 ชิ้น
+Dialogue: 1,0:00:29.88,0:00:31.13,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 1 Checkmate (1E){\alpha&H00&}\N{\c&H0041B8F5&}แม่น +2 {\c&H00FFFFFF&}{\alpha&HFF&}ลบอัปเกรด 1 ชิ้น
+Dialogue: 0,0:00:31.13,0:00:35.15,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Ability 1 Checkmate (1E)\Nแม่น +2 {\alpha&HFF&}ลบอัปเกรด 1 ชิ้น
+Dialogue: 1,0:00:31.13,0:00:35.15,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Ability 1 Checkmate (1E)\Nแม่น +2 {\alpha&H00&}{\c&H0041B8F5&}ลบอัปเกรด 1 ชิ้น{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.15,0:00:35.75,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Ability 2 {\c&H00FFFFFF&}{\alpha&HFF&}Three-Times Faster\Nเวลา Dash ไกลขึ้น +1 ช่อง
+Dialogue: 0,0:00:35.75,0:00:37.31,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 2 {\alpha&HFF&}Three-Times Faster\Nเวลา Dash ไกลขึ้น +1 ช่อง
+Dialogue: 1,0:00:35.75,0:00:37.31,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 2 {\alpha&H00&}{\c&H0041B8F5&}Three-Times Faster{\c&H00FFFFFF&}{\alpha&HFF&}\Nเวลา Dash ไกลขึ้น +1 ช่อง
+Dialogue: 0,0:00:37.31,0:00:38.17,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 2 Three-Times Faster{\alpha&HFF&}\Nเวลา Dash ไกลขึ้น +1 ช่อง
+Dialogue: 1,0:00:37.31,0:00:38.17,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 2 Three-Times Faster{\alpha&H00&}\N{\c&H0041B8F5&}เวลา Dash {\c&H00FFFFFF&}{\alpha&HFF&}ไกลขึ้น +1 ช่อง
+Dialogue: 0,0:00:38.17,0:00:40.42,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Ability 2 Three-Times Faster\Nเวลา Dash {\alpha&HFF&}ไกลขึ้น +1 ช่อง
+Dialogue: 1,0:00:38.17,0:00:40.42,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Ability 2 Three-Times Faster\Nเวลา Dash {\alpha&H00&}{\c&H0041B8F5&}ไกลขึ้น +1 ช่อง{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.42,0:00:41.13,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Ability 3 {\c&H00FFFFFF&}{\alpha&HFF&}Char Kick\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 0,0:00:41.13,0:00:42.05,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 3 {\alpha&HFF&}Char Kick\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 1,0:00:41.13,0:00:42.05,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 3 {\alpha&H00&}{\c&H0041B8F5&}Char Kick{\c&H00FFFFFF&}{\alpha&HFF&}\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 0,0:00:42.05,0:00:43.07,SubLine,,0,0,0,,{\an5\pos(480,1215)}Ability 3 Char Kick{\alpha&HFF&}\Nหลัง Dash ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 1,0:00:42.05,0:00:43.07,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Ability 3 Char Kick{\alpha&H00&}\N{\c&H0041B8F5&}หลัง Dash {\c&H00FFFFFF&}{\alpha&HFF&}ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 0,0:00:43.07,0:00:46.26,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Ability 3 Char Kick\Nหลัง Dash {\alpha&HFF&}ฟรี 1 ดาเมจช่องติดกัน
+Dialogue: 1,0:00:43.07,0:00:46.26,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Ability 3 Char Kick\Nหลัง Dash {\alpha&H00&}{\c&H0041B8F5&}ฟรี 1 ดาเมจช่องติดกัน{\c&H00FFFFFF&}
 Dialogue: 0,0:00:46.26,0:00:47.44,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}คอมโบ: อ้อมข้าง {\c&H00FFFFFF&}{\alpha&HFF&}กด Checkmate\Nยิง Bazooka เอาฟรี Dash
 Dialogue: 0,0:00:47.44,0:00:48.33,SubLine,,0,0,0,,{\an5\pos(480,1215)}คอมโบ: อ้อมข้าง {\alpha&HFF&}กด Checkmate\Nยิง Bazooka เอาฟรี Dash
 Dialogue: 1,0:00:47.44,0:00:48.33,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}คอมโบ: อ้อมข้าง {\alpha&H00&}{\c&H0041B8F5&}กด Checkmate{\c&H00FFFFFF&}{\alpha&HFF&}\Nยิง Bazooka เอาฟรี Dash

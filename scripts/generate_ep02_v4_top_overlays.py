@@ -25,6 +25,9 @@ EDGE_CANDIDATES = [
     Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
     Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
     Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+    Path("/usr/bin/google-chrome"),
+    Path("/usr/bin/chromium"),
+    Path("/usr/bin/chromium-browser"),
 ]
 
 
@@ -32,6 +35,9 @@ def find_browser() -> Path:
     for p in EDGE_CANDIDATES:
         if p.exists():
             return p
+    which = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("msedge")
+    if which:
+        return Path(which)
     raise FileNotFoundError("Microsoft Edge or Chrome not found.")
 
 
@@ -149,7 +155,7 @@ SCENES: list[dict[str, object]] = [
     },
     {
         "filename": "ep02-v4-top-s03.png",
-        "title": '3 สกิลเด็ด →<br>สูตรคอมโบ<span class="hl-gold">เตะฟรี!</span>',
+        "title": '3 Ability เด็ด →<br>สูตรคอมโบ<span class="hl-gold">เตะฟรี!</span>',
         "sub": "1. Checkmate · 2. Three-Times Faster · 3. Char Kick",
         "band1_top": 130,
         "title_size": 52,
