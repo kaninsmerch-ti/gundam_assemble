@@ -30,7 +30,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 2.35,
+          "end": 2.26,
           "anim": "frame0",
           "chunks": [
             "เปิดกล่อง ST01",
@@ -40,8 +40,8 @@
           "text": "เปิดกล่อง ST01 ใน Gundam Assemble"
         },
         {
-          "start": 2.35,
-          "end": 3.95,
+          "start": 2.26,
+          "end": 3.79,
           "anim": "pop",
           "chunks": [
             "หลายคนมองข้าม",
@@ -51,8 +51,8 @@
           "text": "หลายคนมองข้าม Gundam Vidar"
         },
         {
-          "start": 3.95,
-          "end": 7.20,
+          "start": 3.79,
+          "end": 7.29,
           "anim": "pop",
           "chunks": [
             "แต่หุ่น 7 VP ตัวนี้",
@@ -63,7 +63,7 @@
           "text": "แต่หุ่น 7 VP ตัวนี้ เก่งติด S-Tier ไวสุดในกล่อง!"
         },
         {
-          "start": 7.20,
+          "start": 7.29,
           "end": null,
           "anim": "pop",
           "chunks": [
@@ -308,7 +308,7 @@
       "ass_subs": [
         {
           "start": 0.0,
-          "end": 2.25,
+          "end": 2.22,
           "anim": "pop",
           "chunks": [
             "จัดทีม 22 VP",
@@ -318,8 +318,8 @@
           "text": "จัดทีม 22 VP ในกล่อง ST01"
         },
         {
-          "start": 2.25,
-          "end": 5.15,
+          "start": 2.22,
+          "end": 5.16,
           "anim": "pop",
           "chunks": [
             "RX-78-2 เดินยึดจุด",
@@ -329,8 +329,8 @@
           "text": "RX-78-2 เดินยึดจุด เปิด Ability Type-E"
         },
         {
-          "start": 5.15,
-          "end": 9.20,
+          "start": 5.16,
+          "end": 9.41,
           "anim": "pop",
           "chunks": [
             "Char's Zaku II ",
@@ -342,7 +342,7 @@
           "text": "Char's Zaku II แปะ Fracture ส่ง Vidar ฟันปิดเกม!"
         },
         {
-          "start": 9.20,
+          "start": 9.41,
           "end": null,
           "anim": "pop",
           "chunks": [

@@ -21,13 +21,15 @@ TRIM_DIR = AUDIO_DIR / "trimmed"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 
-async def generate_tts() -> None:
+async def generate_tts(target_scene: str | None = None) -> None:
     import edge_tts
 
     data = json.loads(STORYLINE_PATH.read_text(encoding="utf-8"))
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     for sc in data["scenes"]:
         sid = sc["id"].lower()
+        if target_scene and sid != target_scene.lower():
+            continue
         text = sc["vo_phonetic"]
         mp3_path = AUDIO_DIR / f"ep03_{sid}.mp3"
         vtt_path = AUDIO_DIR / f"ep03_{sid}.vtt"
@@ -43,11 +45,13 @@ async def generate_tts() -> None:
         print(f"TTS OK: {mp3_path.name} ({mp3_path.stat().st_size:,} bytes)")
 
 
-def trim_and_analyze() -> None:
+def trim_and_analyze(target_scene: str | None = None) -> None:
     TRIM_DIR.mkdir(parents=True, exist_ok=True)
     data = json.loads(STORYLINE_PATH.read_text(encoding="utf-8"))
     for sc in data["scenes"]:
         sid = sc["id"].lower()
+        if target_scene and sid != target_scene.lower():
+            continue
         mp3_path = AUDIO_DIR / f"ep03_{sid}.mp3"
         wav_path = TRIM_DIR / f"ep03_{sid}_trim.wav"
         subprocess.run(
@@ -82,16 +86,17 @@ def trim_and_analyze() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--scene", help="Optional single scene ID (e.g., s01) to synthesize/trim.")
     parser.add_argument("--tts-only", action="store_true")
     parser.add_argument("--trim-only", action="store_true")
     args = parser.parse_args()
     if args.tts_only:
-        asyncio.run(generate_tts())
+        asyncio.run(generate_tts(args.scene))
     elif args.trim_only:
-        trim_and_analyze()
+        trim_and_analyze(args.scene)
     else:
-        asyncio.run(generate_tts())
-        trim_and_analyze()
+        asyncio.run(generate_tts(args.scene))
+        trim_and_analyze(args.scene)
 
 
 if __name__ == "__main__":

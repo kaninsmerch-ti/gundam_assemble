@@ -36,8 +36,8 @@
       "lower_callout": "Checkmate ลบอัปเกรด -> Bazooka 7 เต๋า -> ฟรี Dash + Char Kick +1 Dmg",
       "vo_thai": "ตัวนี้ค่าแต้มแค่ 7 VP เริ่ม Timeline 2 เป็นสายป่วนที่เร็วกว่าชาวบ้าน 3 เท่า แดชไกลขึ้น 1 ช่อง — กด Checkmate ลบอัปเกรดศัตรู ยิงบาซูก้า 7 เต๋า พอยิงโดนได้แดชฟรี Timeline 0 พุ่งเตะ Char Kick แถมอีก 1 ดาเมจ!",
       "vo_phonetic": "ตัวนี้ค่าแต้มแค่เจ็ดวีพี เริ่มไทม์ไลน์สอง เป็นสายป่วนที่เร็วกว่าชาวบ้านสามเท่า แดชไกลขึ้นหนึ่งช่อง — คอมโบทีเด็ดคือกดเช็คเมตลบอัปเกรดศัตรู แล้วยิงบาซูก้าเจ็ดเต๋า พอยิงโดนปุ๊บได้แดชฟรีไทม์ไลน์ศูนย์ พุ่งเข้าไปเตะชาร์คิกแถมฟรีอีกหนึ่งดาเมจ!",
-      "props": "Solo ST01-U04 Char's Zaku II + adult hobbyist fingers (~17mm width) pinching black hex base + 2 glossy 20mm red/amber D10 dice (no extra miniatures)",
-      "camera_plan": "Overhead-angled tabletop follow: hand slides intact rigid Char's Zaku II hex base across 3 hex tiles while 2 D10 dice roll onto mat."
+      "props": "Solo ST01-U04 Char's Zaku II + adult hobbyist fingers (~17mm width) pinching black hex base + 2 glossy 20mm black D10 dice (no extra miniatures)",
+      "camera_plan": "Overhead-angled tabletop follow: hand slides intact rigid Char's Zaku II hex base across 3 hex tiles while 2 glossy black D10 dice roll onto mat."
     },
     {
       "id": "S03",
@@ -53,7 +53,7 @@
       "lower_callout": "ข้อดี: คุ้ม 7 VP · ลบอัปเกรด + แปะ Fracture | ระวัง: HP 12 บาง + ใช้ 1E",
       "vo_thai": "ชั่งน้ำหนักตรงๆ — ข้อดีคือถูกแค่ 7 VP ป่วนได้ทุกทีม ทั้งลบอัปเกรดทั้งแปะ Fracture ให้เพื่อนปิดเกม! แต่ข้อควรระวังคือเลือดแค่ 12 บางมาก ห้ามพุ่งเดี่ยวกลางวง และ Checkmate ต้องเก็บ 1 Energy ไว้ก่อนครับ",
       "vo_phonetic": "ชั่งน้ำหนักตรงๆ — ข้อดีคือถูกแค่เจ็ดวีพี ป่วนได้ทุกทีม ทั้งลบอัปเกรดทั้งแปะแฟร็กเจอร์ให้เพื่อนปิดเกม! แต่ข้อควรระวังคือเลือดแค่สิบสองบางมาก ห้ามพุ่งเดี่ยวเข้าไปกลางวง และอะบิลิตี้เช็คเมตต้องเก็บหนึ่งเอ็นเนอร์จี้ไว้ก่อนครับ",
-      "props": "Solo ST01-U04 Char's Zaku II macro + TO01 yellow lightning Energy & orange Damage tokens + 20mm amber D10 die + 44mm paint jar blurred behind",
+      "props": "Solo ST01-U04 Char's Zaku II macro + TO01 yellow lightning Energy & orange Damage tokens + 20mm glossy black D10 die + 44mm paint jar blurred behind",
       "camera_plan": "Slow 15-degree macro arc around static Char's Zaku II and TO01 acrylic tokens."
     },
     {
@@ -90,7 +90,7 @@
       "vo_thai": "สูตรจัดทีม 3 ตัวจบในกล่อง ST01: ใส่แซ็คชาร์คู่กับ Gundam Vidar และ RX-78-2 ชาร์วิ่งเปิดแปะ Fracture ให้วิดาร์ฟัน 8 เต๋าปิดเกม! ถ้าอัปเกรดกล่องเสริม จับคู่ Zeong จาก DX01 ชาร์คิกแรงขึ้นเป็น 2 ดาเมจ หรือคู่ทีม EX02 Aerial ก็ติดเมต้าเลย!",
       "vo_phonetic": "สูตรจัดทีมสามตัวจบในกล่องเอสทีศูนย์หนึ่ง: ใส่แซ็คชาร์คู่กับกันดั้มวิดาร์และอาร์เอ็กซ์เจ็ดแปด ชาร์วิ่งเปิดแปะแฟร็กเจอร์ให้วิดาร์มาฟันแปดเต๋าปิดเกม! ถ้าอัปเกรดกล่องเสริม จับคู่ซิอองก์จากดีเอ็กซ์ศูนย์หนึ่ง ชาร์คิกจะแรงขึ้นเป็นสองดาเมจ หรือคู่ทีมอีเอ็กซ์ศูนย์สองแอเรียลก็ติดเมต้าเลย!",
       "props": "Exact 3-unit ST01 triangle on dark hex mat: Char's Zaku II (65mm) front-left, RX-78-2 (69mm) center-back, Gundam Vidar (93mm) front-right + TE01 terrain behind",
-      "camera_plan": "Steady straight-in center push-in with shallow rack focus from foreground D10 dice onto the exact 3 static miniatures (no pan)."
+      "camera_plan": "Steady straight-in center push-in with shallow rack focus from foreground glossy black D10 dice onto the exact 3 static miniatures (no pan)."
     },
     {
       "id": "S06",

@@ -6,123 +6,123 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: SubLine,Prompt SemiBold,62,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,5.0,3.0,5,85,205,0,1
+Style: SubLine,Prompt SemiBold,70,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,6.0,3.5,5,85,205,0,1
 Style: SubBox,Prompt SemiBold,58,&H00FFFFFF,&H000000FF,&H440A0C10,&H440A0C10,0,0,0,0,100,100,0,0,3,16.0,0.0,5,85,205,0,1
-Style: SubClimax,Kanit ExtraBold,76,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,1,6.0,3.5,5,85,205,0,1
+Style: SubClimax,Kanit ExtraBold,82,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,1,6.5,4.0,5,85,205,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.84,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}{\c&H0041B8F5&}เปิดกล่อง ST01{\c&H00FFFFFF&}{\1a&HFF&}\Nใน Gundam Assemble
-Dialogue: 0,0:00:00.84,0:00:02.35,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เปิดกล่อง ST01{\1a&HFF&}\Nใน Gundam Assemble
-Dialogue: 1,0:00:00.84,0:00:02.35,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เปิดกล่อง ST01{\1a&H00&}\N{\c&H0041B8F5&}ใน Gundam Assemble{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.35,0:00:03.03,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}หลายคนมองข้าม{\c&H00FFFFFF&}{\1a&HFF&}\NGundam Vidar
-Dialogue: 0,0:00:03.03,0:00:03.95,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}หลายคนมองข้าม{\1a&HFF&}\NGundam Vidar
-Dialogue: 1,0:00:03.03,0:00:03.95,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}หลายคนมองข้าม{\1a&H00&}\N{\c&H0041B8F5&}Gundam Vidar{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.95,0:00:05.03,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}แต่หุ่น 7 VP ตัวนี้{\c&H00FFFFFF&}{\1a&HFF&}\Nเก่งติด S-Tier ไวสุดในกล่อง!
-Dialogue: 0,0:00:05.03,0:00:05.88,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}แต่หุ่น 7 VP ตัวนี้{\1a&HFF&}\Nเก่งติด S-Tier ไวสุดในกล่อง!
-Dialogue: 1,0:00:05.03,0:00:05.88,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}แต่หุ่น 7 VP ตัวนี้{\1a&H00&}\N{\c&H0041B8F5&}เก่งติด S-Tier {\c&H00FFFFFF&}{\1a&HFF&}ไวสุดในกล่อง!
-Dialogue: 0,0:00:05.88,0:00:07.20,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}แต่หุ่น 7 VP ตัวนี้\Nเก่งติด S-Tier {\1a&HFF&}ไวสุดในกล่อง!
-Dialogue: 1,0:00:05.88,0:00:07.20,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}แต่หุ่น 7 VP ตัวนี้\Nเก่งติด S-Tier {\1a&H00&}{\c&H0041B8F5&}ไวสุดในกล่อง!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.20,0:00:07.63,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}มาดูสแตต{\c&H00FFFFFF&}{\1a&HFF&}กับ Ability กันครับ
-Dialogue: 0,0:00:07.63,0:00:08.63,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}มาดูสแตต{\1a&HFF&}กับ Ability กันครับ
-Dialogue: 1,0:00:07.63,0:00:08.63,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}มาดูสแตต{\1a&H00&}{\c&H0041B8F5&}กับ Ability กันครับ{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.77,0:00:09.79,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เริ่มที่สแตตก่อนเลย:{\c&H00FFFFFF&}{\1a&HFF&}\Nเลือด 13 ราคาแค่ 7 VP
-Dialogue: 0,0:00:09.79,0:00:10.25,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เริ่มที่สแตตก่อนเลย:{\1a&HFF&}\Nเลือด 13 ราคาแค่ 7 VP
-Dialogue: 1,0:00:09.79,0:00:10.25,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เริ่มที่สแตตก่อนเลย:{\1a&H00&}\N{\c&H0041B8F5&}เลือด 13 {\c&H00FFFFFF&}{\1a&HFF&}ราคาแค่ 7 VP
-Dialogue: 0,0:00:10.25,0:00:11.32,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เริ่มที่สแตตก่อนเลย:\Nเลือด 13 {\1a&HFF&}ราคาแค่ 7 VP
-Dialogue: 1,0:00:10.25,0:00:11.32,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เริ่มที่สแตตก่อนเลย:\Nเลือด 13 {\1a&H00&}{\c&H0041B8F5&}ราคาแค่ 7 VP{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.32,0:00:12.30,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เริ่มที่ Timeline 1{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินเปิดก่อนใครในกล่อง!
-Dialogue: 0,0:00:12.30,0:00:13.97,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เริ่มที่ Timeline 1{\1a&HFF&}\Nเดินเปิดก่อนใครในกล่อง!
-Dialogue: 1,0:00:12.30,0:00:13.97,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เริ่มที่ Timeline 1{\1a&H00&}\N{\c&H0041B8F5&}เดินเปิดก่อนใครในกล่อง!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.97,0:00:15.72,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}อาวุธแรก Handguns 3 เต๋า{\c&H00FFFFFF&}{\1a&HFF&}\Nยิงเข้ายิงซ้ำฟรี TL 0
-Dialogue: 0,0:00:15.72,0:00:16.23,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}อาวุธแรก Handguns 3 เต๋า{\1a&HFF&}\Nยิงเข้ายิงซ้ำฟรี TL 0
-Dialogue: 1,0:00:15.72,0:00:16.23,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}อาวุธแรก Handguns 3 เต๋า{\1a&H00&}\N{\c&H0041B8F5&}ยิงเข้า{\c&H00FFFFFF&}{\1a&HFF&}ยิงซ้ำฟรี TL 0
-Dialogue: 0,0:00:16.23,0:00:17.97,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}อาวุธแรก Handguns 3 เต๋า\Nยิงเข้า{\1a&HFF&}ยิงซ้ำฟรี TL 0
-Dialogue: 1,0:00:16.23,0:00:17.97,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}อาวุธแรก Handguns 3 เต๋า\Nยิงเข้า{\1a&H00&}{\c&H0041B8F5&}ยิงซ้ำฟรี TL 0{\c&H00FFFFFF&}
-Dialogue: 0,0:00:17.97,0:00:18.68,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}Burst Saber
-Dialogue: 0,0:00:18.68,0:00:20.17,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ฟันประชิด {\c&H0041B8F5&}8 เต๋า!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:20.17,0:00:20.41,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ติดคริ{\c&H00FFFFFF&}{\1a&HFF&}บวกอีก 2 ดาเมจ!
-Dialogue: 0,0:00:20.41,0:00:21.19,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ติดคริ{\1a&HFF&}บวกอีก 2 ดาเมจ!
-Dialogue: 1,0:00:20.41,0:00:21.19,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ติดคริ{\1a&H00&}{\c&H0041B8F5&}บวกอีก 2 ดาเมจ!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:21.33,0:00:22.33,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ต่อด้วย 2 Ability:{\c&H00FFFFFF&}{\1a&HFF&}\Nถ้าทีมเราคุมครบ 2 จุด
-Dialogue: 0,0:00:22.33,0:00:23.98,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ต่อด้วย 2 Ability:{\1a&HFF&}\Nถ้าทีมเราคุมครบ 2 จุด
-Dialogue: 1,0:00:22.33,0:00:23.98,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ต่อด้วย 2 Ability:{\1a&H00&}\N{\c&H0041B8F5&}ถ้าทีมเราคุมครบ 2 จุด{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.98,0:00:24.62,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}กด Type-E {\c&H00FFFFFF&}{\1a&HFF&}เดินฟรี 2 ช่อง\Nแถมบวกอีก 1 เต๋า
-Dialogue: 0,0:00:24.62,0:00:25.51,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}กด Type-E {\1a&HFF&}เดินฟรี 2 ช่อง\Nแถมบวกอีก 1 เต๋า
-Dialogue: 1,0:00:24.62,0:00:25.51,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}กด Type-E {\1a&H00&}{\c&H0041B8F5&}เดินฟรี 2 ช่อง{\c&H00FFFFFF&}{\1a&HFF&}\Nแถมบวกอีก 1 เต๋า
-Dialogue: 0,0:00:25.51,0:00:27.08,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}กด Type-E เดินฟรี 2 ช่อง{\1a&HFF&}\Nแถมบวกอีก 1 เต๋า
-Dialogue: 1,0:00:25.51,0:00:27.08,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}กด Type-E เดินฟรี 2 ช่อง{\1a&H00&}\N{\c&H0041B8F5&}แถมบวกอีก 1 เต๋า{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.08,0:00:27.83,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}จ่าย 1 Energy {\c&H00FFFFFF&}{\1a&HFF&}Hunter's Edge\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
-Dialogue: 0,0:00:27.83,0:00:28.52,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}จ่าย 1 Energy {\1a&HFF&}Hunter's Edge\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
-Dialogue: 1,0:00:27.83,0:00:28.52,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}จ่าย 1 Energy {\1a&H00&}{\c&H0041B8F5&}Hunter's Edge{\c&H00FFFFFF&}{\1a&HFF&}\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
-Dialogue: 0,0:00:28.52,0:00:29.54,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}จ่าย 1 Energy Hunter's Edge{\1a&HFF&}\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
-Dialogue: 1,0:00:28.52,0:00:29.54,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}จ่าย 1 Energy Hunter's Edge{\1a&H00&}\N{\c&H0041B8F5&}ผลักหลุดจุด 2 ช่อง {\c&H00FFFFFF&}{\1a&HFF&}+1 Dmg!
-Dialogue: 0,0:00:29.54,0:00:30.53,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}จ่าย 1 Energy Hunter's Edge\Nผลักหลุดจุด 2 ช่อง {\1a&HFF&}+1 Dmg!
-Dialogue: 1,0:00:29.54,0:00:30.53,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}จ่าย 1 Energy Hunter's Edge\Nผลักหลุดจุด 2 ช่อง {\1a&H00&}{\c&H0041B8F5&}+1 Dmg!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.53,0:00:31.29,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}โกงตรง 7 VP {\c&H00FFFFFF&}{\1a&HFF&}แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
-Dialogue: 0,0:00:31.29,0:00:31.99,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}โกงตรง 7 VP {\1a&HFF&}แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
-Dialogue: 1,0:00:31.29,0:00:31.99,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}โกงตรง 7 VP {\1a&H00&}{\c&H0041B8F5&}แต่ทำได้ครบ{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
-Dialogue: 0,0:00:31.99,0:00:33.14,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}โกงตรง 7 VP แต่ทำได้ครบ{\1a&HFF&}\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
-Dialogue: 1,0:00:31.99,0:00:33.14,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}โกงตรง 7 VP แต่ทำได้ครบ{\1a&H00&}\N{\c&H0041B8F5&}เดินไว · ยิงเบิ้ล {\c&H00FFFFFF&}{\1a&HFF&}· คุมจุด · 9 เต๋า
-Dialogue: 0,0:00:33.14,0:00:35.03,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}โกงตรง 7 VP แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล {\1a&HFF&}· คุมจุด · 9 เต๋า
-Dialogue: 1,0:00:33.14,0:00:35.03,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}โกงตรง 7 VP แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล {\1a&H00&}{\c&H0041B8F5&}· คุมจุด · 9 เต๋า{\c&H00FFFFFF&}
-Dialogue: 0,0:00:35.03,0:00:35.64,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ข้อเสียเดียว{\c&H00FFFFFF&}{\1a&HFF&}คือไม่มี Hover\Nแถมดาบกิน TL 4 ครับ
-Dialogue: 0,0:00:35.64,0:00:36.35,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ข้อเสียเดียว{\1a&HFF&}คือไม่มี Hover\Nแถมดาบกิน TL 4 ครับ
-Dialogue: 1,0:00:35.64,0:00:36.35,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ข้อเสียเดียว{\1a&H00&}{\c&H0041B8F5&}คือไม่มี Hover{\c&H00FFFFFF&}{\1a&HFF&}\Nแถมดาบกิน TL 4 ครับ
-Dialogue: 0,0:00:36.35,0:00:37.82,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ข้อเสียเดียวคือไม่มี Hover{\1a&HFF&}\Nแถมดาบกิน TL 4 ครับ
-Dialogue: 1,0:00:36.35,0:00:37.82,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ข้อเสียเดียวคือไม่มี Hover{\1a&H00&}\N{\c&H0041B8F5&}แถมดาบกิน TL 4 ครับ{\c&H00FFFFFF&}
-Dialogue: 0,0:00:37.96,0:00:39.12,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}การ์ดคู่ใจในกล่อง ST01{\c&H00FFFFFF&}{\alpha&HFF&}\Nหยิบ 3 ใบนี้เลย!
-Dialogue: 0,0:00:39.12,0:00:40.41,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}การ์ดคู่ใจในกล่อง ST01{\alpha&HFF&}\Nหยิบ 3 ใบนี้เลย!
-Dialogue: 1,0:00:39.12,0:00:40.41,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}การ์ดคู่ใจในกล่อง ST01{\alpha&H00&}\N{\c&H0041B8F5&}หยิบ 3 ใบนี้เลย!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:40.41,0:00:41.61,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Claiming Vengeance: {\c&H00FFFFFF&}{\alpha&HFF&}ยิงระยะ 3\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
-Dialogue: 0,0:00:41.61,0:00:42.15,SubLine,,0,0,0,,{\an5\pos(480,1215)}Claiming Vengeance: {\alpha&HFF&}ยิงระยะ 3\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
-Dialogue: 1,0:00:41.61,0:00:42.15,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Claiming Vengeance: {\alpha&H00&}{\c&H0041B8F5&}ยิงระยะ 3{\c&H00FFFFFF&}{\alpha&HFF&}\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
-Dialogue: 0,0:00:42.15,0:00:43.05,SubLine,,0,0,0,,{\an5\pos(480,1215)}Claiming Vengeance: ยิงระยะ 3{\alpha&HFF&}\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
-Dialogue: 1,0:00:42.15,0:00:43.05,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Claiming Vengeance: ยิงระยะ 3{\alpha&H00&}\N{\c&H0041B8F5&}ยึดจุดศัตรูฟรี {\c&H00FFFFFF&}{\alpha&HFF&}+ คริปลดอาวุธ!
-Dialogue: 0,0:00:43.05,0:00:44.66,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Claiming Vengeance: ยิงระยะ 3\Nยึดจุดศัตรูฟรี {\alpha&HFF&}+ คริปลดอาวุธ!
-Dialogue: 1,0:00:43.05,0:00:44.66,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Claiming Vengeance: ยิงระยะ 3\Nยึดจุดศัตรูฟรี {\alpha&H00&}{\c&H0041B8F5&}+ คริปลดอาวุธ!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:44.66,0:00:45.41,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Limiter Release: {\c&H00FFFFFF&}{\alpha&HFF&}บวก 3 เต๋า\Nดัน Burst Saber ถึง 12 เต๋า!
-Dialogue: 0,0:00:45.41,0:00:45.85,SubLine,,0,0,0,,{\an5\pos(480,1215)}Limiter Release: {\alpha&HFF&}บวก 3 เต๋า\Nดัน Burst Saber ถึง 12 เต๋า!
-Dialogue: 1,0:00:45.41,0:00:45.85,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Limiter Release: {\alpha&H00&}{\c&H0041B8F5&}บวก 3 เต๋า{\c&H00FFFFFF&}{\alpha&HFF&}\Nดัน Burst Saber ถึง 12 เต๋า!
-Dialogue: 0,0:00:45.85,0:00:46.55,SubLine,,0,0,0,,{\an5\pos(480,1215)}Limiter Release: บวก 3 เต๋า{\alpha&HFF&}\Nดัน Burst Saber ถึง 12 เต๋า!
-Dialogue: 1,0:00:45.85,0:00:46.55,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Limiter Release: บวก 3 เต๋า{\alpha&H00&}\N{\c&H0041B8F5&}ดัน Burst Saber {\c&H00FFFFFF&}{\alpha&HFF&}ถึง 12 เต๋า!
-Dialogue: 0,0:00:46.55,0:00:47.61,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Limiter Release: บวก 3 เต๋า\Nดัน Burst Saber {\alpha&HFF&}ถึง 12 เต๋า!
-Dialogue: 1,0:00:46.55,0:00:47.61,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Limiter Release: บวก 3 เต๋า\Nดัน Burst Saber {\alpha&H00&}{\c&H0041B8F5&}ถึง 12 เต๋า!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:47.61,0:00:48.33,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}กับ Armor Shatter{\c&H00FFFFFF&}{\alpha&HFF&}\Nแปะ Fracture ก่อนฟันปิดเกม!
-Dialogue: 0,0:00:48.33,0:00:48.88,SubLine,,0,0,0,,{\an5\pos(480,1215)}กับ Armor Shatter{\alpha&HFF&}\Nแปะ Fracture ก่อนฟันปิดเกม!
-Dialogue: 1,0:00:48.33,0:00:48.88,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}กับ Armor Shatter{\alpha&H00&}\N{\c&H0041B8F5&}แปะ Fracture {\c&H00FFFFFF&}{\alpha&HFF&}ก่อนฟันปิดเกม!
-Dialogue: 0,0:00:48.88,0:00:49.89,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}กับ Armor Shatter\Nแปะ Fracture {\alpha&HFF&}ก่อนฟันปิดเกม!
-Dialogue: 1,0:00:48.88,0:00:49.89,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}กับ Armor Shatter\Nแปะ Fracture {\alpha&H00&}{\c&H0041B8F5&}ก่อนฟันปิดเกม!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:50.03,0:00:50.95,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}จัดทีม 22 VP{\c&H00FFFFFF&}{\1a&HFF&}\Nในกล่อง ST01
-Dialogue: 0,0:00:50.95,0:00:52.28,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}จัดทีม 22 VP{\1a&HFF&}\Nในกล่อง ST01
-Dialogue: 1,0:00:50.95,0:00:52.28,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}จัดทีม 22 VP{\1a&H00&}\N{\c&H0041B8F5&}ในกล่อง ST01{\c&H00FFFFFF&}
-Dialogue: 0,0:00:52.28,0:00:53.58,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}RX-78-2 เดินยึดจุด{\c&H00FFFFFF&}{\1a&HFF&}\Nเปิด Ability Type-E
-Dialogue: 0,0:00:53.58,0:00:55.18,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}RX-78-2 เดินยึดจุด{\1a&HFF&}\Nเปิด Ability Type-E
-Dialogue: 1,0:00:53.58,0:00:55.18,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}RX-78-2 เดินยึดจุด{\1a&H00&}\N{\c&H0041B8F5&}เปิด Ability Type-E{\c&H00FFFFFF&}
-Dialogue: 0,0:00:55.18,0:00:56.24,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}Char's Zaku II {\c&H00FFFFFF&}{\1a&HFF&}แปะ Fracture\Nส่ง Vidar ฟันปิดเกม!
-Dialogue: 0,0:00:56.24,0:00:57.09,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}Char's Zaku II {\1a&HFF&}แปะ Fracture\Nส่ง Vidar ฟันปิดเกม!
-Dialogue: 1,0:00:56.24,0:00:57.09,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}Char's Zaku II {\1a&H00&}{\c&H0041B8F5&}แปะ Fracture{\c&H00FFFFFF&}{\1a&HFF&}\Nส่ง Vidar ฟันปิดเกม!
-Dialogue: 0,0:00:57.09,0:00:57.79,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}Char's Zaku II แปะ Fracture{\1a&HFF&}\Nส่ง Vidar ฟันปิดเกม!
-Dialogue: 1,0:00:57.09,0:00:57.79,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}Char's Zaku II แปะ Fracture{\1a&H00&}\N{\c&H0041B8F5&}ส่ง Vidar {\c&H00FFFFFF&}{\1a&HFF&}ฟันปิดเกม!
-Dialogue: 0,0:00:57.79,0:00:59.23,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}Char's Zaku II แปะ Fracture\Nส่ง Vidar {\1a&HFF&}ฟันปิดเกม!
-Dialogue: 1,0:00:57.79,0:00:59.23,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}Char's Zaku II แปะ Fracture\Nส่ง Vidar {\1a&H00&}{\c&H0041B8F5&}ฟันปิดเกม!{\c&H00FFFFFF&}
-Dialogue: 0,0:00:59.23,0:01:00.53,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ถ้ามีกล่องเสริม DX01{\c&H00FFFFFF&}{\1a&HFF&}\Nจับคู่ Guncannon ยิ่งป่วน!
-Dialogue: 0,0:01:00.53,0:01:01.64,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ถ้ามีกล่องเสริม DX01{\1a&HFF&}\Nจับคู่ Guncannon ยิ่งป่วน!
-Dialogue: 1,0:01:00.53,0:01:01.64,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ถ้ามีกล่องเสริม DX01{\1a&H00&}\N{\c&H0041B8F5&}จับคู่ Guncannon {\c&H00FFFFFF&}{\1a&HFF&}ยิ่งป่วน!
-Dialogue: 0,0:01:01.64,0:01:02.89,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ถ้ามีกล่องเสริม DX01\Nจับคู่ Guncannon {\1a&HFF&}ยิ่งป่วน!
-Dialogue: 1,0:01:01.64,0:01:02.89,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ถ้ามีกล่องเสริม DX01\Nจับคู่ Guncannon {\1a&H00&}{\c&H0041B8F5&}ยิ่งป่วน!{\c&H00FFFFFF&}
-Dialogue: 0,0:01:03.03,0:01:04.13,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}Gundam Vidar
-Dialogue: 0,0:01:04.13,0:01:05.33,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ระดับ {\c&H0041B8F5&}S-TIER
-Dialogue: 0,0:01:05.33,0:01:06.73,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ใน 7 VP!{\c&H00FFFFFF&}
-Dialogue: 0,0:01:06.73,0:01:07.79,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ครบเครื่องสุดใน ST01{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินไว · ขโมยจุด · ฟันปิดเกมโหด!
-Dialogue: 0,0:01:07.79,0:01:08.68,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ครบเครื่องสุดใน ST01{\1a&HFF&}\Nเดินไว · ขโมยจุด · ฟันปิดเกมโหด!
-Dialogue: 1,0:01:07.79,0:01:08.68,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ครบเครื่องสุดใน ST01{\1a&H00&}\N{\c&H0041B8F5&}เดินไว · ขโมยจุด {\c&H00FFFFFF&}{\1a&HFF&}· ฟันปิดเกมโหด!
-Dialogue: 0,0:01:08.68,0:01:10.08,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ครบเครื่องสุดใน ST01\Nเดินไว · ขโมยจุด {\1a&HFF&}· ฟันปิดเกมโหด!
-Dialogue: 1,0:01:08.68,0:01:10.08,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ครบเครื่องสุดใน ST01\Nเดินไว · ขโมยจุด {\1a&H00&}{\c&H0041B8F5&}· ฟันปิดเกมโหด!{\c&H00FFFFFF&}
-Dialogue: 0,0:01:10.08,0:01:10.69,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เซฟคลิปนี้{\c&H00FFFFFF&}{\1a&HFF&}ไว้เปิดดู\Nตอนจัดทีม ST01 ตาหน้าเลย!
-Dialogue: 0,0:01:10.69,0:01:11.23,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เซฟคลิปนี้{\1a&HFF&}ไว้เปิดดู\Nตอนจัดทีม ST01 ตาหน้าเลย!
-Dialogue: 1,0:01:10.69,0:01:11.23,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เซฟคลิปนี้{\1a&H00&}{\c&H0041B8F5&}ไว้เปิดดู{\c&H00FFFFFF&}{\1a&HFF&}\Nตอนจัดทีม ST01 ตาหน้าเลย!
-Dialogue: 0,0:01:11.23,0:01:11.84,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เซฟคลิปนี้ไว้เปิดดู{\1a&HFF&}\Nตอนจัดทีม ST01 ตาหน้าเลย!
-Dialogue: 1,0:01:11.23,0:01:11.84,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เซฟคลิปนี้ไว้เปิดดู{\1a&H00&}\N{\c&H0041B8F5&}ตอนจัดทีม {\c&H00FFFFFF&}{\1a&HFF&}ST01 ตาหน้าเลย!
-Dialogue: 0,0:01:11.84,0:01:13.33,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เซฟคลิปนี้ไว้เปิดดู\Nตอนจัดทีม {\1a&HFF&}ST01 ตาหน้าเลย!
-Dialogue: 1,0:01:11.84,0:01:13.33,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เซฟคลิปนี้ไว้เปิดดู\Nตอนจัดทีม {\1a&H00&}{\c&H0041B8F5&}ST01 ตาหน้าเลย!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.00,0:00:00.81,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}{\c&H0041B8F5&}เปิดกล่อง ST01{\c&H00FFFFFF&}{\1a&HFF&}\Nใน Gundam Assemble
+Dialogue: 0,0:00:00.81,0:00:02.26,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เปิดกล่อง ST01{\1a&HFF&}\Nใน Gundam Assemble
+Dialogue: 1,0:00:00.81,0:00:02.26,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เปิดกล่อง ST01{\1a&H00&}\N{\c&H0041B8F5&}ใน Gundam Assemble{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.26,0:00:02.91,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}หลายคนมองข้าม{\c&H00FFFFFF&}{\1a&HFF&}\NGundam Vidar
+Dialogue: 0,0:00:02.91,0:00:03.79,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}หลายคนมองข้าม{\1a&HFF&}\NGundam Vidar
+Dialogue: 1,0:00:02.91,0:00:03.79,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}หลายคนมองข้าม{\1a&H00&}\N{\c&H0041B8F5&}Gundam Vidar{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.79,0:00:04.95,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}แต่หุ่น 7 VP ตัวนี้{\c&H00FFFFFF&}{\1a&HFF&}\Nเก่งติด S-Tier ไวสุดในกล่อง!
+Dialogue: 0,0:00:04.95,0:00:05.87,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}แต่หุ่น 7 VP ตัวนี้{\1a&HFF&}\Nเก่งติด S-Tier ไวสุดในกล่อง!
+Dialogue: 1,0:00:04.95,0:00:05.87,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}แต่หุ่น 7 VP ตัวนี้{\1a&H00&}\N{\c&H0041B8F5&}เก่งติด S-Tier {\c&H00FFFFFF&}{\1a&HFF&}ไวสุดในกล่อง!
+Dialogue: 0,0:00:05.87,0:00:07.29,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}แต่หุ่น 7 VP ตัวนี้\Nเก่งติด S-Tier {\1a&HFF&}ไวสุดในกล่อง!
+Dialogue: 1,0:00:05.87,0:00:07.29,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}แต่หุ่น 7 VP ตัวนี้\Nเก่งติด S-Tier {\1a&H00&}{\c&H0041B8F5&}ไวสุดในกล่อง!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.29,0:00:07.66,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}มาดูสแตต{\c&H00FFFFFF&}{\1a&HFF&}กับ Ability กันครับ
+Dialogue: 0,0:00:07.66,0:00:08.81,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}มาดูสแตต{\1a&HFF&}กับ Ability กันครับ
+Dialogue: 1,0:00:07.66,0:00:08.81,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}มาดูสแตต{\1a&H00&}{\c&H0041B8F5&}กับ Ability กันครับ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.95,0:00:09.97,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เริ่มที่สแตตก่อนเลย:{\c&H00FFFFFF&}{\1a&HFF&}\Nเลือด 13 ราคาแค่ 7 VP
+Dialogue: 0,0:00:09.97,0:00:10.43,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เริ่มที่สแตตก่อนเลย:{\1a&HFF&}\Nเลือด 13 ราคาแค่ 7 VP
+Dialogue: 1,0:00:09.97,0:00:10.43,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เริ่มที่สแตตก่อนเลย:{\1a&H00&}\N{\c&H0041B8F5&}เลือด 13 {\c&H00FFFFFF&}{\1a&HFF&}ราคาแค่ 7 VP
+Dialogue: 0,0:00:10.43,0:00:11.50,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เริ่มที่สแตตก่อนเลย:\Nเลือด 13 {\1a&HFF&}ราคาแค่ 7 VP
+Dialogue: 1,0:00:10.43,0:00:11.50,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เริ่มที่สแตตก่อนเลย:\Nเลือด 13 {\1a&H00&}{\c&H0041B8F5&}ราคาแค่ 7 VP{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.50,0:00:12.48,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เริ่มที่ Timeline 1{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินเปิดก่อนใครในกล่อง!
+Dialogue: 0,0:00:12.48,0:00:14.15,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เริ่มที่ Timeline 1{\1a&HFF&}\Nเดินเปิดก่อนใครในกล่อง!
+Dialogue: 1,0:00:12.48,0:00:14.15,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เริ่มที่ Timeline 1{\1a&H00&}\N{\c&H0041B8F5&}เดินเปิดก่อนใครในกล่อง!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.15,0:00:15.90,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}อาวุธแรก Handguns 3 เต๋า{\c&H00FFFFFF&}{\1a&HFF&}\Nยิงเข้ายิงซ้ำฟรี TL 0
+Dialogue: 0,0:00:15.90,0:00:16.41,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}อาวุธแรก Handguns 3 เต๋า{\1a&HFF&}\Nยิงเข้ายิงซ้ำฟรี TL 0
+Dialogue: 1,0:00:15.90,0:00:16.41,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}อาวุธแรก Handguns 3 เต๋า{\1a&H00&}\N{\c&H0041B8F5&}ยิงเข้า{\c&H00FFFFFF&}{\1a&HFF&}ยิงซ้ำฟรี TL 0
+Dialogue: 0,0:00:16.41,0:00:18.15,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}อาวุธแรก Handguns 3 เต๋า\Nยิงเข้า{\1a&HFF&}ยิงซ้ำฟรี TL 0
+Dialogue: 1,0:00:16.41,0:00:18.15,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}อาวุธแรก Handguns 3 เต๋า\Nยิงเข้า{\1a&H00&}{\c&H0041B8F5&}ยิงซ้ำฟรี TL 0{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.15,0:00:18.86,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}Burst Saber
+Dialogue: 0,0:00:18.86,0:00:20.35,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ฟันประชิด {\c&H0041B8F5&}8 เต๋า!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.35,0:00:20.59,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ติดคริ{\c&H00FFFFFF&}{\1a&HFF&}บวกอีก 2 ดาเมจ!
+Dialogue: 0,0:00:20.59,0:00:21.37,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ติดคริ{\1a&HFF&}บวกอีก 2 ดาเมจ!
+Dialogue: 1,0:00:20.59,0:00:21.37,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ติดคริ{\1a&H00&}{\c&H0041B8F5&}บวกอีก 2 ดาเมจ!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.51,0:00:22.51,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ต่อด้วย 2 Ability:{\c&H00FFFFFF&}{\1a&HFF&}\Nถ้าทีมเราคุมครบ 2 จุด
+Dialogue: 0,0:00:22.51,0:00:24.16,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ต่อด้วย 2 Ability:{\1a&HFF&}\Nถ้าทีมเราคุมครบ 2 จุด
+Dialogue: 1,0:00:22.51,0:00:24.16,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ต่อด้วย 2 Ability:{\1a&H00&}\N{\c&H0041B8F5&}ถ้าทีมเราคุมครบ 2 จุด{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.16,0:00:24.80,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}กด Type-E {\c&H00FFFFFF&}{\1a&HFF&}เดินฟรี 2 ช่อง\Nแถมบวกอีก 1 เต๋า
+Dialogue: 0,0:00:24.80,0:00:25.69,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}กด Type-E {\1a&HFF&}เดินฟรี 2 ช่อง\Nแถมบวกอีก 1 เต๋า
+Dialogue: 1,0:00:24.80,0:00:25.69,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}กด Type-E {\1a&H00&}{\c&H0041B8F5&}เดินฟรี 2 ช่อง{\c&H00FFFFFF&}{\1a&HFF&}\Nแถมบวกอีก 1 เต๋า
+Dialogue: 0,0:00:25.69,0:00:27.26,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}กด Type-E เดินฟรี 2 ช่อง{\1a&HFF&}\Nแถมบวกอีก 1 เต๋า
+Dialogue: 1,0:00:25.69,0:00:27.26,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}กด Type-E เดินฟรี 2 ช่อง{\1a&H00&}\N{\c&H0041B8F5&}แถมบวกอีก 1 เต๋า{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.26,0:00:28.01,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}จ่าย 1 Energy {\c&H00FFFFFF&}{\1a&HFF&}Hunter's Edge\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
+Dialogue: 0,0:00:28.01,0:00:28.70,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}จ่าย 1 Energy {\1a&HFF&}Hunter's Edge\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
+Dialogue: 1,0:00:28.01,0:00:28.70,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}จ่าย 1 Energy {\1a&H00&}{\c&H0041B8F5&}Hunter's Edge{\c&H00FFFFFF&}{\1a&HFF&}\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
+Dialogue: 0,0:00:28.70,0:00:29.72,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}จ่าย 1 Energy Hunter's Edge{\1a&HFF&}\Nผลักหลุดจุด 2 ช่อง +1 Dmg!
+Dialogue: 1,0:00:28.70,0:00:29.72,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}จ่าย 1 Energy Hunter's Edge{\1a&H00&}\N{\c&H0041B8F5&}ผลักหลุดจุด 2 ช่อง {\c&H00FFFFFF&}{\1a&HFF&}+1 Dmg!
+Dialogue: 0,0:00:29.72,0:00:30.71,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}จ่าย 1 Energy Hunter's Edge\Nผลักหลุดจุด 2 ช่อง {\1a&HFF&}+1 Dmg!
+Dialogue: 1,0:00:29.72,0:00:30.71,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}จ่าย 1 Energy Hunter's Edge\Nผลักหลุดจุด 2 ช่อง {\1a&H00&}{\c&H0041B8F5&}+1 Dmg!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.71,0:00:31.47,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}โกงตรง 7 VP {\c&H00FFFFFF&}{\1a&HFF&}แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
+Dialogue: 0,0:00:31.47,0:00:32.17,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}โกงตรง 7 VP {\1a&HFF&}แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
+Dialogue: 1,0:00:31.47,0:00:32.17,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}โกงตรง 7 VP {\1a&H00&}{\c&H0041B8F5&}แต่ทำได้ครบ{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
+Dialogue: 0,0:00:32.17,0:00:33.32,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}โกงตรง 7 VP แต่ทำได้ครบ{\1a&HFF&}\Nเดินไว · ยิงเบิ้ล · คุมจุด · 9 เต๋า
+Dialogue: 1,0:00:32.17,0:00:33.32,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}โกงตรง 7 VP แต่ทำได้ครบ{\1a&H00&}\N{\c&H0041B8F5&}เดินไว · ยิงเบิ้ล {\c&H00FFFFFF&}{\1a&HFF&}· คุมจุด · 9 เต๋า
+Dialogue: 0,0:00:33.32,0:00:35.21,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}โกงตรง 7 VP แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล {\1a&HFF&}· คุมจุด · 9 เต๋า
+Dialogue: 1,0:00:33.32,0:00:35.21,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}โกงตรง 7 VP แต่ทำได้ครบ\Nเดินไว · ยิงเบิ้ล {\1a&H00&}{\c&H0041B8F5&}· คุมจุด · 9 เต๋า{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.21,0:00:35.82,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ข้อเสียเดียว{\c&H00FFFFFF&}{\1a&HFF&}คือไม่มี Hover\Nแถมดาบกิน TL 4 ครับ
+Dialogue: 0,0:00:35.82,0:00:36.53,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ข้อเสียเดียว{\1a&HFF&}คือไม่มี Hover\Nแถมดาบกิน TL 4 ครับ
+Dialogue: 1,0:00:35.82,0:00:36.53,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ข้อเสียเดียว{\1a&H00&}{\c&H0041B8F5&}คือไม่มี Hover{\c&H00FFFFFF&}{\1a&HFF&}\Nแถมดาบกิน TL 4 ครับ
+Dialogue: 0,0:00:36.53,0:00:38.00,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ข้อเสียเดียวคือไม่มี Hover{\1a&HFF&}\Nแถมดาบกิน TL 4 ครับ
+Dialogue: 1,0:00:36.53,0:00:38.00,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ข้อเสียเดียวคือไม่มี Hover{\1a&H00&}\N{\c&H0041B8F5&}แถมดาบกิน TL 4 ครับ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.14,0:00:39.30,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}การ์ดคู่ใจในกล่อง ST01{\c&H00FFFFFF&}{\alpha&HFF&}\Nหยิบ 3 ใบนี้เลย!
+Dialogue: 0,0:00:39.30,0:00:40.59,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}การ์ดคู่ใจในกล่อง ST01{\alpha&HFF&}\Nหยิบ 3 ใบนี้เลย!
+Dialogue: 1,0:00:39.30,0:00:40.59,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}การ์ดคู่ใจในกล่อง ST01{\alpha&H00&}\N{\c&H0041B8F5&}หยิบ 3 ใบนี้เลย!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.59,0:00:41.79,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Claiming Vengeance: {\c&H00FFFFFF&}{\alpha&HFF&}ยิงระยะ 3\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
+Dialogue: 0,0:00:41.79,0:00:42.33,SubLine,,0,0,0,,{\an5\pos(480,1215)}Claiming Vengeance: {\alpha&HFF&}ยิงระยะ 3\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
+Dialogue: 1,0:00:41.79,0:00:42.33,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Claiming Vengeance: {\alpha&H00&}{\c&H0041B8F5&}ยิงระยะ 3{\c&H00FFFFFF&}{\alpha&HFF&}\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
+Dialogue: 0,0:00:42.33,0:00:43.23,SubLine,,0,0,0,,{\an5\pos(480,1215)}Claiming Vengeance: ยิงระยะ 3{\alpha&HFF&}\Nยึดจุดศัตรูฟรี + คริปลดอาวุธ!
+Dialogue: 1,0:00:42.33,0:00:43.23,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Claiming Vengeance: ยิงระยะ 3{\alpha&H00&}\N{\c&H0041B8F5&}ยึดจุดศัตรูฟรี {\c&H00FFFFFF&}{\alpha&HFF&}+ คริปลดอาวุธ!
+Dialogue: 0,0:00:43.23,0:00:44.84,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Claiming Vengeance: ยิงระยะ 3\Nยึดจุดศัตรูฟรี {\alpha&HFF&}+ คริปลดอาวุธ!
+Dialogue: 1,0:00:43.23,0:00:44.84,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Claiming Vengeance: ยิงระยะ 3\Nยึดจุดศัตรูฟรี {\alpha&H00&}{\c&H0041B8F5&}+ คริปลดอาวุธ!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:44.84,0:00:45.59,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}Limiter Release: {\c&H00FFFFFF&}{\alpha&HFF&}บวก 3 เต๋า\Nดัน Burst Saber ถึง 12 เต๋า!
+Dialogue: 0,0:00:45.59,0:00:46.03,SubLine,,0,0,0,,{\an5\pos(480,1215)}Limiter Release: {\alpha&HFF&}บวก 3 เต๋า\Nดัน Burst Saber ถึง 12 เต๋า!
+Dialogue: 1,0:00:45.59,0:00:46.03,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Limiter Release: {\alpha&H00&}{\c&H0041B8F5&}บวก 3 เต๋า{\c&H00FFFFFF&}{\alpha&HFF&}\Nดัน Burst Saber ถึง 12 เต๋า!
+Dialogue: 0,0:00:46.03,0:00:46.73,SubLine,,0,0,0,,{\an5\pos(480,1215)}Limiter Release: บวก 3 เต๋า{\alpha&HFF&}\Nดัน Burst Saber ถึง 12 เต๋า!
+Dialogue: 1,0:00:46.03,0:00:46.73,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}Limiter Release: บวก 3 เต๋า{\alpha&H00&}\N{\c&H0041B8F5&}ดัน Burst Saber {\c&H00FFFFFF&}{\alpha&HFF&}ถึง 12 เต๋า!
+Dialogue: 0,0:00:46.73,0:00:47.79,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}Limiter Release: บวก 3 เต๋า\Nดัน Burst Saber {\alpha&HFF&}ถึง 12 เต๋า!
+Dialogue: 1,0:00:46.73,0:00:47.79,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}Limiter Release: บวก 3 เต๋า\Nดัน Burst Saber {\alpha&H00&}{\c&H0041B8F5&}ถึง 12 เต๋า!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.79,0:00:48.51,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\c&H0041B8F5&}กับ Armor Shatter{\c&H00FFFFFF&}{\alpha&HFF&}\Nแปะ Fracture ก่อนฟันปิดเกม!
+Dialogue: 0,0:00:48.51,0:00:49.06,SubLine,,0,0,0,,{\an5\pos(480,1215)}กับ Armor Shatter{\alpha&HFF&}\Nแปะ Fracture ก่อนฟันปิดเกม!
+Dialogue: 1,0:00:48.51,0:00:49.06,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\alpha&HFF&}กับ Armor Shatter{\alpha&H00&}\N{\c&H0041B8F5&}แปะ Fracture {\c&H00FFFFFF&}{\alpha&HFF&}ก่อนฟันปิดเกม!
+Dialogue: 0,0:00:49.06,0:00:50.07,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}กับ Armor Shatter\Nแปะ Fracture {\alpha&HFF&}ก่อนฟันปิดเกม!
+Dialogue: 1,0:00:49.06,0:00:50.07,SubLine,,0,0,0,,{\an5\pos(480,1215)\fad(120,55)}{\alpha&HFF&}กับ Armor Shatter\Nแปะ Fracture {\alpha&H00&}{\c&H0041B8F5&}ก่อนฟันปิดเกม!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.21,0:00:51.12,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}จัดทีม 22 VP{\c&H00FFFFFF&}{\1a&HFF&}\Nในกล่อง ST01
+Dialogue: 0,0:00:51.12,0:00:52.43,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}จัดทีม 22 VP{\1a&HFF&}\Nในกล่อง ST01
+Dialogue: 1,0:00:51.12,0:00:52.43,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}จัดทีม 22 VP{\1a&H00&}\N{\c&H0041B8F5&}ในกล่อง ST01{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.43,0:00:53.60,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}RX-78-2 เดินยึดจุด{\c&H00FFFFFF&}{\1a&HFF&}\Nเปิด Ability Type-E
+Dialogue: 0,0:00:53.60,0:00:55.37,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}RX-78-2 เดินยึดจุด{\1a&HFF&}\Nเปิด Ability Type-E
+Dialogue: 1,0:00:53.60,0:00:55.37,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}RX-78-2 เดินยึดจุด{\1a&H00&}\N{\c&H0041B8F5&}เปิด Ability Type-E{\c&H00FFFFFF&}
+Dialogue: 0,0:00:55.37,0:00:56.48,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}Char's Zaku II {\c&H00FFFFFF&}{\1a&HFF&}แปะ Fracture\Nส่ง Vidar ฟันปิดเกม!
+Dialogue: 0,0:00:56.48,0:00:57.37,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}Char's Zaku II {\1a&HFF&}แปะ Fracture\Nส่ง Vidar ฟันปิดเกม!
+Dialogue: 1,0:00:56.48,0:00:57.37,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}Char's Zaku II {\1a&H00&}{\c&H0041B8F5&}แปะ Fracture{\c&H00FFFFFF&}{\1a&HFF&}\Nส่ง Vidar ฟันปิดเกม!
+Dialogue: 0,0:00:57.37,0:00:58.11,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}Char's Zaku II แปะ Fracture{\1a&HFF&}\Nส่ง Vidar ฟันปิดเกม!
+Dialogue: 1,0:00:57.37,0:00:58.11,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}Char's Zaku II แปะ Fracture{\1a&H00&}\N{\c&H0041B8F5&}ส่ง Vidar {\c&H00FFFFFF&}{\1a&HFF&}ฟันปิดเกม!
+Dialogue: 0,0:00:58.11,0:00:59.62,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}Char's Zaku II แปะ Fracture\Nส่ง Vidar {\1a&HFF&}ฟันปิดเกม!
+Dialogue: 1,0:00:58.11,0:00:59.62,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}Char's Zaku II แปะ Fracture\Nส่ง Vidar {\1a&H00&}{\c&H0041B8F5&}ฟันปิดเกม!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.62,0:01:00.94,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ถ้ามีกล่องเสริม DX01{\c&H00FFFFFF&}{\1a&HFF&}\Nจับคู่ Guncannon ยิ่งป่วน!
+Dialogue: 0,0:01:00.94,0:01:02.05,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ถ้ามีกล่องเสริม DX01{\1a&HFF&}\Nจับคู่ Guncannon ยิ่งป่วน!
+Dialogue: 1,0:01:00.94,0:01:02.05,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ถ้ามีกล่องเสริม DX01{\1a&H00&}\N{\c&H0041B8F5&}จับคู่ Guncannon {\c&H00FFFFFF&}{\1a&HFF&}ยิ่งป่วน!
+Dialogue: 0,0:01:02.05,0:01:03.31,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ถ้ามีกล่องเสริม DX01\Nจับคู่ Guncannon {\1a&HFF&}ยิ่งป่วน!
+Dialogue: 1,0:01:02.05,0:01:03.31,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ถ้ามีกล่องเสริม DX01\Nจับคู่ Guncannon {\1a&H00&}{\c&H0041B8F5&}ยิ่งป่วน!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:03.45,0:01:04.55,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}Gundam Vidar
+Dialogue: 0,0:01:04.55,0:01:05.75,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ระดับ {\c&H0041B8F5&}S-TIER
+Dialogue: 0,0:01:05.75,0:01:07.15,SubClimax,,0,0,0,,{\an5\pos(480,1215)\fscx82\fscy82\t(0,90,\fscx110\fscy110)\t(90,180,\fscx100\fscy100)\fad(30,55)}ใน 7 VP!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:07.15,0:01:08.21,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}ครบเครื่องสุดใน ST01{\c&H00FFFFFF&}{\1a&HFF&}\Nเดินไว · ขโมยจุด · ฟันปิดเกมโหด!
+Dialogue: 0,0:01:08.21,0:01:09.10,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}ครบเครื่องสุดใน ST01{\1a&HFF&}\Nเดินไว · ขโมยจุด · ฟันปิดเกมโหด!
+Dialogue: 1,0:01:08.21,0:01:09.10,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}ครบเครื่องสุดใน ST01{\1a&H00&}\N{\c&H0041B8F5&}เดินไว · ขโมยจุด {\c&H00FFFFFF&}{\1a&HFF&}· ฟันปิดเกมโหด!
+Dialogue: 0,0:01:09.10,0:01:10.50,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}ครบเครื่องสุดใน ST01\Nเดินไว · ขโมยจุด {\1a&HFF&}· ฟันปิดเกมโหด!
+Dialogue: 1,0:01:09.10,0:01:10.50,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ครบเครื่องสุดใน ST01\Nเดินไว · ขโมยจุด {\1a&H00&}{\c&H0041B8F5&}· ฟันปิดเกมโหด!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:10.50,0:01:11.11,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(120,0)}{\1a&H00&}{\c&H0041B8F5&}เซฟคลิปนี้{\c&H00FFFFFF&}{\1a&HFF&}ไว้เปิดดู\Nตอนจัดทีม ST01 ตาหน้าเลย!
+Dialogue: 0,0:01:11.11,0:01:11.65,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เซฟคลิปนี้{\1a&HFF&}ไว้เปิดดู\Nตอนจัดทีม ST01 ตาหน้าเลย!
+Dialogue: 1,0:01:11.11,0:01:11.65,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เซฟคลิปนี้{\1a&H00&}{\c&H0041B8F5&}ไว้เปิดดู{\c&H00FFFFFF&}{\1a&HFF&}\Nตอนจัดทีม ST01 ตาหน้าเลย!
+Dialogue: 0,0:01:11.65,0:01:12.26,SubBox,,0,0,0,,{\an5\pos(480,1215)}{\1a&H00&}เซฟคลิปนี้ไว้เปิดดู{\1a&HFF&}\Nตอนจัดทีม ST01 ตาหน้าเลย!
+Dialogue: 1,0:01:11.65,0:01:12.26,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}เซฟคลิปนี้ไว้เปิดดู{\1a&H00&}\N{\c&H0041B8F5&}ตอนจัดทีม {\c&H00FFFFFF&}{\1a&HFF&}ST01 ตาหน้าเลย!
+Dialogue: 0,0:01:12.26,0:01:13.75,SubBox,,0,0,0,,{\an5\pos(480,1215)\fad(0,55)}{\1a&H00&}เซฟคลิปนี้ไว้เปิดดู\Nตอนจัดทีม {\1a&HFF&}ST01 ตาหน้าเลย!
+Dialogue: 1,0:01:12.26,0:01:13.75,SubBox,,0,0,0,,{\an5\pos(480,1215)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เซฟคลิปนี้ไว้เปิดดู\Nตอนจัดทีม {\1a&H00&}{\c&H0041B8F5&}ST01 ตาหน้าเลย!{\c&H00FFFFFF&}
