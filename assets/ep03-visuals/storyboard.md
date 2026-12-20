@@ -29,7 +29,8 @@ RIGID PLASTIC STATUE LOCK: The Gundam Assemble miniature is a solid, glued, one-
 
 ---
 
-### `S02` — Stats & 2 Weapons Breakdown (`0:04–0:13` · Duration: `8.00s` · `1080×1920` · `24 credits` · Status: **`PASSED_QA_BLACK_DICE`** · [Clip](https://flow.google.com/project/0fea28c8-2226-4f3e-ae7e-cbadb351e609/edit/5507b0b9-6e51-4ad3-a299-e5660470e638) · Local: `assets/ep03-visuals/clips/ep03-s02.mp4`)
+### `S02` — Stats & 2 Weapons Breakdown (`0:04–0:13` · Duration: `7.93s` · Status: **`RESTORED_ORIGINAL_DICE`** · Local: `assets/ep03-visuals/clips/ep03-s02.mp4`)
+- **Active Clip Note:** Restored original clip from `_prev_colored_dice/` per user preference (black-dice re-roll archived at `assets/ep03-visuals/clips/_prev_black_dice/ep03-s02.mp4`). Static black-dice `S05` (`ep02-s05.mp4`) remains active.
 - **Start Keyframe:** `assets/ep03-visuals/keyframes/ep03-s02-start.jpg` (0-credit Flow `Nano Banana 3` black-dice edit: `Recolor dice to black plastic`)
 - **Video Type:** `Frames` (`Start` = `ep03_s02_start.jpg`, `End` = empty) · `9:16` · `Omni 1.2 Flash` · `720p` · `x1`
 - **Flow `Video -> Frames` Prompt:**

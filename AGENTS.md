@@ -63,3 +63,22 @@ Never assume "all *Gundam Assemble* miniatures are 50 mm". Before writing **any*
    - **Low-Profile / Petite / Twin-Pod Units:** `PA01 Guncannon` prone (`32 mm`), `Torohachi` (`38 mm`), `Ball` / `Oggo` / `Magella Top` (2 micro-units on **one** `48×42 mm` hex base).
    - **Multi-Hex Units (`~1/2400–1/3000` ships & giant MS):** `Sazabi` (`2-hex`, `~88 mm` base), `Musai` (`2-hex`), `White Base` / `Archangel` (`3-hex`, `~105–125 mm` long), `Dark Gundam Boss` (`multi-hex`, `~133 mm` tall).
    - **Tabletop Scale Anchors:** Glossy **D10 die** (`~20 mm` tall = `~1/3` MS height), **Tactics Card** (`63 × 88 mm` = `~1.6×` MS height), **Unit Card** (`100 × 148 mm` = `~2.6–3.0×` MS height), **`TE01` Terrain tier** (`~35–40 mm` tall), **adult index fingertip** (`~16–18 mm` wide = `~1/3` of a hex base; never make minis look like `125–130 mm` 1/144 HG Gunpla).
+
+---
+
+## 3. Dice-Physics, Anti-Ping-Pong & Credit-Discipline Law
+
+Rules added after `EP02`/`EP03` black-dice re-roll lessons to prevent duplicate/backwards dice physics, avoid retroactive re-rolls, and cut Flow + TTS usage dramatically.
+
+1. **Black D10 Dice From Frame #1:** Always generate glossy jet-black `20 mm` D10 dice (with crisp white engraved numbers) on the **first** keyframe — never colored/translucent dice that trigger costly retroactive re-rolls across episodes.
+2. **Static-Dice & Anti-Ping-Pong Rule:** **NEVER** prompt `rolling` or `tumbling` dice in Google Flow clips that will be stretched via `ping-pong` (any scene longer than the raw clip duration). Keep dice **stationary** on the hex mat and animate camera/lighting only — rolling dice played in reverse look unnatural. If real rolling-dice action is wanted, film a 5-second tabletop clip on a phone (`0` credits).
+3. **Start-Frame Consistency Rule:** **NEVER** prompt an object to `"enter"` or `"roll into"` frame if it is already sitting in the `Start` keyframe (causes mid-clip duplication, extra dice, or teleportation). Every moving prop verb must match the exact initial state of the `Start` image.
+4. **5-Frame Object-Count QA Gate:** Before keeping any Flow clip that includes moving props (hands, dice, tokens), extract and inspect **`0% / 25% / 50% / 75% / 100%`** frames side-by-side — verify exact miniature count AND exact dice count on every single frame (not just `0% / 50% / 100%`).
+5. **Google Flow Credit-Discipline Budget (`24–48 cr/EP` target):**
+   - Use **`0`-credit `Nano Banana 3` 2K keyframes** + local FFmpeg Ken Burns (`zoom_in_slow`) for `S01` hooks, `S04` blurred card backdrops, and static showcase shots.
+   - Reuse verified multi-unit squad clips (`S05`, `0 credits`).
+   - Default to **`4s` (`12 cr`)** instead of `8s` (`24 cr`) for static camera-orbit/push-in shots (50% credit savings, seamless ping-pong).
+   - Lock **both `Start` + `End`** (`0 cr` `Nano Banana 3`) on hero turntable shots (`S06`) for 1-take QA pass.
+   - Always download **`1080p Upscaled` (`0 cr`)** — never `4K Upscaled` (`50 cr`).
+6. **Pre-Production Gate Discipline (Zero Retroactive Re-Rolls):** Lock the **exact official Bandai card ability order** from `database/master_database.json` and enforce **`Ability`** (never `สกิล`) at **Gate 2** *before* generating any TTS audio, PNG overlays, or Google Flow clips.
+7. **Gemini TTS Quota Efficiency (`2–3 req/EP`):** When using `gemini-3.8-flash-tts` on Free Tier (`10 req/day`), batch **2–3 scenes per request** separated by `<long pause>` and split cleanly via FFmpeg `silencedetect` instead of firing 6 separate calls per episode.

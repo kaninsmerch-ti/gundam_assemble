@@ -42,7 +42,8 @@ RIGID PLASTIC STATUE LOCK: The Gundam Assemble miniatures are solid, glued, one-
 
 ---
 
-### `S02` — Identity & The Flex: Char Kick Combo (`0:04–0:15` · Duration: `8.00s` · `1080×1920` · `24 credits` · Status: **`PASSED_QA_BLACK_DICE`** · Local: `assets/ep02-visuals/clips/ep02-s02.mp4`)
+### `S02` — Identity & The Flex: Char Kick Combo (`0:04–0:15` · Duration: `7.93s` · Status: **`RESTORED_ORIGINAL_DICE`** · Local: `assets/ep02-visuals/clips/ep02-s02.mp4`)
+- **Active Clip Note:** Restored original clip from `_prev_colored_dice/` (cleaner rolling-dice physics; black-dice rolling re-roll briefly spawned a 3rd die at `4s` and is archived at `assets/ep02-visuals/clips/_prev_black_dice/ep02-s02.mp4`). Static black-dice clips `S03`/`S04`/`S05` remain active.
 - **Start Keyframe:** `assets/ep02-visuals/keyframes/ep02-s02-start.jpg` (0-credit Flow `Nano Banana 3` black-dice edit: `Recoloring dice in reference photo`)
 - **Video Type:** `Frames` (`Start` slot = `ep02_s02_start.jpg`, `End` slot = empty)
 - **Flow `Video -> Frames` Prompt:**
