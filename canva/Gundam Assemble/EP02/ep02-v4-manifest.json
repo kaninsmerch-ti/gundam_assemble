@@ -10,8 +10,8 @@
   "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
   "audio_dir": "assets/audio/ep02_v4_fenrir_scenes/trimmed",
   "fonts_dir": "assets/fonts",
-  "output_mp4": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-DRAFT.mp4",
-  "output_srt": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-DRAFT.srt",
+  "output_mp4": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP02/EP02-V4-Gundam-Assemble-FINAL.srt",
   "ass_defaults": {
     "display_mode": "soft_typewriter",
     "style": "SubLine",
