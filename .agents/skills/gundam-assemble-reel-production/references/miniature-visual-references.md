@@ -2,6 +2,7 @@
 
 Quick-lookup guide for every *Gundam Assemble* unit miniature and official tabletop accessory stored locally under `assets/miniature-references/`.
 Always ground `image-generator` and **Google Flow** prompts in these verified local Bandai photos AND the exact per-unit dimensions in [`database/miniature_scale_reference.md`](../../../../database/miniature_scale_reference.md) rather than relying on memory.
+For non-repetitive `9:16` camera angles, explicit lens coordinates (`mm` height / focal length / pitch), lighting setups, and QA guardrails, consult the [**Keyframe Cinematography Playbook**](./keyframe-cinematography-playbook.md) (`#1`–`#12`).
 
 ---
 
@@ -67,6 +68,8 @@ Because *Gundam Assemble* miniatures are **solid, non-articulated plastic tablet
 - **Model:** **`Omni 1.2 Flash`** (`360p` for cheap blocking if needed, **`720p`** for final Reel clips)
 
 ### Step 4 — Safe `Video -> Frames` Prompt Templates
+
+For the full **5-tier approved camera movement, `Start → End` twin-frame, and transition library** paired with Keyframe archetypes `#1`–`#12`, see Section 5–7 of [**Keyframe & Video Cinematography Playbook**](./keyframe-cinematography-playbook.md).
 
 **Template A — Camera-Only Macro / Tabletop Reveal (Safest, Zero Pose Drift):**
 ```text

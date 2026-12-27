@@ -1,0 +1,170 @@
+[
+  {
+    "scene": "S01",
+    "file": "ep04_s01_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 14.54,
+      "chars_per_sec": 10.04,
+      "pause_count": 12,
+      "max_pause_s": 0.46,
+      "mean_volume_db": -19.5,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble ถ้ายังไม่รู้ ทริกตีตัวเองให้เลือดลด เพราะหุ่น 10 VP ตัวนี้ยิ่งใกล้ตายยิ่งตีแรง แถมเลือดเหลือ 1 ไม่ยอมตาย!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S02",
+    "file": "ep04_s02_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 21.01,
+      "chars_per_sec": 8.23,
+      "pause_count": 14,
+      "max_pause_s": 0.53,
+      "mean_volume_db": -19.7,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "ดูสแตตก่อนเลย เลือด 17 ถึกสุดในกล่อง ST01 ราคา 10 VP เริ่ม Timeline 2 อาวุธแรก Rex Claws ระยะประชิด 3 เต๋า ติดคริแปะ Slow ส่วนอาวุธสอง Tail Blade ระยะ 2 ดึงศัตรูเข้ามาก่อนทอย 7 เต๋า ติดคริบวก 1 ดาเมจ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S03",
+    "file": "ep04_s03_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 32.73,
+      "chars_per_sec": 9.9,
+      "pause_count": 21,
+      "max_pause_s": 0.48,
+      "mean_volume_db": -20.2,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "มาดู 3 Ability เรียงตามการ์ดเลย หนึ่ง, Annihilate จ่าย 1 Energy ถ้าฟัน Tail Blade ได้ข่วน Rex Claws ซ้ำฟรีที่ Timeline 0 สอง, Alaya-Vijnana Exertion ยอมเจ็บ 3 เดินฟรี 2 ช่อง และสาม, Fight to the End เจ็บ 6 บวก 1 เต๋า, เจ็บ 12 บวก 2 เต๋า พอเอามาคอมโบกัน คือยอมตีตัวเองเร่งเจ็บครบ 12 แล้วพุ่งฟัน 9 เต๋า, ข่วนซ้ำอีก 5 เต๋าฟรี! ข้อควรระวังคือแพงสุด 10 VP ระยะสั้น, แถมไม่มี Hover ครับ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S04",
+    "file": "ep04_s04_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 23.14,
+      "chars_per_sec": 9.34,
+      "pause_count": 15,
+      "max_pause_s": 0.5,
+      "mean_volume_db": -19.7,
+      "max_volume_db": -3.9,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "การ์ดคู่ใจใน ST01 ต้องติด 3 ใบนี้ ใบแรก Iron-Blooded Tenacity ถ้ากำลังจะตาย ล็อกเลือดเหลือ 1 เดิน 2 ช่อง แล้วสวน Rex Claws ฟรีที่ Timeline 0 เสริมด้วย Limiter Release บวก 3 เต๋า ดันหางฟาดไป 12 เต๋า กับ Quick Block ลดดาเมจ 3 กันโดนปิดเกมก่อนตั้งตัว",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S05",
+    "file": "ep04_s05_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 25.1,
+      "chars_per_sec": 8.64,
+      "pause_count": 20,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -19.8,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "จัดทีม 24 VP ใน ST01 จับคู่หูภาค Iron Blood Orphan ให้ Gundam Vidar เปิดเกมยึดจุดที่ Timeline 1 ให้ ชาร์ แซ็คทู ลบอัปเกรดแปะ Fracture แล้วส่ง Barbatos พุ่งดึงปิดเกม! ถ้ามีกล่องเสริม DX01 ลองคู่ กันแคนนอน ดึงศัตรูติดช่อง โดนยิงสวนฟรีอีก 2 ดาเมจครับ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S06",
+    "file": "ep04_s06_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 17.35,
+      "chars_per_sec": 9.68,
+      "pause_count": 11,
+      "max_pause_s": 0.48,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สรุปเลย, Gundam Barbatos Lupus Rex ให้ระดับ A-Tier สายแลกเลือดที่เล่นมันส์สุดในกล่อง ST01 ถึก, ดึงศัตรูได้, แถมเลือดเหลือ 1 พลิกเกม! เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  }
+]

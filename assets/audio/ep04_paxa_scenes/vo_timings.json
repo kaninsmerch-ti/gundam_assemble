@@ -1,0 +1,444 @@
+{
+  "S01": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s01_trim.wav",
+    "duration": 13.859,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 3.654,
+        "end": 3.961,
+        "dur": 0.308
+      },
+      {
+        "start": 4.948,
+        "end": 5.288,
+        "dur": 0.339
+      },
+      {
+        "start": 5.45,
+        "end": 5.575,
+        "dur": 0.125
+      },
+      {
+        "start": 6.716,
+        "end": 7.153,
+        "dur": 0.437
+      },
+      {
+        "start": 7.153,
+        "end": 7.571,
+        "dur": 0.418
+      },
+      {
+        "start": 8.246,
+        "end": 8.349,
+        "dur": 0.103
+      },
+      {
+        "start": 9.239,
+        "end": 9.351,
+        "dur": 0.113
+      },
+      {
+        "start": 11.12,
+        "end": 11.28,
+        "dur": 0.16
+      },
+      {
+        "start": 11.451,
+        "end": 11.552,
+        "dur": 0.102
+      },
+      {
+        "start": 13.684,
+        "end": 13.859,
+        "dur": 0.175
+      }
+    ]
+  },
+  "S02": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s02_trim.wav",
+    "duration": 20.018,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.276,
+        "end": 1.636,
+        "dur": 0.36
+      },
+      {
+        "start": 4.399,
+        "end": 4.917,
+        "dur": 0.518
+      },
+      {
+        "start": 8.021,
+        "end": 8.26,
+        "dur": 0.238
+      },
+      {
+        "start": 11.348,
+        "end": 11.766,
+        "dur": 0.417
+      },
+      {
+        "start": 12.131,
+        "end": 12.235,
+        "dur": 0.105
+      },
+      {
+        "start": 15.204,
+        "end": 15.328,
+        "dur": 0.124
+      },
+      {
+        "start": 17.352,
+        "end": 17.512,
+        "dur": 0.161
+      },
+      {
+        "start": 17.868,
+        "end": 18.068,
+        "dur": 0.201
+      },
+      {
+        "start": 18.111,
+        "end": 18.244,
+        "dur": 0.133
+      },
+      {
+        "start": 18.344,
+        "end": 18.444,
+        "dur": 0.101
+      },
+      {
+        "start": 19.797,
+        "end": 20.018,
+        "dur": 0.22
+      }
+    ]
+  },
+  "S03": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s03_trim.wav",
+    "duration": 31.18,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 2.549,
+        "end": 2.869,
+        "dur": 0.32
+      },
+      {
+        "start": 4.395,
+        "end": 4.642,
+        "dur": 0.246
+      },
+      {
+        "start": 5.87,
+        "end": 5.971,
+        "dur": 0.102
+      },
+      {
+        "start": 8.583,
+        "end": 8.815,
+        "dur": 0.231
+      },
+      {
+        "start": 12.702,
+        "end": 13.137,
+        "dur": 0.435
+      },
+      {
+        "start": 14.435,
+        "end": 14.539,
+        "dur": 0.104
+      },
+      {
+        "start": 15.448,
+        "end": 15.807,
+        "dur": 0.359
+      },
+      {
+        "start": 17.519,
+        "end": 17.622,
+        "dur": 0.103
+      },
+      {
+        "start": 17.673,
+        "end": 17.816,
+        "dur": 0.143
+      },
+      {
+        "start": 17.836,
+        "end": 18.054,
+        "dur": 0.217
+      },
+      {
+        "start": 19.191,
+        "end": 19.42,
+        "dur": 0.229
+      },
+      {
+        "start": 19.42,
+        "end": 19.541,
+        "dur": 0.121
+      },
+      {
+        "start": 19.542,
+        "end": 19.647,
+        "dur": 0.106
+      },
+      {
+        "start": 22.635,
+        "end": 22.738,
+        "dur": 0.103
+      },
+      {
+        "start": 23.356,
+        "end": 23.716,
+        "dur": 0.36
+      },
+      {
+        "start": 25.408,
+        "end": 25.856,
+        "dur": 0.447
+      },
+      {
+        "start": 26.024,
+        "end": 26.131,
+        "dur": 0.106
+      },
+      {
+        "start": 29.361,
+        "end": 29.634,
+        "dur": 0.273
+      },
+      {
+        "start": 29.695,
+        "end": 29.812,
+        "dur": 0.117
+      },
+      {
+        "start": 30.921,
+        "end": 31.18,
+        "dur": 0.258
+      }
+    ]
+  },
+  "S04": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s04_trim.wav",
+    "duration": 22.042,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.898,
+        "end": 2.191,
+        "dur": 0.292
+      },
+      {
+        "start": 3.48,
+        "end": 3.836,
+        "dur": 0.356
+      },
+      {
+        "start": 5.919,
+        "end": 6.114,
+        "dur": 0.196
+      },
+      {
+        "start": 6.892,
+        "end": 7.002,
+        "dur": 0.11
+      },
+      {
+        "start": 7.37,
+        "end": 7.53,
+        "dur": 0.16
+      },
+      {
+        "start": 9.565,
+        "end": 9.718,
+        "dur": 0.152
+      },
+      {
+        "start": 12.53,
+        "end": 12.987,
+        "dur": 0.457
+      },
+      {
+        "start": 15.715,
+        "end": 15.9,
+        "dur": 0.184
+      },
+      {
+        "start": 18.243,
+        "end": 18.346,
+        "dur": 0.103
+      },
+      {
+        "start": 18.672,
+        "end": 18.866,
+        "dur": 0.195
+      },
+      {
+        "start": 20.713,
+        "end": 20.819,
+        "dur": 0.106
+      },
+      {
+        "start": 21.906,
+        "end": 22.042,
+        "dur": 0.136
+      }
+    ]
+  },
+  "S05": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s05_trim.wav",
+    "duration": 23.914,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 0.121,
+        "end": 0.231,
+        "dur": 0.111
+      },
+      {
+        "start": 3.089,
+        "end": 3.515,
+        "dur": 0.426
+      },
+      {
+        "start": 3.638,
+        "end": 3.751,
+        "dur": 0.113
+      },
+      {
+        "start": 5.918,
+        "end": 6.022,
+        "dur": 0.105
+      },
+      {
+        "start": 7.286,
+        "end": 7.714,
+        "dur": 0.427
+      },
+      {
+        "start": 8.353,
+        "end": 8.46,
+        "dur": 0.108
+      },
+      {
+        "start": 10.545,
+        "end": 10.649,
+        "dur": 0.104
+      },
+      {
+        "start": 10.974,
+        "end": 11.24,
+        "dur": 0.266
+      },
+      {
+        "start": 13.013,
+        "end": 13.146,
+        "dur": 0.134
+      },
+      {
+        "start": 13.146,
+        "end": 13.249,
+        "dur": 0.102
+      },
+      {
+        "start": 13.262,
+        "end": 13.37,
+        "dur": 0.108
+      },
+      {
+        "start": 15.26,
+        "end": 15.421,
+        "dur": 0.16
+      },
+      {
+        "start": 15.76,
+        "end": 16.191,
+        "dur": 0.431
+      },
+      {
+        "start": 16.489,
+        "end": 16.593,
+        "dur": 0.105
+      },
+      {
+        "start": 18.442,
+        "end": 18.607,
+        "dur": 0.165
+      },
+      {
+        "start": 18.634,
+        "end": 18.762,
+        "dur": 0.128
+      },
+      {
+        "start": 19.935,
+        "end": 20.225,
+        "dur": 0.289
+      },
+      {
+        "start": 21.515,
+        "end": 21.796,
+        "dur": 0.281
+      },
+      {
+        "start": 23.669,
+        "end": 23.914,
+        "dur": 0.245
+      }
+    ]
+  },
+  "S06": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep04_paxa_scenes\\trimmed\\ep04_s06_trim.wav",
+    "duration": 16.53,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 0.859,
+        "end": 1.187,
+        "dur": 0.327
+      },
+      {
+        "start": 3.424,
+        "end": 3.538,
+        "dur": 0.114
+      },
+      {
+        "start": 7.67,
+        "end": 7.974,
+        "dur": 0.303
+      },
+      {
+        "start": 9.134,
+        "end": 9.302,
+        "dur": 0.168
+      },
+      {
+        "start": 10.608,
+        "end": 10.75,
+        "dur": 0.142
+      },
+      {
+        "start": 11.141,
+        "end": 11.604,
+        "dur": 0.463
+      },
+      {
+        "start": 11.709,
+        "end": 11.886,
+        "dur": 0.177
+      },
+      {
+        "start": 16.294,
+        "end": 16.53,
+        "dur": 0.236
+      }
+    ]
+  }
+}

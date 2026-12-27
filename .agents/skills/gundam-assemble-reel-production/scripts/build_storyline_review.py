@@ -227,6 +227,13 @@ def audit_storyline(
         elif non_hero_count > 0:
             cast_status = "multi_approved"
 
+        kf_rel = (sc.get("keyframe_image") or "").strip()
+        keyframe_src = (
+            resolve_image_src(kf_rel, root_dir, output_dir, embed_images)
+            if kf_rel
+            else ""
+        )
+
         audited_scenes.append(
             {
                 **sc,
@@ -235,6 +242,7 @@ def audit_storyline(
                 "scene_alerts": scene_alerts,
                 "cast_status": cast_status,
                 "is_solo_hero": non_hero_count == 0 and any(c["is_hero"] for c in resolved_cast),
+                "keyframe_src": keyframe_src,
             }
         )
 
@@ -435,21 +443,37 @@ def render_html(
             else ""
         )
 
+        keyframe_src = sc.get("keyframe_src", "")
+        phone_keyframe_html = (
+            f'<img class="phone-keyframe" src="{html.escape(keyframe_src)}" alt="Keyframe {html.escape(sc_id)}" />'
+            if keyframe_src
+            else ""
+        )
+        phone_stage_html = (
+            ""
+            if keyframe_src
+            else f'<div class="phone-stage {stage_cls}">{"".join(stage_minis_html)}</div>'
+        )
+        scale_note_html = (
+            f'<div class="phone-scale-note">9:16 Keyframe Preview (270×480 px) · <a href="{html.escape(keyframe_src)}" target="_blank" style="color:var(--gold);text-decoration:none;font-weight:700;">Open Full-Res ↗</a></div>'
+            if keyframe_src
+            else '<div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>'
+        )
+
         scene_cards_html.append(
             f"""
             <article class="{card_status_cls}" data-scene-id="{html.escape(sc_id)}">
               <div class="phone-col">
                 <div class="phone-frame" aria-label="9:16 Safe Zone Preview for {html.escape(sc_id)}">
                   <div class="phone-bg"></div>
+                  {phone_keyframe_html}
 
                   <div class="phone-upper">
                     <div class="phone-upper-title">{headline_html}</div>
                     {upper_sub_html}
                   </div>
 
-                  <div class="phone-stage {stage_cls}">
-                    {''.join(stage_minis_html)}
-                  </div>
+                  {phone_stage_html}
 
                   <div class="phone-lower">
                     {lower_html}
@@ -470,7 +494,7 @@ def render_html(
                     <div class="sz-band3-guide"><span>BAND 3 · Y:1090-1330</span></div>
                   </div>
                 </div>
-                <div class="phone-scale-note">1:4 Scaled 1080×1920 Preview (270×480 px)</div>
+                {scale_note_html}
               </div>
 
               <div class="detail-col">
@@ -732,6 +756,15 @@ def render_html(
       linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
     background-size: 22px 22px;
+    pointer-events: none;
+  }}
+  .phone-keyframe {{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
     pointer-events: none;
   }}
   /* Band 1: Y=290..465 => top=72.5px..116.25px, X=80..880 => left=20px, width=200px */

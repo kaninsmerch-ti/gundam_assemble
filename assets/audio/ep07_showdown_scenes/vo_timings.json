@@ -1,0 +1,322 @@
+{
+  "S01": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_showdown_scenes\\trimmed\\ep07sd_s01_trim.wav",
+    "duration": 9.496,
+    "engine": "paxa:paxa-tts-flash-v2:kluaytod",
+    "pauses": [
+      {
+        "start": 1.496,
+        "end": 1.599,
+        "dur": 0.103
+      },
+      {
+        "start": 1.831,
+        "end": 1.934,
+        "dur": 0.103
+      },
+      {
+        "start": 2.877,
+        "end": 3.06,
+        "dur": 0.183
+      },
+      {
+        "start": 7.134,
+        "end": 7.517,
+        "dur": 0.383
+      },
+      {
+        "start": 7.552,
+        "end": 7.682,
+        "dur": 0.13
+      },
+      {
+        "start": 9.261,
+        "end": 9.496,
+        "dur": 0.235
+      }
+    ]
+  },
+  "S02": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_showdown_scenes\\trimmed\\ep07sd_s02_trim.wav",
+    "duration": 13.307,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.423,
+        "end": 1.829,
+        "dur": 0.406
+      },
+      {
+        "start": 3.524,
+        "end": 3.624,
+        "dur": 0.101
+      },
+      {
+        "start": 3.792,
+        "end": 3.902,
+        "dur": 0.11
+      },
+      {
+        "start": 4.627,
+        "end": 4.883,
+        "dur": 0.256
+      },
+      {
+        "start": 5.911,
+        "end": 6.076,
+        "dur": 0.165
+      },
+      {
+        "start": 6.505,
+        "end": 6.646,
+        "dur": 0.142
+      },
+      {
+        "start": 6.971,
+        "end": 7.324,
+        "dur": 0.353
+      },
+      {
+        "start": 7.342,
+        "end": 7.464,
+        "dur": 0.122
+      },
+      {
+        "start": 9.602,
+        "end": 9.957,
+        "dur": 0.355
+      },
+      {
+        "start": 12.519,
+        "end": 12.628,
+        "dur": 0.109
+      },
+      {
+        "start": 13.043,
+        "end": 13.307,
+        "dur": 0.264
+      }
+    ]
+  },
+  "S03": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_showdown_scenes\\trimmed\\ep07sd_s03_trim.wav",
+    "duration": 17.679,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 3.743,
+        "end": 4.19,
+        "dur": 0.447
+      },
+      {
+        "start": 4.868,
+        "end": 5.028,
+        "dur": 0.161
+      },
+      {
+        "start": 5.415,
+        "end": 5.516,
+        "dur": 0.102
+      },
+      {
+        "start": 6.624,
+        "end": 7.08,
+        "dur": 0.456
+      },
+      {
+        "start": 9.851,
+        "end": 10.315,
+        "dur": 0.464
+      },
+      {
+        "start": 11.716,
+        "end": 11.838,
+        "dur": 0.122
+      },
+      {
+        "start": 12.209,
+        "end": 12.621,
+        "dur": 0.411
+      },
+      {
+        "start": 15.436,
+        "end": 15.89,
+        "dur": 0.455
+      },
+      {
+        "start": 17.454,
+        "end": 17.679,
+        "dur": 0.225
+      }
+    ]
+  },
+  "S04": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_showdown_scenes\\trimmed\\ep07sd_s04_trim.wav",
+    "duration": 23.644,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.709,
+        "end": 2.123,
+        "dur": 0.415
+      },
+      {
+        "start": 3.805,
+        "end": 3.948,
+        "dur": 0.143
+      },
+      {
+        "start": 5.269,
+        "end": 5.578,
+        "dur": 0.308
+      },
+      {
+        "start": 8.144,
+        "end": 8.596,
+        "dur": 0.452
+      },
+      {
+        "start": 9.33,
+        "end": 9.442,
+        "dur": 0.113
+      },
+      {
+        "start": 11.186,
+        "end": 11.378,
+        "dur": 0.193
+      },
+      {
+        "start": 11.671,
+        "end": 11.773,
+        "dur": 0.102
+      },
+      {
+        "start": 12.032,
+        "end": 12.136,
+        "dur": 0.103
+      },
+      {
+        "start": 12.447,
+        "end": 12.558,
+        "dur": 0.111
+      },
+      {
+        "start": 14.921,
+        "end": 15.151,
+        "dur": 0.23
+      },
+      {
+        "start": 16.33,
+        "end": 16.477,
+        "dur": 0.147
+      },
+      {
+        "start": 16.797,
+        "end": 16.952,
+        "dur": 0.154
+      },
+      {
+        "start": 18.156,
+        "end": 18.261,
+        "dur": 0.105
+      },
+      {
+        "start": 19.882,
+        "end": 20.167,
+        "dur": 0.285
+      },
+      {
+        "start": 20.261,
+        "end": 20.369,
+        "dur": 0.108
+      },
+      {
+        "start": 23.497,
+        "end": 23.644,
+        "dur": 0.146
+      }
+    ]
+  },
+  "S05": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_showdown_scenes\\trimmed\\ep07sd_s05_trim.wav",
+    "duration": 21.612,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.371,
+        "end": 1.624,
+        "dur": 0.254
+      },
+      {
+        "start": 1.624,
+        "end": 1.748,
+        "dur": 0.123
+      },
+      {
+        "start": 2.629,
+        "end": 2.73,
+        "dur": 0.102
+      },
+      {
+        "start": 4.785,
+        "end": 4.926,
+        "dur": 0.141
+      },
+      {
+        "start": 5.753,
+        "end": 6.077,
+        "dur": 0.324
+      },
+      {
+        "start": 6.077,
+        "end": 6.265,
+        "dur": 0.188
+      },
+      {
+        "start": 7.887,
+        "end": 8.254,
+        "dur": 0.367
+      },
+      {
+        "start": 9.489,
+        "end": 9.696,
+        "dur": 0.207
+      },
+      {
+        "start": 11.965,
+        "end": 12.381,
+        "dur": 0.416
+      },
+      {
+        "start": 15.532,
+        "end": 15.759,
+        "dur": 0.227
+      },
+      {
+        "start": 17.581,
+        "end": 17.887,
+        "dur": 0.306
+      },
+      {
+        "start": 17.896,
+        "end": 18.086,
+        "dur": 0.191
+      },
+      {
+        "start": 18.093,
+        "end": 18.195,
+        "dur": 0.102
+      },
+      {
+        "start": 20.099,
+        "end": 20.39,
+        "dur": 0.292
+      },
+      {
+        "start": 21.416,
+        "end": 21.612,
+        "dur": 0.197
+      }
+    ]
+  }
+}

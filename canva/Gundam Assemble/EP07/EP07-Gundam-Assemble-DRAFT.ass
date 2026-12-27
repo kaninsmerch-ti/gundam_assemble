@@ -1,0 +1,110 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubLine,Prompt SemiBold,70,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,6.0,3.5,5,85,205,0,1
+Style: SubBox,Prompt SemiBold,58,&H00FFFFFF,&H000000FF,&H440A0C10,&H440A0C10,0,0,0,0,100,100,0,0,3,16.0,0.0,5,85,205,0,1
+Style: SubClimax,Kanit ExtraBold,82,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,0,0,0,0,100,100,0,0,1,6.5,4.0,5,85,205,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.65,SubBox,,0,0,0,,{\an5\pos(480,1278)}{\1a&H00&}{\c&H0069CBEC&}คอมโบ {\c&H00FFFFFF&}{\1a&HFF&}Epic Shot RX-78-2
+Dialogue: 0,0:00:00.65,0:00:01.75,SubBox,,0,0,0,,{\an5\pos(480,1278)}{\1a&H00&}คอมโบ {\1a&HFF&}Epic Shot RX-78-2
+Dialogue: 1,0:00:00.65,0:00:01.75,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}คอมโบ {\1a&H00&}{\c&H0069CBEC&}Epic Shot {\c&H00FFFFFF&}{\1a&HFF&}RX-78-2
+Dialogue: 0,0:00:01.75,0:00:03.06,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}คอมโบ Epic Shot {\1a&HFF&}RX-78-2
+Dialogue: 1,0:00:01.75,0:00:03.06,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}คอมโบ Epic Shot {\1a&H00&}{\c&H0069CBEC&}RX-78-2{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.06,0:00:03.83,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}จะมีโอกาส {\c&H00FFFFFF&}{\1a&HFF&}One-Shot
+Dialogue: 0,0:00:03.83,0:00:04.75,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}จะมีโอกาส {\1a&HFF&}One-Shot
+Dialogue: 1,0:00:03.83,0:00:04.75,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}จะมีโอกาส {\1a&H00&}{\c&H0069CBEC&}One-Shot{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.75,0:00:05.51,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}Zaku II {\c&H00FFFFFF&}{\1a&HFF&}HP 12 ได้กี่ %?!
+Dialogue: 0,0:00:05.51,0:00:06.07,SubBox,,0,0,0,,{\an5\pos(480,1278)}{\1a&H00&}Zaku II {\1a&HFF&}HP 12 ได้กี่ %?!
+Dialogue: 1,0:00:05.51,0:00:06.07,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}Zaku II {\1a&H00&}{\c&H0069CBEC&}HP 12 {\c&H00FFFFFF&}{\1a&HFF&}ได้กี่ %?!
+Dialogue: 0,0:00:06.07,0:00:07.52,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}Zaku II HP 12 {\1a&HFF&}ได้กี่ %?!
+Dialogue: 1,0:00:06.07,0:00:07.52,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}Zaku II HP 12 {\1a&H00&}{\c&H0069CBEC&}ได้กี่ %?!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.52,0:00:07.95,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}มาจำลอง{\c&H00FFFFFF&}{\1a&HFF&}ให้ดูทุกกรณีครับ!
+Dialogue: 0,0:00:07.95,0:00:09.31,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}มาจำลอง{\1a&HFF&}ให้ดูทุกกรณีครับ!
+Dialogue: 1,0:00:07.95,0:00:09.31,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}มาจำลอง{\1a&H00&}{\c&H0069CBEC&}ให้ดูทุกกรณีครับ!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.36,0:00:10.00,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}เริ่มที่ {\c&H00FFFFFF&}{\1a&HFF&}ตัวคอมโบเลย!
+Dialogue: 0,0:00:10.00,0:00:11.19,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}เริ่มที่ {\1a&HFF&}ตัวคอมโบเลย!
+Dialogue: 1,0:00:10.00,0:00:11.19,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เริ่มที่ {\1a&H00&}{\c&H0069CBEC&}ตัวคอมโบเลย!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.19,0:00:11.71,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}การ์ด {\c&H00FFFFFF&}{\1a&HFF&}Epic Shot ยิงไกล 5 ช่อง
+Dialogue: 0,0:00:11.71,0:00:12.57,SubBox,,0,0,0,,{\an5\pos(480,1278)}{\1a&H00&}การ์ด {\1a&HFF&}Epic Shot ยิงไกล 5 ช่อง
+Dialogue: 1,0:00:11.71,0:00:12.57,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,0)}{\1a&HFF&}การ์ด {\1a&H00&}{\c&H0069CBEC&}Epic Shot {\c&H00FFFFFF&}{\1a&HFF&}ยิงไกล 5 ช่อง
+Dialogue: 0,0:00:12.57,0:00:14.24,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}การ์ด Epic Shot {\1a&HFF&}ยิงไกล 5 ช่อง
+Dialogue: 1,0:00:12.57,0:00:14.24,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}การ์ด Epic Shot {\1a&H00&}{\c&H0069CBEC&}ยิงไกล 5 ช่อง{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.24,0:00:15.43,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ฐานเริ่ม {\c&H00FFFFFF&}{\1a&HFF&}7 เต๋า
+Dialogue: 0,0:00:15.43,0:00:16.66,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ฐานเริ่ม {\1a&HFF&}7 เต๋า
+Dialogue: 1,0:00:15.43,0:00:16.66,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ฐานเริ่ม {\1a&H00&}{\c&H0069CBEC&}7 เต๋า{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.66,0:00:18.02,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}เพื่อนในระยะ 3 {\c&H00FFFFFF&}{\1a&HFF&}+2 ต่อตัว
+Dialogue: 0,0:00:18.02,0:00:19.32,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}เพื่อนในระยะ 3 {\1a&HFF&}+2 ต่อตัว
+Dialogue: 1,0:00:18.02,0:00:19.32,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เพื่อนในระยะ 3 {\1a&H00&}{\c&H0069CBEC&}+2 ต่อตัว{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.32,0:00:20.49,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}สูงสุดถึง {\c&H00FFFFFF&}{\1a&HFF&}11 เต๋าครับ!
+Dialogue: 0,0:00:20.49,0:00:22.45,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}สูงสุดถึง {\1a&HFF&}11 เต๋าครับ!
+Dialogue: 1,0:00:20.49,0:00:22.45,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}สูงสุดถึง {\1a&H00&}{\c&H0069CBEC&}11 เต๋าครับ!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.50,0:00:24.39,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ไม่มี Upgrade · {\c&H00FFFFFF&}{\1a&HFF&}Zaku II HP 12
+Dialogue: 0,0:00:24.39,0:00:26.68,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ไม่มี Upgrade · {\1a&HFF&}Zaku II HP 12
+Dialogue: 1,0:00:24.39,0:00:26.68,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ไม่มี Upgrade · {\1a&H00&}{\c&H0069CBEC&}Zaku II HP 12{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.68,0:00:27.55,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}0 เพื่อน 7 เต๋า {\c&H00FFFFFF&}{\1a&HFF&}= 0%
+Dialogue: 0,0:00:27.55,0:00:28.01,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}0 เพื่อน 7 เต๋า {\1a&HFF&}= 0%
+Dialogue: 1,0:00:27.55,0:00:28.01,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}0 เพื่อน 7 เต๋า {\1a&H00&}{\c&H0069CBEC&}= 0%{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.01,0:00:28.99,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}1 เพื่อน 9 เต๋า {\c&H00FFFFFF&}{\1a&HFF&}= 0%!
+Dialogue: 0,0:00:28.99,0:00:29.58,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}1 เพื่อน 9 เต๋า {\1a&HFF&}= 0%!
+Dialogue: 1,0:00:28.99,0:00:29.58,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}1 เพื่อน 9 เต๋า {\1a&H00&}{\c&H0069CBEC&}= 0%!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.58,0:00:30.97,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ครบ 2 ตัว {\c&H00FFFFFF&}{\1a&HFF&}= 11 เต๋า
+Dialogue: 0,0:00:30.97,0:00:32.80,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ครบ 2 ตัว {\1a&HFF&}= 11 เต๋า
+Dialogue: 1,0:00:30.97,0:00:32.80,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ครบ 2 ตัว {\1a&H00&}{\c&H0069CBEC&}= 11 เต๋า{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.80,0:00:34.84,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ต้องเข้า ≥10/11 {\c&H00FFFFFF&}{\1a&HFF&}+ ติดคริ
+Dialogue: 0,0:00:34.84,0:00:36.54,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ต้องเข้า ≥10/11 {\1a&HFF&}+ ติดคริ
+Dialogue: 1,0:00:34.84,0:00:36.54,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ต้องเข้า ≥10/11 {\1a&H00&}{\c&H0069CBEC&}+ ติดคริ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.54,0:00:38.16,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}โอกาสเลยแค่ {\c&H00FFFFFF&}{\1a&HFF&}11% ครับ!
+Dialogue: 0,0:00:38.16,0:00:40.00,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}โอกาสเลยแค่ {\1a&HFF&}11% ครับ!
+Dialogue: 1,0:00:38.16,0:00:40.00,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}โอกาสเลยแค่ {\1a&H00&}{\c&H0069CBEC&}11% ครับ!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.05,0:00:41.07,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}อยากดับชัวร์ {\c&H00FFFFFF&}{\1a&HFF&}ต้องทำไง?
+Dialogue: 0,0:00:41.07,0:00:42.16,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}อยากดับชัวร์ {\1a&HFF&}ต้องทำไง?
+Dialogue: 1,0:00:41.07,0:00:42.16,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}อยากดับชัวร์ {\1a&H00&}{\c&H0069CBEC&}ต้องทำไง?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.16,0:00:43.65,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}+1 Str Up {\c&H00FFFFFF&}{\1a&HFF&}ได้ 24.5%
+Dialogue: 0,0:00:43.65,0:00:45.62,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}+1 Str Up {\1a&HFF&}ได้ 24.5%
+Dialogue: 1,0:00:43.65,0:00:45.62,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}+1 Str Up {\1a&H00&}{\c&H0069CBEC&}ได้ 24.5%{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.62,0:00:46.86,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}+2 Str Up {\c&H00FFFFFF&}{\1a&HFF&}ได้ 41.1%!
+Dialogue: 0,0:00:46.86,0:00:48.65,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}+2 Str Up {\1a&HFF&}ได้ 41.1%!
+Dialogue: 1,0:00:46.86,0:00:48.65,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}+2 Str Up {\1a&H00&}{\c&H0069CBEC&}ได้ 41.1%!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:48.65,0:00:49.46,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ถ้าแปะ {\c&H00FFFFFF&}{\1a&HFF&}Fracture (+3) ก่อน
+Dialogue: 0,0:00:49.46,0:00:52.18,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ถ้าแปะ {\1a&HFF&}Fracture (+3) ก่อน
+Dialogue: 1,0:00:49.46,0:00:52.18,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ถ้าแปะ {\1a&H00&}{\c&H0069CBEC&}Fracture (+3) ก่อน{\c&H00FFFFFF&}
+Dialogue: 0,0:00:52.18,0:00:53.60,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}แค่ 9 เต๋าพุ่ง {\c&H00FFFFFF&}{\1a&HFF&}42.7% แล้ว!
+Dialogue: 0,0:00:53.60,0:00:55.18,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}แค่ 9 เต๋าพุ่ง {\1a&HFF&}42.7% แล้ว!
+Dialogue: 1,0:00:53.60,0:00:55.18,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}แค่ 9 เต๋าพุ่ง {\1a&H00&}{\c&H0069CBEC&}42.7% แล้ว!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:55.18,0:00:56.37,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ครบ 11 เต๋า {\c&H00FFFFFF&}{\1a&HFF&}โอกาสยิงดับ...
+Dialogue: 0,0:00:56.37,0:00:58.32,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ครบ 11 เต๋า {\1a&HFF&}โอกาสยิงดับ...
+Dialogue: 1,0:00:56.37,0:00:58.32,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ครบ 11 เต๋า {\1a&H00&}{\c&H0069CBEC&}โอกาสยิงดับ...{\c&H00FFFFFF&}
+Dialogue: 0,0:00:58.32,0:00:58.77,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ทะลุ {\c&H00FFFFFF&}{\1a&HFF&}75.2% เลยครับ!
+Dialogue: 0,0:00:58.77,0:01:00.41,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ทะลุ {\1a&HFF&}75.2% เลยครับ!
+Dialogue: 1,0:00:58.77,0:01:00.41,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ทะลุ {\1a&H00&}{\c&H0069CBEC&}75.2% เลยครับ!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:00.41,0:01:02.02,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}เจอ Shield 1 ใบ {\c&H00FFFFFF&}{\1a&HFF&}ยัง 54.4%!
+Dialogue: 0,0:01:02.02,0:01:03.61,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}เจอ Shield 1 ใบ {\1a&HFF&}ยัง 54.4%!
+Dialogue: 1,0:01:02.02,0:01:03.61,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เจอ Shield 1 ใบ {\1a&H00&}{\c&H0069CBEC&}ยัง 54.4%!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:03.66,0:01:04.31,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}สรุปจาก {\c&H00FFFFFF&}{\1a&HFF&}ตัวเลขจริง
+Dialogue: 0,0:01:04.31,0:01:05.44,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}สรุปจาก {\1a&HFF&}ตัวเลขจริง
+Dialogue: 1,0:01:04.31,0:01:05.44,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}สรุปจาก {\1a&H00&}{\c&H0069CBEC&}ตัวเลขจริง{\c&H00FFFFFF&}
+Dialogue: 0,0:01:05.44,0:01:06.69,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}One-Shot {\c&H00FFFFFF&}{\1a&HFF&}เป็นไปได้จริงครับ
+Dialogue: 0,0:01:06.69,0:01:09.84,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}One-Shot {\1a&HFF&}เป็นไปได้จริงครับ
+Dialogue: 1,0:01:06.69,0:01:09.84,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}One-Shot {\1a&H00&}{\c&H0069CBEC&}เป็นไปได้จริงครับ{\c&H00FFFFFF&}
+Dialogue: 0,0:01:09.84,0:01:10.39,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}สูงสุด {\c&H00FFFFFF&}{\1a&HFF&}75% (มี Fracture)
+Dialogue: 0,0:01:10.39,0:01:12.13,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}สูงสุด {\1a&HFF&}75% (มี Fracture)
+Dialogue: 1,0:01:10.39,0:01:12.13,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}สูงสุด {\1a&H00&}{\c&H0069CBEC&}75% (มี Fracture){\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.13,0:01:14.29,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}แต่ตอนเล่นจริง {\c&H00FFFFFF&}{\1a&HFF&}เกิดยาก!
+Dialogue: 0,0:01:14.29,0:01:16.16,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}แต่ตอนเล่นจริง {\1a&HFF&}เกิดยาก!
+Dialogue: 1,0:01:14.29,0:01:16.16,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}แต่ตอนเล่นจริง {\1a&H00&}{\c&H0069CBEC&}เกิดยาก!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:16.16,0:01:17.76,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}เพื่อน 2 ตัว {\c&H00FFFFFF&}{\1a&HFF&}ยืนระยะ 3
+Dialogue: 0,0:01:17.76,0:01:19.47,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}เพื่อน 2 ตัว {\1a&HFF&}ยืนระยะ 3
+Dialogue: 1,0:01:17.76,0:01:19.47,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}เพื่อน 2 ตัว {\1a&H00&}{\c&H0069CBEC&}ยืนระยะ 3{\c&H00FFFFFF&}
+Dialogue: 0,0:01:19.47,0:01:20.54,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}แถมเสี่ยงโดน {\c&H00FFFFFF&}{\1a&HFF&}AOE กวาด!
+Dialogue: 0,0:01:20.54,0:01:21.68,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}แถมเสี่ยงโดน {\1a&HFF&}AOE กวาด!
+Dialogue: 1,0:01:20.54,0:01:21.68,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}แถมเสี่ยงโดน {\1a&H00&}{\c&H0069CBEC&}AOE กวาด!{\c&H00FFFFFF&}
+Dialogue: 0,0:01:21.68,0:01:23.63,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(120,0)}{\1a&H00&}{\c&H0069CBEC&}ตอนหน้าอยากดูตัวไหน {\c&H00FFFFFF&}{\1a&HFF&}เมนต์เลย!
+Dialogue: 0,0:01:23.63,0:01:25.13,SubBox,,0,0,0,,{\an5\pos(480,1278)\fad(0,55)}{\1a&H00&}ตอนหน้าอยากดูตัวไหน {\1a&HFF&}เมนต์เลย!
+Dialogue: 1,0:01:23.63,0:01:25.13,SubBox,,0,0,0,,{\an5\pos(480,1278)\3a&HFF&\4a&HFF&\fad(120,55)}{\1a&HFF&}ตอนหน้าอยากดูตัวไหน {\1a&H00&}{\c&H0069CBEC&}เมนต์เลย!{\c&H00FFFFFF&}

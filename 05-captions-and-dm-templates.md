@@ -58,18 +58,28 @@ Quick tip: Keep Char's Zaku II at 1 Energy early so Checkmate is ready when they
 
 ---
 
-## 4. YouTube Shorts Title, Description & Pinned Comment
+## 4. YouTube Shorts & Long-Form (`@tk.tabletop` — Statistical Analysis Template)
 
-- **SEO Title Formula (Under 60 chars):**
-  - `Gundam Assemble ST01 Has 2 S-Tier Meta Units?! #shorts`
-  - `Stop Making This Timeline Mistake in Gundam Assemble`
-  - `Best 1st Expansion to Buy in Gundam Assemble (EX02 Combo)`
-- **Pinned Comment Template:**
+- **SEO Stat-Hook Title Formula (`<= 60 chars`):**
+  - `[Unit] (X VP): [Option A] vs [Option B] อันไหนคุ้มกว่า? #Shorts`
+  - `ทำไม [Unit] เลข Base ดี แต่ได้แค่ B-TIER? ST01 Math #Shorts`
+  - `ผ่ากล่อง [SET] ด้วย Python Simulation 100,000 รอบ! (25 VP Meta)` *(Long-Form 16:9)*
+- **Description Template (Mandatory — never leave blank!):**
   ```text
-  Full Squad & Tabletop Gear Loadout from this video:
-  - Starter Set 01 [ST01]: [Affiliate Link]
-  - Expansion Pack 02 [EX02]: [Affiliate Link]
-  - Matte Tactics Card Sleeves & D10 Dice Tray: [Affiliate Link]
+  พิสูจน์ [Unit Name] ([Set-ID] · [VP] VP · [HP] HP · Start TL [TL]) ด้วย Python Monte Carlo Simulation (n = 100,000 รอบ | D10: 4+ Hit, 9–10 Crit):
+  • [Weapon 1] (TL X | Nd): ED = X.XX | ED/TL = X.XX | vs 1-Shield = X.XX
+  • [Weapon 2 / Combo] (TL X | Nd): ED = X.XX | P(Kill 12 HP) = XX.X%
+  • สรุป: [1-sentence honest verdict backed by numbers]
 
-  Which Mobile Suit do you want a 30-second combo guide on next? 👇
+  #GundamAssemble #[SET] #[UnitSlug] #TabletopMath #Shorts
   ```
+- **Data-Backed Pinned Comment Template:**
+  ```text
+  📊 ตารางเลขจริง [Unit Name] (Simulation 100,000 รอบ | D10: 4+ Hit, 9+ Crit)
+  • [Weapon 1]: ED X.XX | ED/TL X.XX | vs 1-Shield X.XX | CV X.XX
+  • [Weapon 2]: ED X.XX | ED/TL X.XX | P(Kill 12 HP) XX.X%
+  • ข้อควรระวัง / Rules Edge Case: [1 line]
+
+  คำถามชวนถก: [binary question with trade-off] 👇
+  ```
+  *(Optional affiliate stack inside pinned comment or YouTube Shopping 4-slot tags: core box + companion box + D10 dice/sleeves + matching HG/FM Gunpla kit.)*

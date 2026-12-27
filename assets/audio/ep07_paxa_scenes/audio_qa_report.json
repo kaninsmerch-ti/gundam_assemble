@@ -1,0 +1,170 @@
+[
+  {
+    "scene": "S01",
+    "file": "ep07_s01_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 12.79,
+      "chars_per_sec": 8.52,
+      "pause_count": 8,
+      "max_pause_s": 0.51,
+      "mean_volume_db": -19.7,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "เปิดกล่อง ST01 แล้ว ปู่ RX-78-2 ใน Gundam Assemble น่าเอาลงทีมหรือควรวางไว้บนชั้น? มาดูจุดโหดกับปืน 14 เต๋า ใน 45 วิครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S02",
+    "file": "ep07_s02_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 21.01,
+      "chars_per_sec": 7.95,
+      "pause_count": 19,
+      "max_pause_s": 0.45,
+      "mean_volume_db": -19.1,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สแตตเลือด 15, ราคา 8 VP, เริ่ม Timeline 2 อาวุธแรก Vulcan Guns ยิงระยะ 2 สามเต๋า, ติดคริทอยเพิ่มอีก 2 เต๋า! ส่วน Beam Saber ประชิด 6 เต๋า, ปิดโล่ Shield Upgrade ศัตรูได้ทั้งหมด, แถมคริบวกดาเมจ 2!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S03",
+    "file": "ep07_s03_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 26.63,
+      "chars_per_sec": 10.85,
+      "pause_count": 12,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -19.4,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "มาดูความสามารถกันครับ Frenzied Charge จ่าย 1 Energy เดิน 2 บวก Beam Saber ตาม Garrison ที่ช่วยได้ และ Escape from Side 7 ช่วย Garrison ได้ Energy 1 ฟรี แต่จุดสังเกตลึกๆ ที่คนไม่ค่อยพูดคือ สองความสามารถผูกกับ Garrison หมดเลย แถม Beam Saber แค่คว่ำโล่ ไม่ได้ทำลายทิ้ง และที่ Timeline 3 ทอย 6 เต๋า ยังน้อยกว่า Epyon ถึง 3 เต๋าครับ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S04",
+    "file": "ep07_s04_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 20.13,
+      "chars_per_sec": 9.69,
+      "pause_count": 17,
+      "max_pause_s": 0.46,
+      "mean_volume_db": -19.4,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "การ์ดคู่ใจ ST01 3 ใบ: Epic Shot ยิงไกล 5 ช่อง ดันร่วมกับเพื่อนเป็น 11 เต๋า เสริม Limiter Release พุ่งถึง 14 เต๋า และ Hero's Might รับ Energy 2 ฟรี แต่ระวังนะครับ ยืนกระจุก 3 ตัวในระยะ 3 เสี่ยงโดน Wing Zero กวาดทีเดียวทั้งทีม!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S05",
+    "file": "ep07_s05_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 22.1,
+      "chars_per_sec": 9.05,
+      "pause_count": 13,
+      "max_pause_s": 0.46,
+      "mean_volume_db": -19.8,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "จัดทีม 22 VP ใน ST01 ล้วน: ให้ Vidar วิ่งยึดจุด Timeline 1, Char แปะ Fracture เปิดทาง แล้วให้ปู่ RX-78-2 ยืนค้ำ 15 HP ช่วย Garrison, พร้อมยิง Epic Shot 11 เต๋า! หรือจะเอาไปต่อยอดกล่อง EX01 คู่ Torohachi กับ Unicorn, ก็เข้ากันสุดครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S06",
+    "file": "ep07_s06_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 21.58,
+      "chars_per_sec": 8.66,
+      "pause_count": 16,
+      "max_pause_s": 0.51,
+      "mean_volume_db": -19.7,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สรุปแบบไม่อวย ปู่ RX-78-2 ให้ระดับ B-Tier ครับ ถึกเล่นง่าย เก่งมากในด่าน Garrison แต่ถ้าด่านตีกันล้วน จ่าย 8 VP ตัวอื่นในกล่องคุ้มกว่า ปิดครบ 6 ตัวใน ST01 แล้ว กดติดตามรอ EP 08 เปิดกล่อง EX01 Unicorn ได้เลย",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  }
+]

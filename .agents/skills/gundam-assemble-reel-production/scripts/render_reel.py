@@ -4,7 +4,7 @@ Gundam Assemble — Reusable Manifest-Driven 9:16 Reel Renderer ($0 Local)
 Generates beat-synced Thai TTS audio clips (edge-tts) and renders a broadcast-
 polished 1080x1920 H.264 MP4 with:
 - Static keyframe Ken Burns (`image` / `png`) or pose-locked Flow clips (`video`)
-  with smooth ping-pong retiming when stretch > 1.56x (zero freeze-frames)
+  with one-way play-once + hold-last-frame retiming (NEVER ping-pong zoom-in/zoom-out)
 - Edge-headless Band 1 / Card Spotlight RGBA PNG overlays (`frame0_instant`,
   `slide_up`, `climax_pop`, `beat_cards`, `phrase_subs`)
 - Animated Thai Band 3 captions via FFmpeg `libass` (`HarfBuzz`, `Prompt SemiBold`
@@ -31,11 +31,13 @@ import argparse
 import asyncio
 import json
 import math
+import os
 import re
 import shutil
 import struct
 import subprocess
 import tempfile
+import time
 import wave
 from pathlib import Path
 from typing import Any
@@ -43,6 +45,14 @@ from typing import Any
 import imageio_ffmpeg
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+PAXA_TTS_URL = "https://api.paxalabs.com/v1/tts"
+DEFAULT_PAXA_MODEL = "paxa-tts-flash-v2"
+DEFAULT_PAXA_VOICE = "kluaytod"
+PAXA_ENV_PATHS = (
+    Path(r"C:\Time\Project\Gundam Assemble\.env"),
+    Path(r"C:\Time\Project\Affiliate Deals\video-production\.env"),
+    Path(r"C:\Time\Project\Affiliate Deals\.env"),
+)
 
 ASS_HEADER = """[Script Info]
 ScriptType: v4.00+
@@ -89,14 +99,141 @@ def get_duration(media_path: Path) -> float:
     return h * 3600 + mi * 60 + s
 
 
+def load_paxa_api_key(root_dir: Path | None = None) -> str | None:
+    env_val = os.environ.get("PAXA_API_KEY", "").strip()
+    if env_val:
+        return env_val
+    candidates = ([root_dir / ".env"] if root_dir else []) + list(PAXA_ENV_PATHS)
+    for env_path in candidates:
+        if not env_path.exists():
+            continue
+        for raw_line in env_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            if k.strip() == "PAXA_API_KEY":
+                cleaned = v.strip().strip('"').strip("'")
+                if cleaned:
+                    return cleaned
+    return None
+
+
+def convert_tags_for_paxa(text: str, style: str | None = None, use_style_tags: bool = True) -> str:
+    out = text.strip()
+    for pat, repl in (
+        (r"<\s*short\s+pause\s*>", "[short pause]"),
+        (r"<\s*long\s+pause\s*>", "[long pause]"),
+        (r"<\s*pause\s*>", "[pause]"),
+        (r"<\s*laughs?\s*>", "[laughs]"),
+        (r"<\s*sighs?\s*>", "[sighs]"),
+        (r"<\s*breath\s*>", ""),
+        (r"<\s*cough\s*>", ""),
+    ):
+        out = re.sub(pat, repl, out, flags=re.IGNORECASE)
+    out = re.sub(r"<(?!/?(?:emph|whisper)\b)[^>]+>", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s{2,}", " ", out).strip()
+    if use_style_tags and style:
+        cs = style.replace("[", "").replace("]", "").strip()
+        if cs:
+            out = f"[{cs}] {out}"
+    return out
+
+
+def synthesize_paxa_wav(
+    api_key: str,
+    text: str,
+    voice: str,
+    model: str,
+    speed: float,
+    language: str,
+    out_path: Path,
+) -> str | None:
+    import requests
+
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    cur_text = text
+    stripped_once = False
+    retries_left = 2
+    while True:
+        payload = {
+            "text": cur_text,
+            "voice": voice,
+            "model": model,
+            "format": "wav",
+            "sample_rate": 24000,
+            "speed": round(max(0.5, min(1.5, speed)), 3),
+            "language": language,
+            "stream": False,
+        }
+        resp = requests.post(PAXA_TTS_URL, json=payload, headers=headers, timeout=60)
+        if resp.status_code == 200 and resp.content and len(resp.content) >= 512:
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            out_path.write_bytes(resp.content)
+            return resp.headers.get("x-credits-charged")
+        title = ""
+        try:
+            body = resp.json()
+            title = str(body.get("title", "") or "")
+        except Exception:
+            pass
+        if resp.status_code == 400 and title == "tag_invalid" and not stripped_once:
+            stripped_once = True
+            cur_text = re.sub(r"\s{2,}", " ", re.sub(r"\[[^\]]*\]", " ", cur_text)).strip()
+            continue
+        if resp.status_code == 429 and retries_left > 0:
+            retries_left -= 1
+            ra = resp.headers.get("Retry-After", "").strip()
+            wait_s = min(30, max(1, int(float(ra)))) if ra else 5
+            time.sleep(wait_s)
+            continue
+        raise RuntimeError(f"PaxaLabs TTS HTTP {resp.status_code} {title}: {resp.text[:200]}")
+
+
 async def generate_tts_clips(manifest: dict[str, Any], root_dir: Path) -> None:
+    audio_dir = resolve_path(root_dir, manifest["audio_dir"])
+    audio_dir.mkdir(parents=True, exist_ok=True)
+
+    tts_engine = str(manifest.get("tts_engine", "auto") or "auto").lower()
+    paxa_key = load_paxa_api_key(root_dir)
+    use_paxa = tts_engine == "paxa" or (tts_engine == "auto" and bool(paxa_key))
+
+    if use_paxa:
+        if not paxa_key:
+            raise RuntimeError("tts_engine='paxa' requires PAXA_API_KEY in environment or .env")
+        paxa_model = str(manifest.get("paxa_model", DEFAULT_PAXA_MODEL))
+        paxa_voice = str(manifest.get("paxa_voice", DEFAULT_PAXA_VOICE))
+        paxa_speed = float(manifest.get("paxa_speed", 1.0))
+        paxa_lang = str(manifest.get("paxa_language", "th"))
+        try:
+            for idx, sc in enumerate(manifest["scenes"], start=1):
+                sc_id = sc.get("id", f"s{idx:02d}")
+                if sc.get("audio_file"):
+                    print(f"Using custom audio for {sc_id}: {sc['audio_file']}")
+                    continue
+                wav_path = audio_dir / f"{sc_id}.wav"
+                raw_text = str(sc.get("vo_thai") or sc.get("voice_text") or "").strip()
+                style = str(sc.get("vo_style", "") or "").strip() or None
+                paxa_text = convert_tags_for_paxa(raw_text, style=style)
+                credits = synthesize_paxa_wav(
+                    paxa_key, paxa_text, paxa_voice, paxa_model, paxa_speed, paxa_lang, wav_path
+                )
+                print(
+                    f"Generated PaxaLabs TTS: {wav_path.name} ({paxa_voice}, {wav_path.stat().st_size:,} bytes, credits={credits})"
+                )
+                if idx < len(manifest["scenes"]):
+                    time.sleep(0.3)
+            return
+        except Exception as exc:
+            if tts_engine == "paxa":
+                raise
+            print(f"PaxaLabs TTS failed ({exc}); falling back to edge-tts.")
+
     import edge_tts
 
     voice = manifest.get("voice", "th-TH-NiwatNeural")
     rate = manifest.get("rate", "+6%")
     pitch = manifest.get("pitch", "+0Hz")
-    audio_dir = resolve_path(root_dir, manifest["audio_dir"])
-    audio_dir.mkdir(parents=True, exist_ok=True)
 
     for idx, sc in enumerate(manifest["scenes"], start=1):
         sc_id = sc.get("id", f"s{idx:02d}")
@@ -416,6 +553,9 @@ def write_ass_file(
 def build_zoompan_expr(motion: str, n_frames: int) -> str:
     if motion == "zoom_out_slow":
         return f"1.07-0.07*(on/{n_frames})"
+    if motion == "zoom_in_hold":
+        hold_frames = max(1, min(n_frames, 180))
+        return f"min(1.07,1.0+0.07*(on/{hold_frames}))"
     if motion == "zoom_in_gentle":
         return f"1.0+0.05*(on/{n_frames})"
     if motion == "zoom_in_punch":
@@ -431,8 +571,9 @@ def build_base_video_filter(
     fps: int,
     blur_backdrop: bool,
     fit_mode: str = "cover",
-) -> tuple[str, bool]:
-    """Return filter string producing `[vbase]` (uses ping-pong when stretch > 1.56x)."""
+    max_slow: float = 1.65,
+) -> tuple[str, str]:
+    """Return filter string producing `[vbase]` using ONE-WAY play-once + hold last frame (NEVER ping-pong)."""
     ratio = clip_dur_exact / max(0.1, src_dur)
     grade = "eq=contrast=1.04:saturation=1.06:brightness=0.01"
     if blur_backdrop:
@@ -446,38 +587,23 @@ def build_base_video_filter(
     else:
         geom = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
 
-    if ratio <= 1.56:
+    if ratio <= max_slow:
         flt = (
             f"[0:v]setpts={ratio:.6f}*PTS,"
             f"{geom},fps={fps},setsar=1,{grade},"
             f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
         )
-        return flt, False
+        return flt, f"{ratio:.2f}x"
 
-    pingpong_cycle = src_dur * 1.45 * 2.0
-    cycles = max(1, math.ceil((clip_dur_exact + 0.5) / max(0.5, pingpong_cycle)))
-    if cycles == 1:
-        flt = (
-            f"[0:v]setpts=1.45*PTS,"
-            f"{geom},fps={fps},setsar=1,{grade},"
-            f"split[vf][vr];"
-            f"[vr]reverse,setpts=PTS-STARTPTS[vrev];"
-            f"[vf][vrev]concat=n=2:v=1:a=0,"
-            f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
-        )
-    else:
-        fwd_labels = "".join(f"[vf{i}]" for i in range(cycles))
-        rev_labels = "".join(f"[vr{i}]" for i in range(cycles))
-        pair_labels = "".join(f"[vf{i}][vr{i}]" for i in range(cycles))
-        flt = (
-            f"[0:v]setpts=1.45*PTS,"
-            f"{geom},fps={fps},setsar=1,{grade},"
-            f"split={cycles + 1}{fwd_labels}[vrsrc];"
-            f"[vrsrc]reverse,setpts=PTS-STARTPTS,split={cycles}{rev_labels};"
-            f"{pair_labels}concat=n={cycles * 2}:v=1:a=0,"
-            f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
-        )
-    return flt, True
+    played_dur = src_dur * max_slow
+    pad_dur = max(0.5, clip_dur_exact - played_dur + 1.0)
+    flt = (
+        f"[0:v]setpts={max_slow:.6f}*PTS,"
+        f"{geom},fps={fps},setsar=1,{grade},"
+        f"tpad=stop_mode=clone:stop_duration={pad_dur:.4f},"
+        f"trim=duration={clip_dur_exact:.4f},setpts=PTS-STARTPTS[vbase]"
+    )
+    return flt, f"play-once({max_slow:.2f}x)+hold"
 
 
 def render_scene_clip(
@@ -530,10 +656,14 @@ def render_scene_clip(
         if not src_media.exists():
             raise FileNotFoundError(f"Missing scene video: {src_media}")
         src_dur = get_duration(src_media)
-        vbase_flt, used_pingpong = build_base_video_filter(
-            src_dur, clip_dur_exact, fps, blur, fit_mode=fit_mode
+        vbase_flt, mode_tag = build_base_video_filter(
+            src_dur,
+            clip_dur_exact,
+            fps,
+            blur,
+            fit_mode=fit_mode,
+            max_slow=float(sc.get("max_slow", 1.65)),
         )
-        mode_tag = "ping-pong" if used_pingpong else f"{clip_dur_exact / src_dur:.2f}x"
         if fit_mode == "bezel_16x9":
             mode_tag = f"{mode_tag}+bezel"
 
@@ -726,11 +856,12 @@ def render_video(manifest: dict[str, Any], root_dir: Path) -> None:
 
         for idx, sc in enumerate(scenes, start=1):
             sc_id = sc.get("id", f"s{idx:02d}")
-            src_audio = (
-                resolve_path(root_dir, sc["audio_file"])
-                if sc.get("audio_file")
-                else audio_dir / f"{sc_id}.mp3"
-            )
+            if sc.get("audio_file"):
+                src_audio = resolve_path(root_dir, sc["audio_file"])
+            else:
+                wav_cand = audio_dir / f"{sc_id}.wav"
+                mp3_cand = audio_dir / f"{sc_id}.mp3"
+                src_audio = wav_cand if wav_cand.exists() else mp3_cand
             if not src_audio.exists():
                 raise FileNotFoundError(f"Missing audio for scene {sc_id}: {src_audio}")
 

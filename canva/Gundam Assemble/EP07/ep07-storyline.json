@@ -1,0 +1,219 @@
+{
+  "episode_code": "EP 07",
+  "episode_title": "ST01-U01 RX-78-2 Gundam — คอมโบ Epic Shot ยิง Char's Zaku II (HP 12) ดับกี่ %?! (Rev 8 · Showdown Style)",
+  "hero_unit_id": "ST01-U01",
+  "target_runtime": "~35s",
+  "hook_pattern": "Mathhammer Showdown Adaptation: Diagonal VS Intro -> Range 3 -> 12-Seg HP Bar & D10 Tiles (0%/0%/11.0%) -> -4 deg 75.2% Climax Stamp",
+  "scenes": [
+    {
+      "id": "S01",
+      "planned_keyframe_image": "assets/analytics-charts/ep07-s01-vs-intro-9x16.png",
+      "time": "0:00–0:04",
+      "beat": "Diagonal VS Matchup Splash: RX-78-2 + Face-Up Epic Shot Card vs Char's Zaku II (8 VP · 12 HP)",
+      "cast": [
+        {
+          "unit_id": "ST01-U01",
+          "role": "hero",
+          "keywords": [
+            "rx-78-2",
+            "epic shot",
+            "gundam"
+          ]
+        },
+        {
+          "unit_id": "ST01-U04",
+          "role": "enemy",
+          "keywords": [
+            "char",
+            "zaku",
+            "ชาร์",
+            "ซากุ"
+          ]
+        }
+      ],
+      "upper_headline": "คอมโบ Epic Shot ยิง HP 12 ดับกี่ %?!",
+      "upper_accent": "HP 12",
+      "upper_sub": "Gundam Assemble · ST01-U01 RX-78-2 · จำลอง 100,000 รอบ",
+      "lower_tag": "ST01-T01 · EPIC SHOT LAB",
+      "lower_callout": "จะมีโอกาส One-Shot Char's Zaku II (HP 12) ได้กี่ %?!",
+      "vo_thai": "คอมโบ Epic Shot ของ RX-78-2 จะมีโอกาส One-Shot Char's Zaku II HP 12 ได้กี่ %?! มาจำลองให้ดูทุกกรณีครับ!",
+      "vo_segments": [
+        {
+          "style": "curious, sharp Thai gamer hook",
+          "text": "คอมโบ Epic Shot ของ อาร์เอ็กซ์ เจ็ดสิบแปด ขีด สอง <short pause> จะมีโอกาส One-Shot ซากุทูของชาร์ HP 12 ได้กี่เปอร์เซ็นต์?! <short pause>"
+        },
+        {
+          "style": "brisk payoff lead-in",
+          "text": "มาจำลองให้ดูทุกกรณีครับ!"
+        }
+      ],
+      "vo_phonetic": "คอมโบอีปิกช็อตของอาร์เอ็กซ์เจ็ดสิบแปดขีดสอง จะมีโอกาสวันช็อตซากุทูของชาร์เอชพีสิบสองได้กี่เปอร์เซ็นต์ มาจำลองให้ดูทุกกรณีครับ",
+      "props": "Diagonal Obsidian-Gold vs Crimson-Obsidian VS Splash with clean Bandai studio cutouts (RX-78-2 upper-left, Char's Zaku II lower-right) + stylized face-up ST01-T01 Epic Shot card tucked beside RX-78-2 + massive gold VS badge (optional live-tabletop Flow variant available at Gate 3)",
+      "camera_plan": "$0 Local Mathhammer-Style Motion Clip (30 fps H.264): assets/ep07-visuals/stat-animations/ep07-s01-vs-intro-anim.mp4 — Frame-0 instant VS + cutouts, crisp punch-in of Epic Shot card & teaser pill."
+    },
+    {
+      "id": "S02",
+      "planned_keyframe_image": "assets/analytics-charts/ep07-s02-range3-diagram-9x16.png",
+      "time": "0:04–0:10",
+      "beat": "Epic Shot Combo Intro + Animated Range 3 Highlight on 2 Generic Allies (+2 Dice Each = 11 Dice)",
+      "cast": [
+        {
+          "unit_id": "ST01-U01",
+          "role": "hero",
+          "keywords": [
+            "rx-78-2",
+            "epic shot"
+          ]
+        },
+        {
+          "unit_id": "ST01-U06",
+          "role": "teammate",
+          "keywords": [
+            "เพื่อน",
+            "ระยะ 3"
+          ]
+        },
+        {
+          "unit_id": "ST01-U05",
+          "role": "teammate",
+          "keywords": [
+            "เพื่อน",
+            "ระยะ 3"
+          ]
+        }
+      ],
+      "upper_headline": "ระยะเพื่อน 3 ช่อง: +2 เต๋าต่อตัว!",
+      "upper_accent": "+2 เต๋า",
+      "upper_sub": "ฐาน 7 + เพื่อน 2 ตัว (+4) = สูงสุด 11 เต๋า",
+      "lower_tag": "RANGE 3 BONUS · 7 → 11 DICE",
+      "lower_callout": "เพื่อนยืนในระยะ 3 ช่องรอบปู่ บวกเพิ่มตัวละ 2 เต๋า!",
+      "vo_thai": "เริ่มที่ตัวคอมโบกันเลย: การ์ด Epic Shot ของ RX-78-2 ยิงไกล 5 ช่อง เริ่ม 7 เต๋า — ถ้ามีเพื่อนยืนใกล้ในระยะ 3 ช่อง จะบวกเพิ่มตัวละ 2 เต๋า เป็นสูงสุด 11 เต๋าครับ!",
+      "vo_segments": [
+        {
+          "style": "crisp, upbeat combo intro",
+          "text": "เริ่มที่ตัวคอมโบกันเลย: การ์ด Epic Shot ของ อาร์เอ็กซ์ เจ็ดสิบแปด ขีด สอง ยิงไกล 5 ช่อง เริ่ม 7 เต๋า <short pause>"
+        },
+        {
+          "style": "clear tactical explanation",
+          "text": "ถ้ามีเพื่อนยืนใกล้ในระยะ 3 ช่อง, จะบวกเพิ่มตัวละ 2 เต๋า เป็นสูงสุด 11 เต๋าครับ!"
+        }
+      ],
+      "vo_phonetic": "เริ่มที่ตัวคอมโบกันเลย การ์ดอีปิกช็อตของอาร์เอ็กซ์เจ็ดสิบแปดขีดสอง ยิงไกลห้าช่อง เริ่มเจ็ดเต๋า ถ้ามีเพื่อนยืนใกล้ในระยะสามช่อง จะบวกเพิ่มตัวละสองเต๋า เป็นสูงสุดสิบเอ็ดเต๋าครับ",
+      "props": "Obsidian-Gold Showdown arena with persistent 2-line question header + hex Range 3 diagram (RX-78-2 center, generic เพื่อน 1 / เพื่อน 2 unnamed silhouettes) + bottom miniature cutouts popping in as allies join (assets/analytics-charts/ep07-s02-range3-diagram-9x16.png)",
+      "camera_plan": "$0 Local Mathhammer-Style Motion Clip (30 fps H.264): assets/ep07-visuals/stat-animations/ep07-s02-range3-anim.mp4 — gold Range 3 ring expands, เพื่อน 1 (+2) -> เพื่อน 2 (+2) -> 11 เต๋า! with matching bottom ally silhouettes."
+    },
+    {
+      "id": "S03",
+      "planned_keyframe_image": "assets/analytics-charts/ep07-s03-epic-shot-allies-9x16.png",
+      "time": "0:10–0:18",
+      "beat": "Tight Animated Scenario Ladder (No Upgrade/Debuff: 0% / 0% / 11.0% — Where 11% Comes From)",
+      "cast": [
+        {
+          "unit_id": "ST01-U01",
+          "role": "hero",
+          "keywords": [
+            "epic shot",
+            "7 เต๋า",
+            "11 เต๋า",
+            "9 เต๋า"
+          ]
+        }
+      ],
+      "upper_headline": "เทียบเพื่อน 0 / 1 / 2 ตัว: ลุ้นแค่ 11%!",
+      "upper_accent": "11%!",
+      "upper_sub": "กรณีไม่มี Upgrade/ดีบัฟ · ต้องเข้า ≥10/11 ลูก + ติดคริ",
+      "lower_tag": "ANIMATED ANALYSIS · 100,000 TRIALS",
+      "lower_callout": "0 เพื่อน = 0% | 1 เพื่อน = 0% | 2 เพื่อน = 11.0% (เข้า ≥10 + คริ)",
+      "vo_thai": "จำลองแบบไม่มี Upgrade เทียบ Char's Zaku II HP 12: คนเดียว 7 เต๋า = 0%, เพื่อน 1 ตัว 9 เต๋า = 0%! ต้องครบ 2 ตัวเป็น 11 เต๋า — แต่ต้องทอยเข้าอย่างน้อย 10 จาก 11 ลูกพร้อมติดคริ โอกาสเลยแค่ 11% ครับ!",
+      "vo_segments": [
+        {
+          "style": "crisp, tight countdown tone",
+          "text": "จำลองแบบไม่มี Upgrade เทียบ ซากุทูของชาร์ HP 12: คนเดียว 7 เต๋า = 0 เปอร์เซ็นต์, เพื่อน 1 ตัว 9 เต๋า = 0 เปอร์เซ็นต์! <short pause>"
+        },
+        {
+          "style": "punchy reveal + plain math",
+          "text": "ต้องครบ 2 ตัวเป็น 11 เต๋า, แต่ต้องทอยเข้าอย่างน้อย 10 จาก 11 ลูกพร้อมติดคริ, โอกาสเลยแค่ 11 เปอร์เซ็นต์ครับ!"
+        }
+      ],
+      "vo_phonetic": "จำลองแบบไม่มีอัปเกรดเทียบซากุทูของชาร์เอชพีสิบสอง คนเดียวเจ็ดเต๋าเท่ากับศูนย์เปอร์เซ็นต์ เพื่อนหนึ่งตัวเก้าเต๋าเท่ากับศูนย์เปอร์เซ็นต์ ต้องครบสองตัวเป็นสิบเอ็ดเต๋า แต่ต้องทอยเข้าอย่างน้อยสิบจากสิบเอ็ดลูกพร้อมติดคริ โอกาสเลยแค่สิบเอ็ดเปอร์เซ็นต์ครับ",
+      "props": "Obsidian-Gold Showdown arena with persistent 12-segment Char's Zaku II HP bar, animated D10 outcome tiles (MISS / -1 HIT / -3 CRIT), Modal Verdict Card (11.0%), and bottom miniature cutouts (assets/analytics-charts/ep07-s03-epic-shot-allies-9x16.png)",
+      "camera_plan": "$0 Local Mathhammer-Style Multi-Beat Motion Clip (30 fps H.264): assets/ep07-visuals/stat-animations/ep07-s03-allies-anim.mp4 — Beat 1 (0 เพื่อน 7d, 6/12 HP, 0.0%) -> Beat 2 (1 เพื่อน 9d, 4/12 HP, 0.0%) -> Beat 3 (2 เพื่อน 11d, 2/12 HP, hero 11.0% Modal Card)."
+    },
+    {
+      "id": "S04",
+      "planned_keyframe_image": "assets/analytics-charts/ep07-s04-upgrade-vs-fracture-9x16.png",
+      "time": "0:18–0:28",
+      "beat": "Animated Booster Comparison: Strength Upgrades (24.5% / 41.1%) vs Fracture (42.7% / 75.2% & 54.4% vs 1-Shield)",
+      "cast": [
+        {
+          "unit_id": "ST01-U01",
+          "role": "hero",
+          "keywords": [
+            "11 เต๋า",
+            "upgrade",
+            "fracture",
+            "rx-78-2"
+          ]
+        }
+      ],
+      "upper_headline": "Upgrade vs Fracture: พุ่งถึง 75.2%!",
+      "upper_accent": "75.2%!",
+      "upper_sub": "เทียบวิธีดันโอกาส One-Shot ตัว HP 12",
+      "lower_tag": "UPGRADE VS FRACTURE · SHIELD CHECK",
+      "lower_callout": "1–2 Str Up = 24.5% / 41.1% | 11d + Fracture = 75.2% (โล่ 1 ใบ = 54.4%)",
+      "vo_thai": "แล้วถ้าอยากให้ดับชัวร์ต้องทำไง? ใส่ 1 Strength Upgrade ได้ 24.5%, ใส่ 2 ชิ้นได้ 41.1%! แต่ถ้าเพื่อนแปะ Fracture บวก 3 ดาเมจก่อน แค่ 9 เต๋าก็พุ่งเป็น 42.7% แล้ว และถ้าครบ 11 เต๋า โอกาสยิงดับทะลุ 75.2% เลยครับ เจอ Shield 1 ใบก็ยัง 54.4%!",
+      "vo_segments": [
+        {
+          "style": "clear comparison buildup",
+          "text": "แล้วถ้าอยากให้ดับชัวร์ต้องทำไง? ใส่ 1 Strength Upgrade ได้ 24.5 เปอร์เซ็นต์, ใส่ 2 ชิ้นได้ 41.1 เปอร์เซ็นต์! <short pause>"
+        },
+        {
+          "style": "excited data climax",
+          "text": "แต่ถ้าเพื่อนแปะ Fracture บวก 3 ดาเมจก่อน, แค่ 9 เต๋าก็พุ่งเป็น 42.7 เปอร์เซ็นต์แล้ว! <short pause> และถ้าครบ 11 เต๋า โอกาสยิงดับทะลุ 75.2 เปอร์เซ็นต์เลยครับ, เจอ Shield 1 ใบก็ยัง 54.4 เปอร์เซ็นต์!"
+        }
+      ],
+      "vo_phonetic": "แล้วถ้าอยากให้ดับชัวร์ต้องทำไง ใส่หนึ่งสเตร็งท์อัปเกรดได้ยี่สิบสี่จุดห้าเปอร์เซ็นต์ ใส่สองชิ้นได้สี่สิบเอ็ดจุดหนึ่งเปอร์เซ็นต์ แต่ถ้าเพื่อนแปะแฟร็กเจอร์บวกสามดาเมจก่อน แค่เก้าเต๋าก็พุ่งเป็นสี่สิบสองจุดเจ็ดเปอร์เซ็นต์แล้ว และถ้าครบสิบเอ็ดเต๋า โอกาสยิงดับทะลุเจ็ดสิบห้าจุดสองเปอร์เซ็นต์เลยครับ เจอชิลด์หนึ่งใบก็ยังห้าสิบสี่จุดสี่เปอร์เซ็นต์",
+      "props": "Obsidian-Gold Showdown arena with booster bar wipes, 11d + Fracture (+3) kill cascade dropping HP bar to 0/12 HP, defeated greyscale Char's Zaku II cutout, and full-width -4 deg tilted gold climax stamp 75.2% โอกาสยิงดับ! (assets/analytics-charts/ep07-s04-upgrade-vs-fracture-9x16.png)",
+      "camera_plan": "$0 Local Mathhammer-Style Multi-Beat Motion Clip (30 fps H.264): assets/ep07-visuals/stat-animations/ep07-s04-boosters-anim.mp4 — bars 24.5% -> 41.1% -> 42.7% -> 0/12 HP kill cascade + greyscale defeated Char's Zaku II + -4 deg tilted 75.2% stamp."
+    },
+    {
+      "id": "S05",
+      "planned_keyframe_image": "assets/analytics-charts/ep07-s05-verdict-summary-9x16.png",
+      "time": "0:28–0:35",
+      "beat": "Realistic One-Shot Verdict Summary (Possible up to 75%, Hard to Pull Off Live) + Evergreen Vote CTA",
+      "cast": [
+        {
+          "unit_id": "ST01-U01",
+          "role": "hero",
+          "keywords": [
+            "rx-78-2",
+            "one-shot"
+          ]
+        }
+      ],
+      "upper_headline": "สรุป: ยิงดับได้จริง… แต่เกิดยาก!",
+      "upper_accent": "แต่เกิดยาก!",
+      "upper_sub": "ต้องมีเพื่อน 2 ตัวในระยะ 3 ช่อง + แปะ Fracture",
+      "lower_tag": "เซฟตาราง & โหวตตอนหน้า",
+      "lower_callout": "ตารางเต็มในเมนต์ปักหมุด · ตอนหน้าอยากดูคอมโบตัวไหนเมนต์เลย!",
+      "vo_thai": "สรุปจากตัวเลขจริง — RX-78-2 One-Shot Char ในนัดเดียวเป็นไปได้จริงครับ สูงสุดถึง 75% ถ้าแปะ Fracture ช่วย แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก เพราะต้องพาเพื่อน 2 ตัวมายืนใกล้ๆ ในระยะ 3 ช่อง แถมเสี่ยงโดน AOE กวาด! ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ!",
+      "vo_segments": [
+        {
+          "style": "calm, honest, unbiased wrap-up",
+          "text": "สรุปจากตัวเลขจริง <short pause> อาร์เอ็กซ์ เจ็ดสิบแปด ขีด สอง One-Shot ชาร์ ในนัดเดียว เป็นไปได้จริงครับ สูงสุดถึง 75 เปอร์เซ็นต์ ถ้าแปะ Fracture ช่วย <short pause>"
+        },
+        {
+          "style": "realistic takeaway",
+          "text": "แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก เพราะต้องพาเพื่อน 2 ตัวมายืนใกล้ๆ ในระยะ 3 ช่อง แถมเสี่ยงโดน AOE กวาด! <short pause>"
+        },
+        {
+          "style": "warm, upbeat CTA",
+          "text": "ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ!"
+        }
+      ],
+      "vo_phonetic": "สรุปจากตัวเลขจริง อาร์เอ็กซ์เจ็ดสิบแปดขีดสองวันช็อตชาร์ในนัดเดียว เป็นไปได้จริงครับ สูงสุดถึงเจ็ดสิบห้าเปอร์เซ็นต์ ถ้าแปะแฟร็กเจอร์ช่วย แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก เพราะต้องพาเพื่อนสองตัวมายืนใกล้ๆ ในระยะสามช่อง แถมเสี่ยงโดนเอโออีกวาด ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ",
+      "props": "Obsidian-Gold Showdown verdict screen: side-by-side KPI cards (11.0% vs 75.2%), reality-check bullets, -4 deg tilted gold stamp ทำได้จริง · แต่เกิดยาก!, bottom RX-78-2 vs defeated Char's Zaku II cutouts (assets/analytics-charts/ep07-s05-verdict-summary-9x16.png)",
+      "camera_plan": "$0 Local Mathhammer-Style Motion Clip (30 fps H.264): assets/ep07-visuals/stat-animations/ep07-s05-verdict-anim.mp4 — staggered KPI cards (11.0% -> 75.2%), reality-check panel, -4 deg tilted gold verdict stamp, and comment CTA."
+    }
+  ]
+}

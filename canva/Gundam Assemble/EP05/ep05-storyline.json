@@ -1,0 +1,228 @@
+{
+  "episode_code": "EP 05",
+  "episode_title": "ST01-U02 Wing Gundam Zero (EW) — AOE กว้างสุดในกล่อง: 9 ช่อง!",
+  "hero_unit_id": "ST01-U02",
+  "target_runtime": "~46s",
+  "hook_pattern": "Peer-to-Peer Signature Flex (Widest 9-Hex AOE in ST01 + 7+ Crit — rotated from EP 02 #1, EP 03 #3, EP 04 #4, EP 06 3A×3B)",
+  "scenes": [
+    {
+      "id": "S01",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s01-keyframe.jpg",
+      "time": "0:00–0:04",
+      "beat": "Peer-to-Peer Signature Flex SEO Hook (Widest 9-Hex AOE in ST01 + 7+ Crit)",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero"
+        }
+      ],
+      "upper_headline": "AOE กว้างสุดในกล่อง: 9 ช่อง!",
+      "upper_accent": "9 ช่อง!",
+      "upper_sub": "Gundam Assemble · ST01-U02 Wing Gundam Zero (EW)",
+      "lower_tag": "9 VP · HP 12 · AOE CANNON",
+      "lower_callout": "ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง แถมออก 7 ก็ติดคริ!",
+      "vo_thai": "ใครชอบยิง AOE หนักๆ ต้องตัวนี้เลย! Wing Gundam Zero ใน Gundam Assemble ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง แถมออก 7 ก็ติดคริ!",
+      "vo_segments": [
+        {
+          "style": "brisk, friendly, excited Thai TikTok gamer hook",
+          "text": "ใครชอบยิง AOE หนักๆ ต้องตัวนี้เลย! วิงกันดั้มซีโร่ ใน Gundam Assemble <short pause>"
+        },
+        {
+          "style": "punchy, enthusiastic flex payoff",
+          "text": "ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง, แถมออก 7 ก็ติดคริ!"
+        }
+      ],
+      "vo_phonetic": "ใครชอบยิงเอโออีหนักๆ ต้องตัวนี้เลย! วิงกันดั้มซีโร่ในกันดั้มแอสเซมเบิล ยิงปืนคู่กว้างสุดในกล่องทีเดียวเก้าช่อง แถมออกเจ็ดก็ติดคริ!",
+      "props": "High-angle bird's-eye view (~70-degree top-down) of Solo ST01-U02 Wing Gundam Zero (EW) (hovering on a single vertical black flight peg centered on ONE 48×42mm black hex base, ~67mm tall × ~77mm wide feathered angelic white wingspan, aiming dark gunmetal Twin Buster Rifle forward-left) on dark GM01 hex mat, with the exact official 9-hex AOE wedge (3+3+2+1 contiguous hex tiles fanning out in front of the Twin Buster Rifle muzzle) cleanly highlighted in translucent crimson-red tactical hex borders/glow directly on the hex grid, plus stationary glossy jet-black 20mm D10 dice nearby showing crisp white 7, 8, 9, 10 faces (no other miniatures)",
+      "camera_plan": "0-credit 2K Nano Banana 3 keyframe + local FFmpeg Ken Burns (zoom_in_slow): Frame-0 instant hook (0 ms fade), crisp high-angle bird's-eye tabletop view (~70-degree top-down) clearly displaying rigid static Wing Zero EW's 77mm feathered wingspan and the exact 9-hex crimson-red AOE wedge across the GM01 hex mat so muted viewers instantly see the 9-hex radius at Frame 0."
+    },
+    {
+      "id": "S02",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s02-keyframe.jpg",
+      "time": "0:04–0:13",
+      "beat": "Stats & 2 Weapons Breakdown (Beam Saber Hit-and-Run + Twin Buster Rifle 9-Hex AOE)",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero"
+        }
+      ],
+      "upper_headline": "สแตต + 2 อาวุธ: ยิง AOE 9 ช่อง + ฟันแล้วถอย!",
+      "upper_accent": "ยิง AOE 9 ช่อง",
+      "upper_sub": "9 VP · HP 12 · Start TL 3 · ปืนใหญ่ AOE ล้างบอร์ด",
+      "lower_tag": "STATS & WEAPONS",
+      "lower_callout": "Beam Saber (TL2 · 4 เต๋า · ตีแล้วถอย 2) | Twin Buster Rifle (TL4 · AOE 9 ช่อง · 6 เต๋า · Crit +4)",
+      "vo_thai": "สแตตเลือด 12 ราคา 9 VP เริ่ม Timeline 3 — อาวุธแรก Beam Saber ประชิด 4 เต๋า ตีแล้วถอยฟรี 2 ช่องไม่สนล็อก! ส่วน Twin Buster Rifle ยิง AOE 9 ช่อง 6 เต๋า ยิ่งติดคริยิ่งบวกดาเมจสูงสุด 4!",
+      "vo_segments": [
+        {
+          "style": "brisk, clear Thai gamer explainer, snappy pace",
+          "text": "สแตตเลือด 12, 9 VP, เริ่ม Timeline 3 <short pause> อาวุธแรก Beam Saber ประชิด 4 เต๋า, ตีแล้วถอยฟรี 2 ช่องไม่สนล็อก! <short pause>"
+        },
+        {
+          "style": "punchy, energetic highlight, crisp pace",
+          "text": "ส่วน Twin Buster Rifle ยิง AOE 9 ช่อง 6 เต๋า, ยิ่งติดคริยิ่งบวกดาเมจสูงสุด 4!"
+        }
+      ],
+      "vo_phonetic": "สแตตเลือดสิบสอง ราคาเก้าวีพี เริ่มไทม์ไลน์สาม อาวุธแรกบีมเซเบอร์ประชิดสี่เต๋า ตีแล้วถอยฟรีสองช่องไม่สนล็อก ส่วนทวินบัสเตอร์ไรเฟิล ยิงเอโออีเก้าช่องหกเต๋า ยิ่งติดคริยิ่งบวกดาเมจสูงสุดสี่!",
+      "props": "Solo ST01-U02 Wing Gundam Zero (EW) (~67mm tall on vertical black flight peg × ~77mm wide angelic wings on ONE 48×42mm black hex base) on GM01 hex mat beside six stationary glossy jet-black 20mm D10 dice (crisp white numbers) arranged cleanly along the forward-left firing line of adjacent hex tiles (no other miniatures)",
+      "camera_plan": "Google Flow 4s clip (12 cr, Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): dramatic low-angle 3/4 macro orbit (15 degrees) dropping down from S01's bird's-eye view to showcase static rigid Wing Zero EW's 77mm feathered white wings, blue/gold armor, Twin Buster Rifle sculpt, and six stationary jet-black 20mm D10 dice with warm desk lamp glint; ZERO joint or wing movement."
+    },
+    {
+      "id": "S03",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s03-keyframe.jpg",
+      "time": "0:13–0:25",
+      "beat": "3 Abilities + Explicit Pros vs Cons Analysis",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero"
+        }
+      ],
+      "upper_headline": "3 ความสามารถ + ข้อดี / ข้อเสีย!",
+      "upper_accent": "ข้อดี / ข้อเสีย!",
+      "upper_sub": "Full Power · Zero System (7+) · Hover | 12 HP / 9 VP",
+      "lower_tag": "PROS vs CONS",
+      "lower_callout": "ข้อดี: AOE 9 ช่องแรงสุด + คริ 40% + Hover | ข้อเสีย: เลือด 12 แจก 9 VP · เริ่ม TL 3 · แพ้ยืนกระจาย",
+      "vo_thai": "มาดูความสามารถกันบ้าง: Full Power จ่าย 1 Energy บวก 3 เต๋า, Zero System ออก 7 กับ 8 ก็คริ พุ่ง 40 เปอร์เซ็นต์, และ Hover บินข้ามหิน! ข้อดีคือยิง AOE 9 ช่องแรงสุดในกล่องแถมพริ้วมาก — แต่ข้อเสียคือเลือดแค่ 12 แต่แจกตั้ง 9 VP, เริ่ม Timeline 3 ช้า, แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ",
+      "vo_segments": [
+        {
+          "style": "brisk, clear Thai gamer step-by-step pace",
+          "text": "มาดูความสามารถกันบ้าง: Full Power จ่าย 1 Energy บวก 3 เต๋า, Zero System ออก 7 กับ 8 ก็คริ พุ่ง 40 เปอร์เซ็นต์, และ Hover บินข้ามหิน! <short pause>"
+        },
+        {
+          "style": "energetic, approving gamer tone, brisk pace",
+          "text": "ข้อดีคือยิง AOE 9 ช่องแรงสุดในกล่อง แถมพริ้วมาก <short pause>"
+        },
+        {
+          "style": "firm, analytical warning tone, clear brisk pace",
+          "text": "แต่ข้อเสียคือเลือดแค่ 12 แต่แจกตั้ง 9 VP, เริ่ม Timeline 3 ช้า, แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ"
+        }
+      ],
+      "vo_phonetic": "มาดูความสามารถกันบ้าง: ฟูลพาวเวอร์จ่ายหนึ่งเอ็นเนอร์จี้บวกสามเต๋า ซีโร่ซิสเต็มออกเจ็ดกับแปดก็คริ พุ่งสี่สิบเปอร์เซ็นต์ และโฮเวอร์บินข้ามหิน! ข้อดีคือยิงเอโออีเก้าช่องแรงสุดในกล่องแถมพริ้วมาก แต่ข้อเสียคือเลือดแค่สิบสองแต่แจกตั้งเก้าวีพี เริ่มไทม์ไลน์สามช้า แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ",
+      "props": "Solo ST01-U02 Wing Gundam Zero (EW) (~67mm tall × ~77mm wide on vertical black flight peg on ONE 48×42mm black hex base) hovering beside TE01 rocky terrain (35–40mm rock riser demonstrating Hover mobility), yellow TO01 Energy token, and stationary glossy jet-black 20mm D10 dice showing 7 and 8 faces on GM01 hex mat (no other miniatures)",
+      "camera_plan": "Google Flow 4s clip (12 cr, Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): slow controlled push-in and subtle shallow rack focus from TE01 rocky terrain, yellow Energy token, and stationary black D10 dice onto rigid static Wing Zero EW's blue chest and green Zero System sensor; ZERO joint or wing movement."
+    },
+    {
+      "id": "S04",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s04-keyframe.jpg",
+      "time": "0:25–0:34",
+      "beat": "Must-Have ST01 Tactics Cards (Endless Waltz Sacrificial Overload + 12-Dice Limiter Release + Quick Block)",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero"
+        }
+      ],
+      "upper_headline": "3 การ์ด ST01: ล้าง 9 ช่อง 12 เต๋า!",
+      "upper_accent": "12 เต๋า!",
+      "upper_sub": "Sacrificial Overload (Signature) + Limiter Release + Quick Block",
+      "lower_tag": "ST01 CARD COMBO",
+      "lower_callout": "T02 Sacrificial Overload (+2 Dmg ทุกตัว!) · T16 Limiter Release (12 เต๋า!) · T09 Quick Block (กันตาย -3)",
+      "vo_thai": "การ์ดคู่ใจ ST01 3 ใบ: Sacrificial Overload การ์ดไม้ตายฟีลภาค Endless Waltz ยิงแล้วแลกเลือดตัวเอง 2 ซ้ำดาเมจอีก 2 ทุกตัวที่โดน! เสริม Limiter Release ดันปืนใหญ่ไป 12 เต๋า! และ Quick Block กันตายลดดาเมจ 3!",
+      "vo_segments": [
+        {
+          "style": "brisk, excited climax gamer tone",
+          "text": "การ์ดคู่ใจ ST01 3 ใบ: Sacrificial Overload การ์ดไม้ตายฟีลภาค Endless Waltz, ยิงแล้วแลกเลือดตัวเอง 2 ซ้ำดาเมจอีก 2 ทุกตัวที่โดน! <short pause>"
+        },
+        {
+          "style": "snappy, fast combo breakdown",
+          "text": "เสริม Limiter Release ดันปืนใหญ่ไป 12 เต๋า! <short pause> และ Quick Block กันตายลดดาเมจ 3!"
+        }
+      ],
+      "vo_phonetic": "การ์ดคู่ใจในเอสทีศูนย์หนึ่งสามใบ: แซคริฟิเชียลโอเวอร์โหลด การ์ดไม้ตายฟีลภาคเอนด์เลสวอลซ์ ยิงแล้วแลกเลือดตัวเองสอง ซ้ำดาเมจอีกสองทุกตัวที่โดน! เสริมลิมิเตอร์รีลีส ดันปืนใหญ่ไปสิบสองเต๋า! และควิกบล็อก กันตายลดดาเมจสาม!",
+      "props": "Softly blurred dark GM02 tabletop backdrop behind Solo ST01-U02 Wing Gundam Zero (EW) (~67mm tall × ~77mm wide on 48×42mm black hex base) + 1-by-1 large official Bandai Tactics Card spotlight overlays in Band 2 (ST01-T02 Sacrificial Overload, ST01-T16 Limiter Release, ST01-T09 Quick Block, 495px height) + beat-synced Band 3 captions",
+      "camera_plan": "0-credit 2K Nano Banana 3 blurred tabletop keyframe + local FFmpeg Ken Burns (zoom_in_slow): static rigid Solo ST01-U02 softly out-of-focus behind crisp 1-by-1 official card spotlight tuck overlays (10f ease-out) + 80ms Card Whoosh Micro-SFX."
+    },
+    {
+      "id": "S05",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s05-keyframe.jpg",
+      "time": "0:34–0:41",
+      "beat": "25 VP Gundam Wing Rival Squad (Wing Zero + Epyon + Char Fracture Enabler + EX04/EX05 Full-Wing Tease)",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero",
+          "keywords": [
+            "วิงซีโร่",
+            "wing zero"
+          ]
+        },
+        {
+          "unit_id": "ST01-U05",
+          "role": "teammate",
+          "keywords": [
+            "เอเปี้ยน",
+            "epyon"
+          ]
+        },
+        {
+          "unit_id": "ST01-U04",
+          "role": "teammate",
+          "keywords": [
+            "แซ็คชาร์",
+            "ชาร์",
+            "char"
+          ]
+        }
+      ],
+      "upper_headline": "ทีม 25 VP: คู่ปรับภาค Wing + ชาร์เปิดแผล!",
+      "upper_accent": "คู่ปรับภาค Wing",
+      "upper_sub": "จัดจบใน ST01 (Wing Zero 9 · Epyon 9 · Char 7)",
+      "lower_tag": "GUNDAM WING RIVAL SQUAD",
+      "lower_callout": "Char แปะ Fracture → Epyon (+2 เต๋า +3 Dmg) · Wing Zero ยิง AOE (+3 Dmg) | รอ EX04/EX05 ครบภาค Wing!",
+      "vo_thai": "สายเบียวภาค Wing จัดทีม 25 VP ใน ST01 ได้เลย: จับคู่ Wing Zero กับ Epyon ให้ Char พุ่งแปะ Fracture เปิดแผล ช่วยทั้ง Epyon สับบวก 2 เต๋า และ Wing Zero ยิง AOE แรงขึ้นอีก 3 ดาเมจ! แล้วรอ EX04 กับ EX05 มาจัดภาค Wing ล้วนได้เลยครับ",
+      "vo_segments": [
+        {
+          "style": "brisk, enthusiastic team-builder tone",
+          "text": "สายเบียวภาค Wing จัดทีม 25 VP ใน ST01 ได้เลย: จับคู่ วิงซีโร่ กับ เอเปี้ยน, ให้ Char พุ่งแปะ Fracture เปิดแผล <short pause>"
+        },
+        {
+          "style": "excited, snappy combo synergy payoff",
+          "text": "ช่วยทั้ง เอเปี้ยน สับบวก 2 เต๋า, และ วิงซีโร่ ยิง AOE แรงขึ้นอีก 3 ดาเมจ! <short pause>"
+        },
+        {
+          "style": "friendly, upbeat expansion tease",
+          "text": "แล้วรอ EX04 กับ EX05 มาจัดภาค Wing ล้วนได้เลยครับ"
+        }
+      ],
+      "vo_phonetic": "สายเบียวภาควิง จัดทีมยี่สิบห้าวีพีในเอสทีศูนย์หนึ่งได้เลย: จับคู่วิงซีโร่กับเอเปี้ยน ให้แซ็คชาร์พุ่งแปะแฟร็กเจอร์เปิดแผล ช่วยทั้งเอเปี้ยนสับบวกสองเต๋า และวิงซีโร่ยิงเอโออีแรงขึ้นอีกสามดาเมจ! แล้วรอกล่องอีเอ็กซ์ศูนย์สี่กับอีเอ็กซ์ศูนย์ห้ามาจัดภาควิงล้วนได้เลยครับ",
+      "props": "Exact 3-unit ST01 triangle on dark GM02 hex mat: ST01-U02 Wing Gundam Zero (EW) (~67mm tall × ~77mm wide angelic wings on vertical flight peg — widest wingspan, front-center), ST01-U05 Gundam Epyon (EW) (~111mm tall on toe-tip stance directly on hex base with towering vertical translucent-green Beam Sword, NO flight peg — TALLEST of the 3 by ~1.7×, back-left), and ST01-U04 Char's Zaku II (~65mm tall × ~49mm wide on vertical flight peg — nearly same height as Wing Zero but much narrower, back-right), all on identical 48×42mm black hex bases + TE01 rocky terrain + two stationary glossy jet-black 20mm D10 dice (NO EX04/EX05 miniatures on board)",
+      "camera_plan": "Google Flow 4s clip (12 cr, Video -> Frames, Flow Agent: OFF, Omni 1.2 Flash 720p): steady straight-in center push-in with shallow rack focus from foreground stationary jet-black 20mm D10 dice onto the 3 rigid static miniatures at exact verified relative proportions (Char 65mm ≈ Wing Zero 67mm tall / 77mm wide < Epyon 111mm tallest)."
+    },
+    {
+      "id": "S06",
+      "keyframe_image": "assets/ep05-visuals/keyframes/ep05-s06-keyframe.jpg",
+      "time": "0:41–0:47",
+      "beat": "A-TIER Verdict + Why Not S-Tier Analysis + Debate CTA",
+      "cast": [
+        {
+          "unit_id": "ST01-U02",
+          "role": "hero"
+        }
+      ],
+      "upper_headline": "สรุป: ทำไมได้ A-TIER?",
+      "upper_accent": "A-TIER?",
+      "upper_sub": "ดาเมจระดับ S+ · แต่บาง 12 HP / แจก 9 VP · ต้องยืนแม่น!",
+      "lower_tag": "VERDICT & DEBATE",
+      "lower_callout": "คอมโบติด = S+ แต่บางและแจก 9 VP พลาดเจ็บหนัก! เห็นด้วยไหม หรือคุณให้ S-Tier?",
+      "vo_thai": "สรุป Wing Zero EW ให้ระดับ A-Tier ครับ! ดาเมจตอนคอมโบติดคือระดับ S+ ล้างบอร์ดสะใจสุดในกล่อง — แต่ที่ยังไม่ถึง S-Tier เพราะตัวบาง แจก 9 VP และต้องยืนตำแหน่งแม่นกว่าตัว S-Tier เล่นพลาดเจ็บหนักครับ! เห็นด้วยไหม หรือคุณให้ S-Tier เมนต์มาคุยกันได้ แล้วตอนหน้าอยากดู RX-78-2 หรือ EX02 ต่อครับ!",
+      "vo_segments": [
+        {
+          "style": "bold, decisive verdict punch, brisk excited tone",
+          "text": "สรุป วิงซีโร่ อีดับเบิลยู ให้ระดับ A-Tier ครับ! ดาเมจตอนคอมโบติดคือระดับ เอสพลัส ล้างบอร์ดสะใจสุดในกล่อง <short pause>"
+        },
+        {
+          "style": "clear, analytical gamer explainer tone, brisk pace",
+          "text": "แต่ที่ยังไม่ถึง S-Tier เพราะตัวบาง แจก 9 VP, และต้องยืนตำแหน่งแม่นกว่าตัว S-Tier เล่นพลาดเจ็บหนักครับ <short pause>"
+        },
+        {
+          "style": "warm, playful, inviting closing CTA",
+          "text": "เห็นด้วยไหม หรือคุณให้ S-Tier เมนต์มาคุยกันได้ แล้วตอนหน้าอยากดู RX-78-2 หรือ EX02 ต่อครับ!"
+        }
+      ],
+      "vo_phonetic": "สรุปวิงซีโร่อีดับเบิลยูให้ระดับเอเทียร์ครับ! ดาเมจตอนคอมโบติดคือระดับเอสพลัสล้างบอร์ดสะใจสุดในกล่อง แต่ที่ยังไม่ถึงเอสเทียร์เพราะตัวบาง แจกเก้าวีพี และต้องยืนตำแหน่งแม่นกว่าตัวเอสเทียร์ เล่นพลาดเจ็บหนักครับ! เห็นด้วยไหม หรือคุณให้เอสเทียร์ เมนต์มาคุยกันได้ แล้วตอนหน้าอยากดูอาร์เอ็กซ์เจ็ดแปดขีดสองหรืออีเอ็กซ์ศูนย์สองต่อครับ!",
+      "props": "Solo ST01-U02 Wing Gundam Zero (EW) (~67mm tall × ~77mm wide angelic wings on vertical flight peg on ONE 48×42mm black hex base) dead-center hero spotlight on dark matte hex mat with angelic ice-cyan and warm-gold bokeh rim light echoing its feathered wings and Twin Buster Rifle (no other miniatures)",
+      "camera_plan": "Google Flow 4s clip (12 cr, Video -> Frames, Start + End locked, Flow Agent: OFF, Omni 1.2 Flash 720p): smooth controlled macro push-in onto rigid static solo Wing Zero EW; Snappy Pop/Scale (5f) on A-TIER headline + soft Impact Micro-SFX (-15 dB)."
+    }
+  ]
+}

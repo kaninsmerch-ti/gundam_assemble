@@ -1,0 +1,276 @@
+"""
+Generate 8 transparent RGBA 1080x1920 Band 1 + S04-Card PNG overlays (no Band 3) for EP 06.
+Band 3 spoken subtitles are rendered dynamically at 30fps via FFmpeg `libass` (.ass).
+"""
+
+from __future__ import annotations
+
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT_DIR / "canva" / "Gundam Assemble" / "EP06" / "overlays_top"
+FONT_KANIT = (ROOT_DIR / "assets" / "fonts" / "Kanit-ExtraBold.ttf").resolve().as_uri()
+FONT_PROMPT = (ROOT_DIR / "assets" / "fonts" / "Prompt-SemiBold.ttf").resolve().as_uri()
+
+CARDS = {
+    "T11": (ROOT_DIR / "assets" / "card-references" / "ST01" / "ST01-T11-war-edge.png").resolve().as_uri(),
+    "T04": (ROOT_DIR / "assets" / "card-references" / "ST01" / "ST01-T04-armor-shatter.png").resolve().as_uri(),
+    "T16": (ROOT_DIR / "assets" / "card-references" / "ST01" / "ST01-T16-limiter-release.png").resolve().as_uri(),
+}
+
+EDGE_CANDIDATES = [
+    Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
+    Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
+    Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+]
+
+
+def find_browser() -> Path:
+    for p in EDGE_CANDIDATES:
+        if p.exists():
+            return p
+    raise FileNotFoundError("Microsoft Edge or Chrome not found.")
+
+
+BASE_CSS = f"""
+@font-face {{
+  font-family: 'KanitCustom';
+  src: url('{FONT_KANIT}') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}}
+@font-face {{
+  font-family: 'PromptCustom';
+  src: url('{FONT_PROMPT}') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}}
+* {{ box-sizing: border-box; margin: 0; padding: 0; }}
+html, body {{
+  width: 1080px;
+  height: 1920px;
+  background: transparent !important;
+  overflow: hidden;
+  color: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+}}
+.canvas {{
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  background: transparent;
+}}
+.band1 {{
+  position: absolute;
+  top: 292px;
+  left: 85px;
+  width: 790px;
+  text-align: center;
+}}
+.hook-title {{
+  font-family: 'KanitCustom', sans-serif;
+  font-weight: 800;
+  font-size: 58px;
+  line-height: 1.05;
+  color: #ffffff;
+  -webkit-text-stroke: 3px rgba(0, 0, 0, 0.78);
+  paint-order: stroke fill;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.92), 0 2px 6px rgba(0, 0, 0, 0.98);
+}}
+.hl-gold {{ color: #f5b841; }}
+.hook-sub {{
+  margin-top: 6px;
+  font-family: 'PromptCustom', sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 1.18;
+  color: #f1f5f9;
+  white-space: nowrap;
+  -webkit-text-stroke: 2px rgba(0, 0, 0, 0.75);
+  paint-order: stroke fill;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.92);
+}}
+.card-stage {{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+}}
+.card-tuck {{
+  position: absolute;
+  top: 625px;
+  height: 360px;
+  width: auto;
+  border-radius: 14px;
+  opacity: 0.44;
+  filter: brightness(0.75);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}}
+.card-tuck.left {{
+  left: 255px;
+  transform: translateX(-50%) rotate(-8deg);
+}}
+.card-tuck.right {{
+  left: 705px;
+  transform: translateX(-50%) rotate(8deg);
+}}
+.card-hero {{
+  position: absolute;
+  top: 565px;
+  left: 480px;
+  height: 495px;
+  width: auto;
+  transform: translateX(-50%);
+  border-radius: 16px;
+  border: 2px solid rgba(245, 184, 65, 0.85);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72);
+  z-index: 2;
+}}
+"""
+
+
+SCENES: list[dict[str, object]] = [
+    {
+        "filename": "ep06-top-s01.png",
+        "title": 'แปะดีบัฟเอง<br><span class="hl-gold">ซ้ำเอง +2 เต๋า!</span>',
+        "sub": "Gundam Assemble · ST01-U05 Gundam Epyon (EW)",
+        "band1_top": 292,
+        "title_size": 56,
+        "sub_size": 27,
+    },
+    {
+        "filename": "ep06-top-s02.png",
+        "title": 'สแตต + 2 อาวุธ:<br><span class="hl-gold">ดึงก่อนทอย</span> + สับ 7 เต๋า!',
+        "sub": "9 VP · HP 15 · Start TL 3 · สายประชิดล้วน",
+        "band1_top": 292,
+        "title_size": 52,
+        "sub_size": 28,
+    },
+    {
+        "filename": "ep06-top-s03.png",
+        "title": '3 Ability <span class="hl-gold">ชงเองกินเอง</span><br>(+ ข้อควรระวัง!)',
+        "sub": "1. No Escape · 2. Exploit Weakness · 3. Hover",
+        "band1_top": 292,
+        "title_size": 50,
+        "sub_size": 26,
+    },
+    {
+        "filename": "ep06-top-s04-a.png",
+        "title": '3 การ์ด ST01:<br>ฟันกวาด 5 ช่อง <span class="hl-gold">10–13 เต๋า!</span>',
+        "sub": "War Edge · Armor Shatter · Limiter Release",
+        "band1_top": 292,
+        "title_size": 50,
+        "sub_size": 27,
+        "cards": {"left": "T04", "hero": "T11", "right": "T16"},
+    },
+    {
+        "filename": "ep06-top-s04-b.png",
+        "title": '3 การ์ด ST01:<br>ฟันกวาด 5 ช่อง <span class="hl-gold">10–13 เต๋า!</span>',
+        "sub": "War Edge · Armor Shatter · Limiter Release",
+        "band1_top": 292,
+        "title_size": 50,
+        "sub_size": 27,
+        "cards": {"left": "T11", "hero": "T04", "right": "T16"},
+    },
+    {
+        "filename": "ep06-top-s04-c.png",
+        "title": '3 การ์ด ST01:<br>ฟันกวาด 5 ช่อง <span class="hl-gold">10–13 เต๋า!</span>',
+        "sub": "War Edge · Armor Shatter · Limiter Release",
+        "band1_top": 292,
+        "title_size": 50,
+        "sub_size": 27,
+        "cards": {"left": "T11", "hero": "T16", "right": "T04"},
+    },
+    {
+        "filename": "ep06-top-s05.png",
+        "title": 'ทีม 23 VP: แซ็คเปิดสถานะ<br><span class="hl-gold">Epyon สับปิด!</span>',
+        "sub": "จัดจบใน ST01 (Epyon 9 · Char 7 · Vidar 7)",
+        "band1_top": 292,
+        "title_size": 52,
+        "sub_size": 27,
+    },
+    {
+        "filename": "ep06-top-s06.png",
+        "title": 'สรุป: <span class="hl-gold">A-TIER</span><br>ตัวซ้ำสถานะที่โหดสุดใน ST01!',
+        "sub": "ดึง · ล็อกขา · สับ 9–13 เต๋า · บินข้ามพื้นที่ได้",
+        "band1_top": 292,
+        "title_size": 50,
+        "sub_size": 27,
+    },
+]
+
+
+def render_overlay(browser: Path, scene: dict[str, object], out_path: Path) -> None:
+    cards_html = ""
+    if "cards" in scene:
+        c = scene["cards"]  # type: ignore[index]
+        cards_html = (
+            '<div class="card-stage">'
+            f'<img class="card-tuck left" src="{CARDS[c["left"]]}" />'
+            f'<img class="card-tuck right" src="{CARDS[c["right"]]}" />'
+            f'<img class="card-hero" src="{CARDS[c["hero"]]}" />'
+            "</div>"
+        )
+
+    band1_top = int(scene.get("band1_top", 292))  # type: ignore[arg-type]
+    title_size = int(scene.get("title_size", 58))  # type: ignore[arg-type]
+    sub_size = int(scene.get("sub_size", 30))  # type: ignore[arg-type]
+
+    html_str = f"""<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<style>{BASE_CSS}</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="band1" style="top: {band1_top}px;">
+      <div class="hook-title" style="font-size: {title_size}px;">{scene['title']}</div>
+      <div class="hook-sub" style="font-size: {sub_size}px;">{scene['sub']}</div>
+    </div>
+    {cards_html}
+  </div>
+</body>
+</html>
+"""
+    tmp_dir = Path(tempfile.mkdtemp(prefix="ga_ep06_top_"))
+    try:
+        html_file = tmp_dir / "overlay.html"
+        profile_dir = tmp_dir / "profile"
+        html_file.write_text(html_str, encoding="utf-8")
+        cmd = [
+            str(browser),
+            "--headless",
+            "--no-sandbox",
+            "--disable-gpu",
+            "--hide-scrollbars",
+            f"--user-data-dir={profile_dir}",
+            "--window-size=1080,1920",
+            "--default-background-color=00000000",
+            "--allow-file-access-from-files",
+            f"--screenshot={out_path.resolve()}",
+            html_file.as_uri(),
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+        if res.returncode != 0 or not out_path.exists():
+            raise RuntimeError(f"Edge render failed for {out_path.name}: {res.stderr}")
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+
+
+def main() -> None:
+    browser = find_browser()
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for sc in SCENES:
+        out_path = OUT_DIR / str(sc["filename"])
+        render_overlay(browser, sc, out_path)
+        print(f"Rendered {out_path.name} ({out_path.stat().st_size:,} bytes)")
+
+
+if __name__ == "__main__":
+    main()

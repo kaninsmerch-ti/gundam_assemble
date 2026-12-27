@@ -3,9 +3,10 @@ name: thai-voiceover-director-qa
 description: >-
   Thai short-form voiceover direction and 3-layer automated audio QA for
   Gundam Assemble Reels/Shorts using NECTEC Thai prosody rules (8–12 syllable
-  breath lines, 2-tier micro/reveal pauses), Gemini 3.8 Flash TTS
-  (speech_metadata.style per-sentence emotion arcs + <short pause>/<long pause>
-  tags), FFmpeg pacing/silence checks, and Gemini Multimodal Audio Judge QA.
+  breath lines, 2-tier micro/reveal pauses), PaxaLabs TTS ([short pause]/[style])
+  & Gemini 3.8 Flash TTS (speech_metadata.style per-sentence emotion arcs +
+  <short pause>/<long pause> tags), FFmpeg pacing/silence checks, and Gemini
+  Multimodal Audio Judge QA.
   Use whenever writing, reviewing, directing, or auditing Thai TTS narration
   before video assembly.
 ---
@@ -36,11 +37,25 @@ Never use one flat `style` across an entire 45–75s Reel. Break each scene into
 - **Warning (`S03` caveat):** `firm, serious warning tone, speaking slowly` (down-toning)
 - **Closing CTA (`S06`):** `warm, casual, friendly closing tone, unhurried`
 
-### 4. Gemini 3.8 Flash TTS Verbatim & Tag Hygiene
-- Gemini 3.8 TTS reads input text **strictly verbatim** — NEVER put stage directions like `(พูดตื่นเต้น)` in text.
-- Allowed inline tags (`<...>`): `<short pause>`, `<long pause>`, `<breath>`, `<sigh>`, `<laugh>`, `<cough>` (never non-vocal SFX tags).
+**Statistical Showdown Mode (`28–38s`, 5-Act Escalation Arc):**
+- **`S01` Binary VS Hook:** `curious, sharp Thai gamer hook, punchy rising inflection` (zero preamble)
+- **`S02` 1-Rule Combo Setup:** `crisp, upbeat tactical explainer, clean steady pace`
+- **`S03` Rule-of-Three Base Escalation (`0% / 0% / 11%`):** `brisk countdown tone` → brief `<short pause>` → `punchy reveal + plain-language math` (**avoid** raw jargon like `CV`, `ED/TL`, `SD` in Short VO!)
+- **`S04` Boosters & KO Climax (`75.2%`):** `building excitement` → `<short pause>` → `bold climax emphasis on 0 HP / 75.2% & shield robustness`
+- **`S05` Reality Check & Request Loop CTA:** `calm, honest, realistic takeaway` → `warm, inviting comment-loop question` (always say `"ตอนหน้า"`, never hardcode episode numbers)
+
+### 4. Inline Tag & Verbatim Hygiene (PaxaLabs Primary & Gemini Fallback)
+- **PaxaLabs (`paxa-tts-flash-v2`, primary via `scripts/prepare_episode_tts.py`):** Uses square-bracket tags (`[short pause]`, `[pause]`, `[long pause]`, `[laughs]`, `[sighs]`, and `[style description]`) plus XML spans (`<emph>...</emph>`, `<whisper>...</whisper>`). `prepare_episode_tts.py` automatically converts existing Gemini `<short pause>`/`<long pause>`/`<laugh>`/`<sigh>` tags to Paxa `[...]` tags and retries cleanly if `400 tag_invalid` occurs.
+- **Gemini 3.8 TTS (fallback):** Reads input text **strictly verbatim** — NEVER put stage directions like `(พูดตื่นเต้น)` in text. Allowed inline tags (`<...>`): `<short pause>`, `<long pause>`, `<breath>`, `<sigh>`, `<laugh>`, `<cough>` (never non-vocal SFX tags).
 - Clean symbols before synthesis: replace `→` with `, `, `+2`/`+1` with `บวก 2`/`บวก 1`, and `—` with `, `.
 - **Lexical-Tone Preservation:** Keep playback at true **`1.00×`** (max `1.05×` only if total Reel runtime approaches `90s`; never `> 1.10×` on dense Thai stats, which flattens Thai tones).
+
+### 5. Locked Gundam Assemble Pronunciation Reference (Enforce on Every Audit)
+Always verify ASR back-transcription matches these approved Thai hobbyist pronunciations:
+- **`Zaku` / `Char's Zaku II`** → **`ซากุ`** / **`ซากุทูของชาร์`** *(never `"แซ็ค"`)*
+- **`RX-78-2`** → **`อาร์เอ็กซ์ เจ็ดสิบแปด ขีด สอง`** *(never `"เจ็ดแปด"`)*
+- **`%`** → Write **`เปอร์เซ็นต์`** explicitly inside `vo_segments` so Thai TTS never skips or misreads `%`
+- **Core Game Terms:** `Fracture` = `แฟร็กเจอร์` · `Timeline` = `ไทม์ไลน์` · `D10` = `เต๋าดีสิบ` · `HP` = `เอชพี` · `One-Shot` = `วันช็อต` · `Epic Shot` = `อีปิกช็อต` · `AOE` = `เอโออี` · Closing CTA always says **`"ตอนหน้า"`** (never hardcode episode numbers).
 
 ---
 

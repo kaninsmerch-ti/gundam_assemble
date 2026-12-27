@@ -1,0 +1,170 @@
+[
+  {
+    "scene": "S01",
+    "file": "ep05_s01_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 11.06,
+      "chars_per_sec": 10.4,
+      "pause_count": 12,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "ใครชอบยิง AOE หนักๆ ต้องตัวนี้เลย! วิงกันดั้มซีโร่ ใน Gundam Assemble ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง, แถมออก 7 ก็ติดคริ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S02",
+    "file": "ep05_s02_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 17.43,
+      "chars_per_sec": 8.72,
+      "pause_count": 12,
+      "max_pause_s": 0.46,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สแตตเลือด 12, 9 VP, เริ่ม Timeline 3   อาวุธแรก Beam Saber ประชิด 4 เต๋า, ตีแล้วถอยฟรี 2 ช่องไม่สนล็อก!   ส่วน Twin Buster Rifle ยิง AOE 9 ช่อง 6 เต๋า, ยิ่งติดคริยิ่งบวกดาเมจสูงสุด 4!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S03",
+    "file": "ep05_s03_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 23.92,
+      "chars_per_sec": 10.24,
+      "pause_count": 16,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -20.3,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "มาดูความสามารถกันบ้าง Full Power จ่าย 1 Energy บวก 3 เต๋า Zero System ออก 7 กับ 8 ก็คริ พุ่ง 40% และ Hover บินข้ามหิน ข้อดีคือยิง AOE 9 ช่องแรงสุดในกล่อง แถมพริ้วมาก แต่ข้อเสียคือเลือดแค่ 12 แต่แจกตั้ง 9 VP เริ่ม Timeline 3 ช้า แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S04",
+    "file": "ep05_s04_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 16.75,
+      "chars_per_sec": 10.75,
+      "pause_count": 8,
+      "max_pause_s": 0.41,
+      "mean_volume_db": -19.8,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "การ์ดคู่ใจ ST01 3 ใบ: Sacrificial Overload การ์ดไม้ตายฟีลภาค Endless Waltz, ยิงแล้วแลกเลือดตัวเอง 2 ซ้ำดาเมจอีก 2 ทุกตัวที่โดน! เสริม Limiter Release ดันปืนใหญ่ไป 12 เต๋า! และ Quick Block กันตายลดดาเมจ 3!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S05",
+    "file": "ep05_s05_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 21.6,
+      "chars_per_sec": 9.17,
+      "pause_count": 13,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -19.8,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สายเบียวภาค Wing จัดทีม 25 VP ใน ST01 ได้เลย จับคู่ วิงซีโร่ กับ เอเปี้ยน ให้ Char พุ่งแปะ Fracture เปิดแผล ช่วยทั้ง เอเปี้ยน สับบวก 2 เต๋า และ วิงซีโร่ ยิง AOE แรงขึ้นอีก 3 ดาเมจ แล้วรอ EX04 กับ EX05 มาจัดภาค Wing ล้วนได้เลยครับ",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S06",
+    "file": "ep05_s06_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 28.61,
+      "chars_per_sec": 9.51,
+      "pause_count": 16,
+      "max_pause_s": 0.48,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สรุป วิงซีโร่ อีดับเบิลยู ให้ระดับ A-Tier ครับ! ดาเมจตอนคอมโบติดคือระดับ เอสพลัส ล้างบอร์ดสะใจสุดในกล่อง แต่ที่ยังไม่ถึง S-Tier เพราะตัวบาง แจก 9 VP, และต้องยืนตำแหน่งแม่นกว่าตัว S-Tier เล่นพลาดเจ็บหนักครับ เห็นด้วยไหม หรือคุณให้ S-Tier เมนต์มาคุยกันได้ แล้วตอนหน้าอยากดู RX-78-2 หรือ EX02 ต่อครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  }
+]

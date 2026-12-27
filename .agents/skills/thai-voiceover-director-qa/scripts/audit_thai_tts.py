@@ -72,7 +72,9 @@ def load_api_key(env_path: Path) -> str | None:
 
 
 def strip_tags(text: str) -> str:
-    return re.sub(r"<[^>]+>", " ", text)
+    cleaned = re.sub(r"<[^>]+>", " ", text)
+    cleaned = re.sub(r"\[[^\]]+\]", " ", cleaned)
+    return cleaned
 
 
 def get_scene_script_and_styles(sc: dict[str, Any]) -> tuple[str, list[dict[str, str]]]:

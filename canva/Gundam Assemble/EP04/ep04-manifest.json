@@ -1,0 +1,549 @@
+{
+  "episode": "EP 04",
+  "title": "ST01-U03 Gundam Barbatos Lupus Rex — ยิ่งใกล้ตาย ยิ่งตีแรง!",
+  "voice": "paxa-tts-flash-v2:kluaytod (1.05x, vo_segments)",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.25,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep04_paxa_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP04/EP04-Gundam-Assemble-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP04/EP04-Gundam-Assemble-FINAL.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubLine",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "video": "assets/ep04-visuals/clips/ep04-s01.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 4.11,
+          "anim": "frame0",
+          "chunks": [
+            "อย่าเพิ่งหยิบ ",
+            "Barbatos",
+            "\\Nลงสนาม ",
+            "Gundam Assemble"
+          ],
+          "ass_text": "อย่าเพิ่งหยิบ Barbatos\\Nลงสนาม Gundam Assemble",
+          "text": "อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble"
+        },
+        {
+          "start": 4.11,
+          "end": 6.93,
+          "anim": "pop",
+          "chunks": [
+            "ถ้ายังไม่รู้ทริค",
+            "\\Nตีตัวเอง",
+            "ให้เลือดลด"
+          ],
+          "ass_text": "ถ้ายังไม่รู้ทริค\\Nตีตัวเองให้เลือดลด",
+          "text": "ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด"
+        },
+        {
+          "start": 6.93,
+          "end": 11.21,
+          "anim": "pop",
+          "chunks": [
+            "เพราะหุ่น 10 VP ตัวนี้",
+            "\\Nยิ่งใกล้ตาย ",
+            "ยิ่งตีแรง"
+          ],
+          "ass_text": "เพราะหุ่น 10 VP ตัวนี้\\Nยิ่งใกล้ตาย ยิ่งตีแรง",
+          "text": "เพราะหุ่น 10 VP ตัวนี้ยิ่งใกล้ตายยิ่งตีแรง"
+        },
+        {
+          "start": 11.21,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แถมเลือดเหลือ 1",
+            "\\Nไม่ยอมตาย!"
+          ],
+          "ass_text": "แถมเลือดเหลือ 1\\Nไม่ยอมตาย!",
+          "text": "แถมเลือดเหลือ 1 ไม่ยอมตาย!"
+        }
+      ],
+      "caption": "อย่าเพิ่งหยิบ Barbatos Lupus Rex ลงสนาม Gundam Assemble ถ้ายังไม่รู้ทริคตีตัวเองให้เลือดลด เพราะหุ่น 10 VP ตัวนี้ยิ่งใกล้ตายยิ่งตีแรง แถมเลือดเหลือ 1 ไม่ยอมตาย!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep04-visuals/clips/ep04-s02.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 4.65,
+          "anim": "slide_up",
+          "chunks": [
+            "สแตต: ",
+            "เลือด 17",
+            "\\Nถึกสุดในกล่อง ",
+            "ST01"
+          ],
+          "ass_text": "สแตต: เลือด 17\\Nถึกสุดในกล่อง ST01",
+          "text": "ดูสแตตก่อนเลย เลือด 17 ถึกสุดในกล่อง ST01"
+        },
+        {
+          "start": 4.65,
+          "end": 8.14,
+          "anim": "pop",
+          "chunks": [
+            "ราคา 10 VP",
+            "\\Nเริ่ม ",
+            "Timeline 2"
+          ],
+          "ass_text": "ราคา 10 VP\\Nเริ่ม Timeline 2",
+          "text": "ราคา 10 VP เริ่ม Timeline 2"
+        },
+        {
+          "start": 8.14,
+          "end": 11.57,
+          "anim": "pop",
+          "chunks": [
+            "Rex Claws ",
+            "ระยะ 1 · 3 เต๋า",
+            "\\Nติดคริ",
+            "แปะ Slow"
+          ],
+          "ass_text": "Rex Claws ระยะ 1 · 3 เต๋า\\Nติดคริแปะ Slow",
+          "text": "อาวุธแรก Rex Claws ระยะประชิด 3 เต๋า ติดคริแปะ Slow"
+        },
+        {
+          "start": 11.57,
+          "end": 17.97,
+          "anim": "pop",
+          "chunks": [
+            "Tail Blade ",
+            "ระยะ 2",
+            "\\Nดึงเข้ามา",
+            "ก่อนทอย 7 เต๋า"
+          ],
+          "ass_text": "Tail Blade ระยะ 2\\Nดึงเข้ามาก่อนทอย 7 เต๋า",
+          "text": "ส่วนอาวุธสอง Tail Blade ระยะ 2 ดึงศัตรูเข้ามาก่อนทอย 7 เต๋า"
+        },
+        {
+          "start": 17.97,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ติดคริ",
+            "\\Nบวก 1 ดาเมจ!"
+          ],
+          "ass_text": "ติดคริ\\Nบวก 1 ดาเมจ!",
+          "text": "ติดคริบวก 1 ดาเมจ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "ดูสแตตก่อนเลย เลือด 17 ถึกสุดในกล่อง ST01 ราคา 10 VP เริ่ม Timeline 2 อาวุธแรก Rex Claws ระยะประชิด 3 เต๋า ติดคริแปะ Slow ส่วนอาวุธสอง Tail Blade ระยะ 2 ดึงศัตรูเข้ามาก่อนทอย 7 เต๋า ติดคริบวก 1 ดาเมจ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep04-visuals/clips/ep04-s03.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.28,
+          "anim": "slide_up",
+          "chunks": [
+            "มาดู 3 Ability",
+            "\\Nเรียงตามการ์ดเลย"
+          ],
+          "ass_text": "มาดู 3 Ability\\Nเรียงตามการ์ดเลย",
+          "text": "มาดู 3 Ability เรียงตามการ์ดเลย"
+        },
+        {
+          "start": 2.28,
+          "end": 8.69,
+          "anim": "pop",
+          "chunks": [
+            "1. Annihilate ",
+            "(1 Energy)",
+            "\\Nฟันหาง ",
+            "ข่วนซ้ำฟรี TL 0"
+          ],
+          "ass_text": "1. Annihilate (1 Energy)\\Nฟันหาง ข่วนซ้ำฟรี TL 0",
+          "text": "หนึ่ง Annihilate จ่าย 1 Energy ถ้าฟัน Tail Blade ได้ข่วน Rex Claws ซ้ำฟรีที่ Timeline 0"
+        },
+        {
+          "start": 8.69,
+          "end": 12.93,
+          "anim": "pop",
+          "chunks": [
+            "2. Exertion ",
+            "(0 Energy)",
+            "\\Nยอมเจ็บ 3 ",
+            "เดินฟรี 2 ช่อง"
+          ],
+          "ass_text": "2. Exertion (0 Energy)\\Nยอมเจ็บ 3 เดินฟรี 2 ช่อง",
+          "text": "สอง Alaya-Vijnana Exertion ยอมเจ็บ 3 เดินฟรี 2 ช่อง"
+        },
+        {
+          "start": 12.93,
+          "end": 17.94,
+          "anim": "pop",
+          "chunks": [
+            "3. Fight to the End",
+            "\\Nเจ็บ 6 (+1) · ",
+            "เจ็บ 12 (+2)"
+          ],
+          "ass_text": "3. Fight to the End\\Nเจ็บ 6 (+1) · เจ็บ 12 (+2)",
+          "text": "และสาม Fight to the End เจ็บ 6 บวก 1 เต๋า เจ็บ 12 บวก 2 เต๋า"
+        },
+        {
+          "start": 17.94,
+          "end": 21.72,
+          "anim": "pop",
+          "chunks": [
+            "คอมโบ: ตีตัวเอง",
+            "\\Nเร่งเจ็บให้ครบ ",
+            "12!"
+          ],
+          "ass_text": "คอมโบ: ตีตัวเอง\\Nเร่งเจ็บให้ครบ 12!",
+          "text": "พอเอามาคอมโบกัน คือยอมตีตัวเองเร่งเจ็บครบ 12"
+        },
+        {
+          "start": 21.72,
+          "end": 26.08,
+          "anim": "pop",
+          "chunks": [
+            "พุ่งฟัน 9 เต๋า",
+            "\\Nข่วนซ้ำอีก ",
+            "5 เต๋าฟรี!"
+          ],
+          "ass_text": "พุ่งฟัน 9 เต๋า\\Nข่วนซ้ำอีก 5 เต๋าฟรี!",
+          "text": "แล้วพุ่งฟัน 9 เต๋า ข่วนซ้ำอีก 5 เต๋าฟรี!"
+        },
+        {
+          "start": 26.08,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ระวัง: แพงสุด ",
+            "10 VP",
+            "\\Nระยะสั้น · ",
+            "ไม่มี Hover"
+          ],
+          "ass_text": "ระวัง: แพงสุด 10 VP\\Nระยะสั้น · ไม่มี Hover",
+          "text": "ข้อควรระวังคือแพงสุด 10 VP ระยะสั้น แถมไม่มี Hover ครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "มาดู 3 Ability เรียงตามการ์ดเลย หนึ่ง Annihilate จ่าย 1 Energy ถ้าฟัน Tail Blade ได้ข่วน Rex Claws ซ้ำฟรีที่ Timeline 0 สอง Alaya-Vijnana Exertion ยอมเจ็บ 3 เดินฟรี 2 ช่อง และสาม Fight to the End เจ็บ 6 บวก 1 เต๋า เจ็บ 12 บวก 2 เต๋า พอเอามาคอมโบกัน คือยอมตีตัวเองเร่งเจ็บครบ 12 แล้วพุ่งฟัน 9 เต๋า ข่วนซ้ำอีก 5 เต๋าฟรี ข้อควรระวังคือแพงสุด 10 VP ระยะสั้น แถมไม่มี Hover ครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep04-visuals/clips/ep04-s04.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": true,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s04-a.png",
+          "start": 0.0,
+          "end": 13.25
+        },
+        {
+          "path": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s04-b.png",
+          "start": 13.25,
+          "end": 18.31
+        },
+        {
+          "path": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s04-c.png",
+          "start": 18.31,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.99,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "การ์ดคู่ใจใน ST01",
+            "\\Nต้องติด 3 ใบนี้!"
+          ],
+          "ass_text": "การ์ดคู่ใจใน ST01\\Nต้องติด 3 ใบนี้!",
+          "text": "การ์ดคู่ใจใน ST01 ต้องติด 3 ใบนี้"
+        },
+        {
+          "start": 3.99,
+          "end": 7.44,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Iron-Blooded Tenacity",
+            "\\Nถ้ากำลังจะตาย"
+          ],
+          "ass_text": "Iron-Blooded Tenacity\\Nถ้ากำลังจะตาย",
+          "text": "ใบแรก Iron-Blooded Tenacity ถ้ากำลังจะตาย"
+        },
+        {
+          "start": 7.44,
+          "end": 9.63,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "{\\c&H0041B8F5&}เลือด 1 ไม่ตาย!{\\c&H00FFFFFF&}",
+            "\\Nเดิน 2 ช่อง!"
+          ],
+          "ass_text": "{\\c&H0041B8F5&}เลือด 1 ไม่ตาย!{\\c&H00FFFFFF&}\\Nเดิน 2 ช่อง!",
+          "text": "ล็อกเลือดเหลือ 1 เดิน 2 ช่อง"
+        },
+        {
+          "start": 9.63,
+          "end": 13.25,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "สวน Rex Claws ฟรี",
+            "\\Nที่ ",
+            "Timeline 0!"
+          ],
+          "ass_text": "สวน Rex Claws ฟรี\\Nที่ Timeline 0!",
+          "text": "แล้วสวน Rex Claws ฟรีที่ Timeline 0!"
+        },
+        {
+          "start": 13.25,
+          "end": 18.31,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Limiter Release ",
+            "(+3 เต๋า)",
+            "\\Nดันหางฟาดไป ",
+            "12 เต๋า!"
+          ],
+          "ass_text": "Limiter Release (+3 เต๋า)\\Nดันหางฟาดไป 12 เต๋า!",
+          "text": "เสริมด้วย Limiter Release บวก 3 เต๋า ดันหางฟาดไป 12 เต๋า"
+        },
+        {
+          "start": 18.31,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Quick Block ",
+            "(-3 Dmg)",
+            "\\Nกันโดนปิดเกมก่อน!"
+          ],
+          "ass_text": "Quick Block (-3 Dmg)\\Nกันโดนปิดเกมก่อน!",
+          "text": "กับ Quick Block ลดดาเมจ 3 กันโดนปิดเกมก่อนตั้งตัว!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 13.25,
+          "volume": 0.18
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 18.31,
+          "volume": 0.18
+        }
+      ],
+      "caption": "การ์ดคู่ใจใน ST01 ต้องติด 3 ใบนี้ ใบแรก Iron-Blooded Tenacity ถ้ากำลังจะตาย ล็อกเลือดเหลือ 1 เดิน 2 ช่อง แล้วสวน Rex Claws ฟรีที่ Timeline 0! เสริมด้วย Limiter Release บวก 3 เต๋า ดันหางฟาดไป 12 เต๋า กับ Quick Block ลดดาเมจ 3 กันโดนปิดเกมก่อนตั้งตัว!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep04-visuals/clips/ep04-s05.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 5.96,
+          "anim": "slide_up",
+          "chunks": [
+            "จัดทีม 24 VP ใน ST01",
+            "\\Nคู่หูภาค ",
+            "IBO"
+          ],
+          "ass_text": "จัดทีม 24 VP ใน ST01\\Nคู่หูภาค IBO",
+          "text": "จัดทีม 24 VP ใน ST01 จับคู่หูภาค Iron Blood Orphan"
+        },
+        {
+          "start": 5.96,
+          "end": 9.57,
+          "anim": "pop",
+          "chunks": [
+            "Gundam Vidar",
+            "\\Nเปิดเกมยึดจุด ",
+            "TL 1"
+          ],
+          "ass_text": "Gundam Vidar\\Nเปิดเกมยึดจุด TL 1",
+          "text": "ให้ Gundam Vidar เปิดเกมยึดจุดที่ Timeline 1"
+        },
+        {
+          "start": 9.57,
+          "end": 13.31,
+          "anim": "pop",
+          "chunks": [
+            "Char's Zaku II",
+            "\\Nลบอัปเกรด",
+            "แปะ Fracture"
+          ],
+          "ass_text": "Char's Zaku II\\Nลบอัปเกรดแปะ Fracture",
+          "text": "ให้ Char's Zaku II ลบอัปเกรดแปะ Fracture"
+        },
+        {
+          "start": 13.31,
+          "end": 15.98,
+          "anim": "pop",
+          "chunks": [
+            "ส่ง Barbatos",
+            "\\Nพุ่งดึงปิดเกม!"
+          ],
+          "ass_text": "ส่ง Barbatos\\Nพุ่งดึงปิดเกม!",
+          "text": "แล้วส่ง Barbatos พุ่งดึงปิดเกม!"
+        },
+        {
+          "start": 15.98,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "DX01 ",
+            "คู่ Guncannon",
+            "\\Nดึงชนโดนสวนฟรี 2!"
+          ],
+          "ass_text": "DX01 คู่ Guncannon\\Nดึงชนโดนสวนฟรี 2!",
+          "text": "ถ้ามีกล่องเสริม DX01 ลองคู่ Guncannon ดึงศัตรูติดช่อง โดนยิงสวนฟรีอีก 2 ดาเมจครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.14
+        }
+      ],
+      "caption": "จัดทีม 24 VP ใน ST01 จับคู่หูภาค Iron Blood Orphan ให้ Gundam Vidar เปิดเกมยึดจุดที่ Timeline 1 ให้ Char's Zaku II ลบอัปเกรดแปะ Fracture แล้วส่ง Barbatos พุ่งดึงปิดเกม! ถ้ามีกล่องเสริม DX01 ลองคู่ Guncannon ดึงศัตรูติดช่อง โดนยิงสวนฟรีอีก 2 ดาเมจครับ",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep04-visuals/clips/ep04-s06.mp4",
+      "audio_file": "assets/audio/ep04_paxa_scenes/trimmed/ep04_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP04/overlays_top/ep04-top-s06.png",
+      "overlay_mode": "climax_pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.89,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "blur_snap",
+          "chunks": [
+            "สรุปเลยครับ",
+            "\\NBarbatos Lupus Rex"
+          ],
+          "ass_text": "สรุปเลยครับ\\NBarbatos Lupus Rex",
+          "text": "สรุปเลย Gundam Barbatos Lupus Rex"
+        },
+        {
+          "start": 2.89,
+          "end": 7.81,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "ระดับ {\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}",
+            "\\Nสายแลกเลือด",
+            "มันส์สุด!"
+          ],
+          "ass_text": "ระดับ {\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}\\Nสายแลกเลือดมันส์สุด!",
+          "text": "ให้ระดับ A-Tier สายแลกเลือดที่เล่นมันส์สุดในกล่อง ST01"
+        },
+        {
+          "start": 7.81,
+          "end": 11.37,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "pop",
+          "chunks": [
+            "ถึก · ดึงศัตรูได้",
+            "\\Nเลือดเหลือ 1 ",
+            "พลิกเกม!"
+          ],
+          "ass_text": "ถึก · ดึงศัตรูได้\\Nเลือดเหลือ 1 พลิกเกม!",
+          "text": "ถึก ดึงศัตรูได้ แถมเลือดเหลือหนึ่งพลิกเกม!"
+        },
+        {
+          "start": 11.37,
+          "end": null,
+          "style": "SubLine",
+          "display_mode": "soft_typewriter",
+          "anim": "pop",
+          "chunks": [
+            "เซฟคลิปนี้",
+            "ไว้ดู",
+            "\\Nจัดทีม ST01 ",
+            "ตาหน้าเลย!"
+          ],
+          "ass_text": "เซฟคลิปนี้ไว้ดู\\Nจัดทีม ST01 ตาหน้าเลย!",
+          "text": "เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุปเลย Gundam Barbatos Lupus Rex ให้ระดับ A-Tier สายแลกเลือดที่เล่นมันส์สุดในกล่อง ST01 ถึก ดึงศัตรูได้ แถมเลือดเหลือหนึ่งพลิกเกม เซฟคลิปนี้ไว้เปิดดูตอนจัดทีม ST01 ตาหน้าได้เลยครับ!",
+      "transition_after": "fade"
+    }
+  ]
+}

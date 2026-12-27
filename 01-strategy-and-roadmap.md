@@ -1,8 +1,9 @@
 # Gundam Assemble: Reel Content & Affiliate Strategy
 
-## 1. Positioning & Niche Angle
-- **Core Niche:** Competitive *Gundam Assemble* tabletop gameplay — meta analysis, 3v3 squad building, Timeline optimization, and 1-turn tactical combos.
-- **Why It Monetizes:** Hobby painters admire videos; **tabletop players buy specific boxes (`ST01`, `EX01`, `EX02`, `DX01`) to run meta squads**, plus repeat consumables (TCG sleeves for Tactics Decks, D10 dice sets, magnetic cases, and quick-build tools).
+## 1. Positioning & Niche Angle (`@tk.tabletop` — Tabletop Data & Math Lab)
+- **Core Niche:** **Statistical Analysis & Competitive *Gundam Assemble* Data Lab** — proving meta claims with **D10 probability math, Python Monte Carlo simulations (`n = 100,000`), `ED/TL`, `P(Kill)`, `HP/VP`, and `25 VP` combinatorics** (see [21-channel-statistical-pivot-blueprint.md](21-channel-statistical-pivot-blueprint.md) & [scripts/gundam_stats_engine.py](scripts/gundam_stats_engine.py)).
+- **Why It Differentiates & Monetizes:** Hobby painters admire videos and standard reviewers just read card text; **our channel owns the Thai "Mathhammer / Stat Check" moat** backed by real HarfBuzz HUD charts (`scripts/generate_stat_hud_charts.py`). Players trust data-backed verdicts and buy specific boxes (`ST01`, `EX01`, `EX02`, `DX01`) plus repeat consumables (sleeves, jet-black D10 dice, trays, Gunpla cross-sells).
+- **Shorts → Long-Form Funnel:** Pair tight **`35–48s` Statistical Shorts** (1 myth/question + 1 HUD chart in 2 seconds) with **`16:9` Deep-Dive Videos (`6–10 min`)** on the YouTube `Videos` tab via `Related Video` links.
 
 ---
 

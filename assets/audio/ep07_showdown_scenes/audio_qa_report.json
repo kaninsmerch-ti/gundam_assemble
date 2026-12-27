@@ -1,0 +1,142 @@
+[
+  {
+    "scene": "S01",
+    "file": "ep07sd_s01_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 10.65,
+      "chars_per_sec": 10.32,
+      "pause_count": 7,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -19.2,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "คอมโบ Epic Shot ของ RX-78-2 โอกาส One-Shot ซากุทูของชาร์ เลือด 12 HP ในนัดเดียวมีกี่เปอร์เซ็นต์? มาจำลองให้ดูทุกกรณีครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S02",
+    "file": "ep07sd_s02_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 13.92,
+      "chars_per_sec": 9.91,
+      "pause_count": 9,
+      "max_pause_s": 0.47,
+      "mean_volume_db": -20.2,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "เริ่มที่ตัวคอมโบกันเลย: การ์ด Epic Shot ของ RX-78-2 ยิงไกล 5 ช่อง เริ่ม 7 เต๋า ถ้ามีเพื่อนยืนใกล้ในระยะ 3 ช่อง, จะบวกเพิ่มตัวละ 2 เต๋า เป็นสูงสุด 11 เต๋าครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S03",
+    "file": "ep07sd_s03_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 18.55,
+      "chars_per_sec": 10.46,
+      "pause_count": 12,
+      "max_pause_s": 0.48,
+      "mean_volume_db": -20.0,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "จำลองแบบไม่มี Upgrade เทียบ ซากุทูของชาร์ HP 12: คนเดียว 7 เต๋า = 0 เปอร์เซ็นต์, เพื่อน 1 ตัว 9 เต๋า = 0 เปอร์เซ็นต์! ต้องครบ 2 ตัวเป็น 11 เต๋า, แต่ต้องทอยเข้าอย่างน้อย 10 จาก 11 ลูกพร้อมติดคริ, โอกาสเลยแค่ 11 เปอร์เซ็นต์ครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S04",
+    "file": "ep07sd_s04_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 24.82,
+      "chars_per_sec": 10.35,
+      "pause_count": 17,
+      "max_pause_s": 0.49,
+      "mean_volume_db": -20.3,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "แล้วถ้าอยากให้ดับชัวร์ต้องทำไง? ใส่ 1 Strength Upgrade ได้ 24.5 เปอร์เซ็นต์, ใส่ 2 ชิ้นได้ 41.1 เปอร์เซ็นต์! แต่ถ้าเพื่อนแปะ Fracture บวก 3 ดาเมจก่อน, แค่ 9 เต๋าก็พุ่งเป็น 42.7 เปอร์เซ็นต์แล้ว! และถ้าครบ 11 เต๋า โอกาสยิงดับทะลุ 75.2 เปอร์เซ็นต์เลยครับ, เจอ Shield 1 ใบก็ยัง 54.4 เปอร์เซ็นต์!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  },
+  {
+    "scene": "S05",
+    "file": "ep07sd_s05_trim.wav",
+    "layer1": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_s": 22.76,
+      "chars_per_sec": 10.85,
+      "pause_count": 14,
+      "max_pause_s": 0.5,
+      "mean_volume_db": -19.9,
+      "max_volume_db": -4.0,
+      "blockers": [],
+      "warnings": []
+    },
+    "judge": {
+      "back_transcription": "สรุปจากตัวเลขจริง RX-78-2 One-Shot ชาร์ ในนัดเดียว เป็นไปได้จริงครับ สูงสุดถึง 75 เปอร์เซ็นต์ ถ้าแปะ Fracture ช่วย แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก เพราะต้องพาเพื่อน 2 ตัวมายืนใกล้ๆ ในระยะ 3 ช่อง แถมเสี่ยงโดน AOE กวาด! ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ!",
+      "pacing_clarity": 5,
+      "pause_naturalness": 5,
+      "emotion_contrast": 5,
+      "thai_eng_pronunciation": 5,
+      "non_robotic_flow": 5,
+      "verdict": "PASS",
+      "fix_suggestion": "None",
+      "judge_model": "gemini-2.5-flash"
+    },
+    "final_verdict": "PASS"
+  }
+]

@@ -1,0 +1,535 @@
+{
+  "episode": "EP 07",
+  "title": "ST01-U01 RX-78-2 Gundam — คอมโบ Epic Shot ยิง Char's Zaku II (HP 12) ดับกี่ %?!",
+  "voice": "paxa-tts-flash-v2:kluaytod (speed=1.05, atempo=1.05, vo_segments, Zaku=ซากุ, RX-78-2=อาร์เอ็กซ์ เจ็ดสิบแปด ขีด สอง)",
+  "fps": 30,
+  "xfade_duration": 0.14,
+  "gap_between": 0.05,
+  "tail_pad": 0.15,
+  "bgm_volume": 0.13,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep07_showdown_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP07/EP07-Gundam-Assemble-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP07/EP07-Gundam-Assemble-FINAL.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubBox",
+    "anim": "pop",
+    "highlight_color": "&H0069CBEC&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1278
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "video": "assets/ep07-visuals/stat-animations/ep07-s01-vs-intro-anim.mp4",
+      "audio_file": "assets/audio/ep07_showdown_scenes/trimmed/ep07sd_s01_trim.wav",
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.2
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.45,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 4.55,
+          "volume": 0.16
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.06,
+          "anim": "frame0",
+          "chunks": [
+            "คอมโบ ",
+            "Epic Shot ",
+            "RX-78-2"
+          ],
+          "ass_text": "คอมโบ Epic Shot RX-78-2",
+          "text": "คอมโบ Epic Shot ของ RX-78-2"
+        },
+        {
+          "start": 3.06,
+          "end": 4.75,
+          "anim": "pop",
+          "chunks": [
+            "จะมีโอกาส ",
+            "One-Shot"
+          ],
+          "ass_text": "จะมีโอกาส One-Shot",
+          "text": "จะมีโอกาส One-Shot"
+        },
+        {
+          "start": 4.75,
+          "end": 7.52,
+          "anim": "pop",
+          "chunks": [
+            "Zaku II ",
+            "HP 12 ",
+            "ได้กี่ %?!"
+          ],
+          "ass_text": "Zaku II HP 12 ได้กี่ %?!",
+          "text": "Char's Zaku II HP 12 ได้กี่ %?!"
+        },
+        {
+          "start": 7.52,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "มาจำลอง",
+            "ให้ดูทุกกรณีครับ!"
+          ],
+          "ass_text": "มาจำลองให้ดูทุกกรณีครับ!",
+          "text": "มาจำลองให้ดูทุกกรณีครับ!"
+        }
+      ],
+      "caption": "คอมโบ Epic Shot ของ RX-78-2 จะมีโอกาส One-Shot Char's Zaku II HP 12 ได้กี่ %?! มาจำลองให้ดูทุกกรณีครับ!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep07-visuals/stat-animations/ep07-s02-range3-anim.mp4",
+      "audio_file": "assets/audio/ep07_showdown_scenes/trimmed/ep07sd_s02_trim.wav",
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 3.67,
+          "volume": 0.14
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 7.33,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 9.95,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 10.95,
+          "volume": 0.18
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.83,
+          "anim": "pop",
+          "chunks": [
+            "เริ่มที่ ",
+            "ตัวคอมโบเลย!"
+          ],
+          "ass_text": "เริ่มที่ตัวคอมโบเลย!",
+          "text": "เริ่มที่ตัวคอมโบกันเลย"
+        },
+        {
+          "start": 1.83,
+          "end": 4.88,
+          "anim": "pop",
+          "chunks": [
+            "การ์ด ",
+            "Epic Shot ",
+            "ยิงไกล 5 ช่อง"
+          ],
+          "ass_text": "การ์ด Epic Shot ยิงไกล 5 ช่อง",
+          "text": "การ์ด Epic Shot ของ RX-78-2 ยิงไกล 5 ช่อง"
+        },
+        {
+          "start": 4.88,
+          "end": 7.3,
+          "anim": "pop",
+          "chunks": [
+            "ฐานเริ่ม ",
+            "7 เต๋า"
+          ],
+          "ass_text": "ฐานเริ่ม 7 เต๋า",
+          "text": "เริ่ม 7 เต๋า"
+        },
+        {
+          "start": 7.3,
+          "end": 9.96,
+          "anim": "pop",
+          "chunks": [
+            "เพื่อนในระยะ 3 ",
+            "+2 ต่อตัว"
+          ],
+          "ass_text": "เพื่อนในระยะ 3 +2 ต่อตัว",
+          "text": "ถ้ามีเพื่อนยืนใกล้ในระยะ 3 ช่อง จะบวกเพิ่มตัวละ 2 เต๋า"
+        },
+        {
+          "start": 9.96,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "สูงสุดถึง ",
+            "11 เต๋าครับ!"
+          ],
+          "ass_text": "สูงสุดถึง 11 เต๋าครับ!",
+          "text": "เป็นสูงสุด 11 เต๋าครับ!"
+        }
+      ],
+      "caption": "เริ่มที่ตัวคอมโบกันเลย: การ์ด Epic Shot ของ RX-78-2 ยิงไกล 5 ช่อง เริ่ม 7 เต๋า — ถ้ามีเพื่อนยืนใกล้ในระยะ 3 ช่อง จะบวกเพิ่มตัวละ 2 เต๋า เป็นสูงสุด 11 เต๋าครับ!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep07-visuals/stat-animations/ep07-s03-allies-anim.mp4",
+      "audio_file": "assets/audio/ep07_showdown_scenes/trimmed/ep07sd_s03_trim.wav",
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 4.24,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 5.52,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 6.1,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 7.1,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 14.76,
+          "volume": 0.18
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 4.18,
+          "anim": "pop",
+          "chunks": [
+            "ไม่มี Upgrade · ",
+            "Zaku II HP 12"
+          ],
+          "ass_text": "ไม่มี Upgrade · Zaku II HP 12",
+          "text": "จำลองแบบไม่มี Upgrade เทียบ Char's Zaku II HP 12"
+        },
+        {
+          "start": 4.18,
+          "end": 5.51,
+          "anim": "pop",
+          "chunks": [
+            "0 เพื่อน 7 เต๋า ",
+            "= 0%"
+          ],
+          "ass_text": "0 เพื่อน 7 เต๋า = 0%",
+          "text": "คนเดียว 7 เต๋า = 0%"
+        },
+        {
+          "start": 5.51,
+          "end": 7.08,
+          "anim": "pop",
+          "chunks": [
+            "1 เพื่อน 9 เต๋า ",
+            "= 0%!"
+          ],
+          "ass_text": "1 เพื่อน 9 เต๋า = 0%!",
+          "text": "เพื่อน 1 ตัว 9 เต๋า = 0%!"
+        },
+        {
+          "start": 7.08,
+          "end": 10.3,
+          "anim": "pop",
+          "chunks": [
+            "ครบ 2 ตัว ",
+            "= 11 เต๋า"
+          ],
+          "ass_text": "ครบ 2 ตัว = 11 เต๋า",
+          "text": "ต้องครบ 2 ตัวเป็น 11 เต๋า"
+        },
+        {
+          "start": 10.3,
+          "end": 14.04,
+          "anim": "pop",
+          "chunks": [
+            "ต้องเข้า ≥10/11 ",
+            "+ ติดคริ"
+          ],
+          "ass_text": "ต้องเข้า ≥10/11 + ติดคริ",
+          "text": "แต่ต้องทอยเข้าอย่างน้อย 10 จาก 11 ลูกพร้อมติดคริ"
+        },
+        {
+          "start": 14.04,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "โอกาสเลยแค่ ",
+            "11% ครับ!"
+          ],
+          "ass_text": "โอกาสเลยแค่ 11% ครับ!",
+          "text": "โอกาสเลยแค่ 11% ครับ!"
+        }
+      ],
+      "caption": "จำลองแบบไม่มี Upgrade เทียบ Char's Zaku II HP 12: คนเดียว 7 เต๋า = 0%, เพื่อน 1 ตัว 9 เต๋า = 0%! ต้องครบ 2 ตัวเป็น 11 เต๋า — ต้องทอยเข้า ≥10/11 ลูกพร้อมติดคริ โอกาสเลยแค่ 11% ครับ!",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s04",
+      "video": "assets/ep07-visuals/stat-animations/ep07-s04-boosters-anim.mp4",
+      "audio_file": "assets/audio/ep07_showdown_scenes/trimmed/ep07sd_s04_trim.wav",
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 2.38,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 5.52,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 11.62,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 15.14,
+          "volume": 0.17
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 18.29,
+          "volume": 0.24
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.11,
+          "anim": "pop",
+          "chunks": [
+            "อยากดับชัวร์ ",
+            "ต้องทำไง?"
+          ],
+          "ass_text": "อยากดับชัวร์ ต้องทำไง?",
+          "text": "แล้วถ้าอยากให้ดับชัวร์ต้องทำไง?"
+        },
+        {
+          "start": 2.11,
+          "end": 5.57,
+          "anim": "pop",
+          "chunks": [
+            "+1 Str Up ",
+            "ได้ 24.5%"
+          ],
+          "ass_text": "+1 Str Up ได้ 24.5%",
+          "text": "ใส่ 1 Strength Upgrade ได้ 24.5%"
+        },
+        {
+          "start": 5.57,
+          "end": 8.6,
+          "anim": "pop",
+          "chunks": [
+            "+2 Str Up ",
+            "ได้ 41.1%!"
+          ],
+          "ass_text": "+2 Str Up ได้ 41.1%!",
+          "text": "ใส่ 2 ชิ้นได้ 41.1%!"
+        },
+        {
+          "start": 8.6,
+          "end": 12.13,
+          "anim": "pop",
+          "chunks": [
+            "ถ้าแปะ ",
+            "Fracture (+3) ก่อน"
+          ],
+          "ass_text": "ถ้าแปะ Fracture (+3) ก่อน",
+          "text": "แต่ถ้าเพื่อนแปะ Fracture บวก 3 ดาเมจก่อน"
+        },
+        {
+          "start": 12.13,
+          "end": 15.13,
+          "anim": "pop",
+          "chunks": [
+            "แค่ 9 เต๋าพุ่ง ",
+            "42.7% แล้ว!"
+          ],
+          "ass_text": "แค่ 9 เต๋าพุ่ง 42.7% แล้ว!",
+          "text": "แค่ 9 เต๋าก็พุ่งเป็น 42.7% แล้ว!"
+        },
+        {
+          "start": 15.13,
+          "end": 18.27,
+          "anim": "pop",
+          "chunks": [
+            "ครบ 11 เต๋า ",
+            "โอกาสยิงดับ..."
+          ],
+          "ass_text": "ครบ 11 เต๋า โอกาสยิงดับ...",
+          "text": "และถ้าครบ 11 เต๋า โอกาสยิงดับ"
+        },
+        {
+          "start": 18.27,
+          "end": 20.36,
+          "anim": "pop",
+          "chunks": [
+            "ทะลุ ",
+            "75.2% เลยครับ!"
+          ],
+          "ass_text": "ทะลุ 75.2% เลยครับ!",
+          "text": "ทะลุ 75.2% เลยครับ!"
+        },
+        {
+          "start": 20.36,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เจอ Shield 1 ใบ ",
+            "ยัง 54.4%!"
+          ],
+          "ass_text": "เจอ Shield 1 ใบ ยัง 54.4%!",
+          "text": "เจอ Shield 1 ใบก็ยัง 54.4%!"
+        }
+      ],
+      "caption": "อยากดับชัวร์? +1 Str Upgrade ได้ 24.5%, +2 ชิ้นได้ 41.1%! แปะ Fracture (+3) แค่ 9 เต๋าก็พุ่ง 42.7% และครบ 11 เต๋า ทะลุ 75.2% (เจอ Shield 1 ใบยัง 54.4%!)",
+      "transition_after": "fade"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep07-visuals/stat-animations/ep07-s05-verdict-anim.mp4",
+      "audio_file": "assets/audio/ep07_showdown_scenes/trimmed/ep07sd_s05_trim.wav",
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 1.9,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 5.52,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 8.71,
+          "volume": 0.19
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.78,
+          "anim": "pop",
+          "chunks": [
+            "สรุปจาก ",
+            "ตัวเลขจริง"
+          ],
+          "ass_text": "สรุปจากตัวเลขจริง",
+          "text": "สรุปจากตัวเลขจริง"
+        },
+        {
+          "start": 1.78,
+          "end": 6.18,
+          "anim": "pop",
+          "chunks": [
+            "One-Shot ",
+            "เป็นไปได้จริงครับ"
+          ],
+          "ass_text": "One-Shot เป็นไปได้จริงครับ",
+          "text": "RX-78-2 One-Shot ชาร์ในนัดเดียว เป็นไปได้จริงครับ"
+        },
+        {
+          "start": 6.18,
+          "end": 8.47,
+          "anim": "pop",
+          "chunks": [
+            "สูงสุด ",
+            "75% (มี Fracture)"
+          ],
+          "ass_text": "สูงสุด 75% (มี Fracture)",
+          "text": "สูงสุดถึง 75% ถ้าแปะ Fracture ช่วย"
+        },
+        {
+          "start": 8.47,
+          "end": 12.5,
+          "anim": "pop",
+          "chunks": [
+            "แต่ตอนเล่นจริง ",
+            "เกิดยาก!"
+          ],
+          "ass_text": "แต่ตอนเล่นจริง เกิดยาก!",
+          "text": "แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก"
+        },
+        {
+          "start": 12.5,
+          "end": 15.81,
+          "anim": "pop",
+          "chunks": [
+            "เพื่อน 2 ตัว ",
+            "ยืนระยะ 3"
+          ],
+          "ass_text": "เพื่อน 2 ตัว ยืนระยะ 3",
+          "text": "เพราะต้องพาเพื่อน 2 ตัวมายืนใกล้ๆ ในระยะ 3 ช่อง"
+        },
+        {
+          "start": 15.81,
+          "end": 18.02,
+          "anim": "pop",
+          "chunks": [
+            "แถมเสี่ยงโดน ",
+            "AOE กวาด!"
+          ],
+          "ass_text": "แถมเสี่ยงโดน AOE กวาด!",
+          "text": "แถมเสี่ยงโดน AOE กวาด!"
+        },
+        {
+          "start": 18.02,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ตอนหน้าอยากดูตัวไหน ",
+            "เมนต์เลย!"
+          ],
+          "ass_text": "ตอนหน้าอยากดูตัวไหน เมนต์เลย!",
+          "text": "ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ!"
+        }
+      ],
+      "caption": "สรุปจากตัวเลขจริง — One-Shot เป็นไปได้จริงสูงสุด 75% ถ้าแปะ Fracture ช่วย แต่ตอนเล่นจริงเกิดขึ้นค่อนข้างยาก เพราะต้องพาเพื่อน 2 ตัวมายืนใกล้ๆ ในระยะ 3 ช่อง แถมเสี่ยงโดน AOE กวาด! ตอนหน้าอยากให้คำนวณคอมโบตัวไหน เมนต์บอกได้เลยครับ!"
+    }
+  ]
+}

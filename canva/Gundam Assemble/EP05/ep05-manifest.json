@@ -1,0 +1,528 @@
+{
+  "episode": "EP 05",
+  "title": "ST01-U02 Wing Gundam Zero (EW) — AOE กว้างสุดในกล่อง: 9 ช่อง!",
+  "voice": "paxa-tts-flash-v2:kluaytod (1.05x, vo_segments)",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.18,
+  "tail_pad": 0.25,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep05_paxa_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP05/EP05-Gundam-Assemble-DRAFT.mp4",
+  "output_srt": "canva/Gundam Assemble/EP05/EP05-Gundam-Assemble-DRAFT.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubLine",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "assets/ep05-visuals/keyframes/ep05-s01-keyframe.jpg",
+      "motion": "zoom_in_slow",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.76,
+          "anim": "frame0",
+          "chunks": [
+            "ใครชอบยิง AOE หนักๆ",
+            "\\Nต้องตัวนี้เลย!"
+          ],
+          "ass_text": "ใครชอบยิง AOE หนักๆ\\Nต้องตัวนี้เลย!",
+          "text": "ใครชอบยิง AOE หนักๆ ต้องตัวนี้เลย!"
+        },
+        {
+          "start": 2.76,
+          "end": 5.52,
+          "anim": "pop",
+          "chunks": [
+            "Wing Gundam Zero",
+            "\\Nใน ",
+            "Gundam Assemble"
+          ],
+          "ass_text": "Wing Gundam Zero\\Nใน Gundam Assemble",
+          "text": "Wing Gundam Zero ใน Gundam Assemble"
+        },
+        {
+          "start": 5.52,
+          "end": 8.56,
+          "anim": "pop",
+          "chunks": [
+            "ยิงปืนคู่กว้างสุดในกล่อง",
+            "\\Nทีเดียว ",
+            "9 ช่อง"
+          ],
+          "ass_text": "ยิงปืนคู่กว้างสุดในกล่อง\\Nทีเดียว 9 ช่อง",
+          "text": "ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง"
+        },
+        {
+          "start": 8.56,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แถมออก 7",
+            "\\Nก็ติดคริ!"
+          ],
+          "ass_text": "แถมออก 7\\Nก็ติดคริ!",
+          "text": "แถมออก 7 ก็ติดคริ!"
+        }
+      ],
+      "caption": "ใครชอบยิง AOE หนักๆ ต้องตัวนี้เลย! Wing Gundam Zero ใน Gundam Assemble ยิงปืนคู่กว้างสุดในกล่องทีเดียว 9 ช่อง แถมออก 7 ก็ติดคริ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep05-visuals/clips/ep05-s02.mp4",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.92,
+          "anim": "slide_up",
+          "chunks": [
+            "เลือด 12 · ",
+            "9 VP",
+            "\\Nเริ่ม ",
+            "Timeline 3"
+          ],
+          "ass_text": "เลือด 12 · 9 VP\\Nเริ่ม Timeline 3",
+          "text": "สแตตเลือด 12 ราคา 9 VP เริ่ม Timeline 3"
+        },
+        {
+          "start": 3.92,
+          "end": 9.6,
+          "anim": "pop",
+          "chunks": [
+            "Beam Saber ประชิด 4 เต๋า",
+            "\\Nตีแล้วถอยฟรี 2 ช่องไม่สนล็อก!"
+          ],
+          "ass_text": "Beam Saber ประชิด 4 เต๋า\\Nตีแล้วถอยฟรี 2 ช่องไม่สนล็อก!",
+          "text": "อาวุธแรก Beam Saber ประชิด 4 เต๋า ตีแล้วถอยฟรี 2 ช่องไม่สนล็อก!"
+        },
+        {
+          "start": 9.6,
+          "end": 13.36,
+          "anim": "pop",
+          "chunks": [
+            "Twin Buster Rifle",
+            "\\Nยิง AOE ",
+            "9 ช่อง 6 เต๋า"
+          ],
+          "ass_text": "Twin Buster Rifle\\Nยิง AOE 9 ช่อง 6 เต๋า",
+          "text": "ส่วน Twin Buster Rifle ยิง AOE 9 ช่อง 6 เต๋า"
+        },
+        {
+          "start": 13.36,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ยิ่งติดคริ",
+            "\\Nบวกดาเมจสูงสุด ",
+            "4!"
+          ],
+          "ass_text": "ยิ่งติดคริ\\Nบวกดาเมจสูงสุด 4!",
+          "text": "ยิ่งติดคริยิ่งบวกดาเมจสูงสุด 4!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "สแตตเลือด 12 ราคา 9 VP เริ่ม Timeline 3 อาวุธแรก Beam Saber ประชิด 4 เต๋า ตีแล้วถอยฟรี 2 ช่องไม่สนล็อก! ส่วน Twin Buster Rifle ยิง AOE 9 ช่อง 6 เต๋า ยิ่งติดคริยิ่งบวกดาเมจสูงสุด 4!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep05-visuals/clips/ep05-s03.mp4",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.31,
+          "anim": "slide_up",
+          "chunks": [
+            "มาดูความสามารถ",
+            "กันบ้าง!"
+          ],
+          "ass_text": "มาดูความสามารถกันบ้าง!",
+          "text": "มาดูความสามารถกันบ้าง"
+        },
+        {
+          "start": 1.31,
+          "end": 3.93,
+          "anim": "pop",
+          "chunks": [
+            "Full Power ",
+            "(1 Energy)",
+            "\\Nบวก ",
+            "3 เต๋า!"
+          ],
+          "ass_text": "Full Power (1 Energy)\\Nบวก 3 เต๋า!",
+          "text": "Full Power จ่าย 1 Energy บวก 3 เต๋า"
+        },
+        {
+          "start": 3.93,
+          "end": 7.33,
+          "anim": "pop",
+          "chunks": [
+            "Zero System",
+            "\\N7–8 คริด้วย · ",
+            "พุ่ง 40%!"
+          ],
+          "ass_text": "Zero System\\N7–8 คริด้วย · พุ่ง 40%!",
+          "text": "Zero System ออก 7 กับ 8 ก็คริ พุ่ง 40 เปอร์เซ็นต์"
+        },
+        {
+          "start": 7.33,
+          "end": 8.86,
+          "anim": "pop",
+          "chunks": [
+            "Hover",
+            "\\Nบินข้ามหินได้!"
+          ],
+          "ass_text": "Hover\\Nบินข้ามหินได้!",
+          "text": "และ Hover บินข้ามหิน!"
+        },
+        {
+          "start": 8.86,
+          "end": 14.0,
+          "anim": "pop",
+          "chunks": [
+            "{\\c&H0080DE4A&}ข้อดี:{\\c&H00FFFFFF&} AOE 9 ช่องแรงสุด",
+            "\\Nแถมพริ้วมาก!"
+          ],
+          "ass_text": "{\\c&H0080DE4A&}ข้อดี:{\\c&H00FFFFFF&} AOE 9 ช่องแรงสุด\\Nแถมพริ้วมาก!",
+          "text": "ข้อดีคือยิง AOE 9 ช่องแรงสุดในกล่อง แถมพริ้วมาก"
+        },
+        {
+          "start": 14.0,
+          "end": 19.92,
+          "anim": "pop",
+          "chunks": [
+            "{\\c&H00525AFF&}ข้อเสีย:{\\c&H00FFFFFF&} เลือด 12 แจก 9 VP",
+            "\\Nเริ่ม Timeline 3 ช้า"
+          ],
+          "ass_text": "{\\c&H00525AFF&}ข้อเสีย:{\\c&H00FFFFFF&} เลือด 12 แจก 9 VP\\Nเริ่ม Timeline 3 ช้า",
+          "text": "แต่ข้อเสียคือเลือดแค่ 12 แต่แจกตั้ง 9 VP เริ่ม Timeline 3 ช้า"
+        },
+        {
+          "start": 19.92,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "เจอคนยืนกระจายตัว",
+            "\\Nจะยิงไม่คุ้ม!"
+          ],
+          "ass_text": "เจอคนยืนกระจายตัว\\Nจะยิงไม่คุ้ม!",
+          "text": "แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 8.86,
+          "volume": 0.15
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 14.0,
+          "volume": 0.15
+        }
+      ],
+      "caption": "มาดูความสามารถกันบ้าง: Full Power จ่าย 1 Energy บวก 3 เต๋า, Zero System ออก 7 กับ 8 ก็คริ พุ่ง 40 เปอร์เซ็นต์, และ Hover บินข้ามหิน! ข้อดีคือยิง AOE 9 ช่องแรงสุดในกล่องแถมพริ้วมาก — แต่ข้อเสียคือเลือดแค่ 12 แต่แจกตั้ง 9 VP, เริ่ม Timeline 3 ช้า, แถมเจอคนยืนกระจายตัวจะยิงไม่คุ้มครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "image": "assets/ep05-visuals/keyframes/ep05-s04-keyframe.jpg",
+      "motion": "zoom_in_calm",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": false,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s04-a.png",
+          "start": 0.0,
+          "end": 10.25
+        },
+        {
+          "path": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s04-b.png",
+          "start": 10.25,
+          "end": 13.38
+        },
+        {
+          "path": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s04-c.png",
+          "start": 13.38,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.11,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "การ์ดคู่ใจ ST01 ",
+            "3 ใบ!"
+          ],
+          "ass_text": "การ์ดคู่ใจ ST01 3 ใบ!",
+          "text": "การ์ดคู่ใจ ST01 3 ใบ"
+        },
+        {
+          "start": 2.11,
+          "end": 6.52,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Sacrificial Overload",
+            "\\Nฟีลภาค ",
+            "Endless Waltz"
+          ],
+          "ass_text": "Sacrificial Overload\\Nฟีลภาค Endless Waltz",
+          "text": "Sacrificial Overload การ์ดไม้ตายฟีลภาค Endless Waltz"
+        },
+        {
+          "start": 6.52,
+          "end": 10.25,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "แลกเลือดตัวเอง 2",
+            "\\Nซ้ำดาเมจ ",
+            "2 ทุกตัวที่โดน!"
+          ],
+          "ass_text": "แลกเลือดตัวเอง 2\\Nซ้ำดาเมจ 2 ทุกตัวที่โดน!",
+          "text": "ยิงแล้วแลกเลือดตัวเอง 2 ซ้ำดาเมจอีก 2 ทุกตัวที่โดน!"
+        },
+        {
+          "start": 10.25,
+          "end": 13.38,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "Limiter Release",
+            "\\N{\\c&H0041B8F5&}ดันไป 12 เต๋า!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "Limiter Release\\N{\\c&H0041B8F5&}ดันไป 12 เต๋า!{\\c&H00FFFFFF&}",
+          "text": "เสริม Limiter Release ดันปืนใหญ่ไป 12 เต๋า!"
+        },
+        {
+          "start": 13.38,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Quick Block",
+            "\\Nกันตายลดดาเมจ ",
+            "3!"
+          ],
+          "ass_text": "Quick Block\\Nกันตายลดดาเมจ 3!",
+          "text": "และ Quick Block กันตายลดดาเมจ 3!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 10.25,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 13.38,
+          "volume": 0.16
+        }
+      ],
+      "caption": "การ์ดคู่ใจ ST01 3 ใบ: Sacrificial Overload การ์ดไม้ตายฟีลภาค Endless Waltz ยิงแล้วแลกเลือดตัวเอง 2 ซ้ำดาเมจอีก 2 ทุกตัวที่โดน! เสริม Limiter Release ดันปืนใหญ่ไป 12 เต๋า! และ Quick Block กันตายลดดาเมจ 3!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep05-visuals/clips/ep05-s05.mp4",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 4.88,
+          "anim": "slide_up",
+          "chunks": [
+            "สายเบียวภาค Wing",
+            "\\Nจัดทีม ",
+            "25 VP ใน ST01!"
+          ],
+          "ass_text": "สายเบียวภาค Wing\\Nจัดทีม 25 VP ใน ST01!",
+          "text": "สายเบียวภาค Wing จัดทีม 25 VP ใน ST01 ได้เลย"
+        },
+        {
+          "start": 4.88,
+          "end": 9.35,
+          "anim": "pop",
+          "chunks": [
+            "Wing Zero + Epyon",
+            "\\Nให้ Char แปะ ",
+            "Fracture"
+          ],
+          "ass_text": "Wing Zero + Epyon\\Nให้ Char แปะ Fracture",
+          "text": "จับคู่ Wing Zero กับ Epyon ให้ Char พุ่งแปะ Fracture เปิดแผล"
+        },
+        {
+          "start": 9.35,
+          "end": 16.15,
+          "anim": "pop",
+          "chunks": [
+            "Epyon +2 เต๋า · ",
+            "Wing Zero",
+            "\\Nยิง AOE ",
+            "+3 ดาเมจ!"
+          ],
+          "ass_text": "Epyon +2 เต๋า · Wing Zero\\Nยิง AOE +3 ดาเมจ!",
+          "text": "ช่วยทั้ง Epyon สับบวก 2 เต๋า และ Wing Zero ยิง AOE แรงขึ้นอีก 3 ดาเมจ!"
+        },
+        {
+          "start": 16.15,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "รอ EX04 & EX05",
+            "\\Nจัดภาค Wing ล้วนได้เลย!"
+          ],
+          "ass_text": "รอ EX04 & EX05\\Nจัดภาค Wing ล้วนได้เลย!",
+          "text": "แล้วรอ EX04 กับ EX05 มาจัดภาค Wing ล้วนได้เลยครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "สายเบียวภาค Wing จัดทีม 25 VP ใน ST01 ได้เลย: จับคู่ Wing Zero กับ Epyon ให้ Char พุ่งแปะ Fracture เปิดแผล ช่วยทั้ง Epyon สับบวก 2 เต๋า และ Wing Zero ยิง AOE แรงขึ้นอีก 3 ดาเมจ! แล้วรอ EX04 กับ EX05 มาจัดภาค Wing ล้วนได้เลยครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep05-visuals/clips/ep05-s06.mp4",
+      "audio_file": "assets/audio/ep05_paxa_scenes/trimmed/ep05_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP05/overlays_top/ep05-top-s06.png",
+      "overlay_mode": "pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 4.13,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "สรุป: ",
+            "{\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}",
+            "\\NWing Zero (EW)"
+          ],
+          "ass_text": "สรุป: {\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}\\NWing Zero (EW)",
+          "text": "สรุป Wing Zero EW ให้ระดับ A-Tier ครับ!"
+        },
+        {
+          "start": 4.13,
+          "end": 9.51,
+          "anim": "pop",
+          "chunks": [
+            "คอมโบติด = {\\c&H0041B8F5&}S+{\\c&H00FFFFFF&}",
+            "\\Nล้างบอร์ดสะใจสุดในกล่อง!"
+          ],
+          "ass_text": "คอมโบติด = {\\c&H0041B8F5&}S+{\\c&H00FFFFFF&}\\Nล้างบอร์ดสะใจสุดในกล่อง!",
+          "text": "ดาเมจตอนคอมโบติดคือระดับ S+ ล้างบอร์ดสะใจสุดในกล่อง"
+        },
+        {
+          "start": 9.51,
+          "end": 13.4,
+          "anim": "pop",
+          "chunks": [
+            "ยังไม่ถึง S-Tier เพราะ",
+            "\\N{\\c&H00525AFF&}ตัวบาง · แจก 9 VP{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "ยังไม่ถึง S-Tier เพราะ\\N{\\c&H00525AFF&}ตัวบาง · แจก 9 VP{\\c&H00FFFFFF&}",
+          "text": "แต่ที่ยังไม่ถึง S-Tier เพราะตัวบาง แจก 9 VP"
+        },
+        {
+          "start": 13.4,
+          "end": 17.56,
+          "anim": "pop",
+          "chunks": [
+            "ต้องยืนตำแหน่งแม่น",
+            "\\Nเล่นพลาดเจ็บหนัก!"
+          ],
+          "ass_text": "ต้องยืนตำแหน่งแม่น\\Nเล่นพลาดเจ็บหนัก!",
+          "text": "และต้องยืนตำแหน่งแม่นกว่าตัว S-Tier เล่นพลาดเจ็บหนักครับ"
+        },
+        {
+          "start": 17.56,
+          "end": 21.19,
+          "anim": "pop",
+          "chunks": [
+            "เห็นด้วยไหม หรือให้ S-Tier?",
+            "\\Nเมนต์มาคุยกันได้!"
+          ],
+          "ass_text": "เห็นด้วยไหม หรือให้ S-Tier?\\Nเมนต์มาคุยกันได้!",
+          "text": "เห็นด้วยไหม หรือคุณให้ S-Tier เมนต์มาคุยกันได้"
+        },
+        {
+          "start": 21.19,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ตอนหน้าอยากดู ",
+            "RX-78-2",
+            "\\Nหรือ ",
+            "EX02 ต่อ?"
+          ],
+          "ass_text": "ตอนหน้าอยากดู RX-78-2\\Nหรือ EX02 ต่อ?",
+          "text": "แล้วตอนหน้าอยากดู RX-78-2 หรือ EX02 ต่อครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุป Wing Zero EW ให้ระดับ A-Tier ครับ! ดาเมจตอนคอมโบติดคือระดับ S+ ล้างบอร์ดสะใจสุดในกล่อง — แต่ที่ยังไม่ถึง S-Tier เพราะตัวบาง แจก 9 VP และต้องยืนตำแหน่งแม่นกว่าตัว S-Tier เล่นพลาดเจ็บหนักครับ! เห็นด้วยไหม หรือคุณให้ S-Tier เมนต์มาคุยกันได้ แล้วตอนหน้าอยากดู RX-78-2 หรือ EX02 ต่อครับ!"
+    }
+  ]
+}

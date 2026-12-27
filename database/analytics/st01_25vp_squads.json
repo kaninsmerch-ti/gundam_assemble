@@ -1,0 +1,894 @@
+{
+  "vp_cap": 25,
+  "st01_legal_count": 12,
+  "st01_all_legal_squads": [
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U05",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 43,
+      "hp_per_vp": 1.792,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 18.625,
+      "sum_best_ed_per_tl": 5.603,
+      "composite_tempo_score": 14.506
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U04",
+        "ST01-U05"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Epyon (EW) (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 42,
+      "hp_per_vp": 1.75,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 17.838,
+      "sum_best_ed_per_tl": 5.406,
+      "composite_tempo_score": 13.846
+    },
+    {
+      "unit_ids": [
+        "ST01-U02",
+        "ST01-U05",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Wing Gundam Zero (EW) (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 40,
+      "hp_per_vp": 1.6,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 19.503,
+      "sum_best_ed_per_tl": 5.35,
+      "composite_tempo_score": 13.533
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U02",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Wing Gundam Zero (EW) (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 40,
+      "hp_per_vp": 1.667,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 19.488,
+      "sum_best_ed_per_tl": 5.345,
+      "composite_tempo_score": 13.69
+    },
+    {
+      "unit_ids": [
+        "ST01-U04",
+        "ST01-U05",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Char's Zaku II (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 23,
+      "vp_unused": 2,
+      "total_hp": 40,
+      "hp_per_vp": 1.739,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 19.428,
+      "sum_best_ed_per_tl": 5.331,
+      "composite_tempo_score": 13.662
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U04",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 22,
+      "vp_unused": 3,
+      "total_hp": 40,
+      "hp_per_vp": 1.818,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 19.413,
+      "sum_best_ed_per_tl": 5.326,
+      "composite_tempo_score": 13.819
+    },
+    {
+      "unit_ids": [
+        "ST01-U02",
+        "ST01-U04",
+        "ST01-U05"
+      ],
+      "unit_names": [
+        "Wing Gundam Zero (EW) (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Epyon (EW) (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 39,
+      "hp_per_vp": 1.56,
+      "avg_start_tl": 2.667,
+      "sum_best_base_ed": 18.716,
+      "sum_best_ed_per_tl": 5.153,
+      "composite_tempo_score": 12.873
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U02",
+        "ST01-U04"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Wing Gundam Zero (EW) (ST01)",
+        "Char's Zaku II (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 39,
+      "hp_per_vp": 1.625,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 18.701,
+      "sum_best_ed_per_tl": 5.148,
+      "composite_tempo_score": 13.029
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U03",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Barbatos Lupus Rex (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 45,
+      "hp_per_vp": 1.8,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 18.634,
+      "sum_best_ed_per_tl": 5.131,
+      "composite_tempo_score": 13.929
+    },
+    {
+      "unit_ids": [
+        "ST01-U02",
+        "ST01-U04",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Wing Gundam Zero (EW) (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 23,
+      "vp_unused": 2,
+      "total_hp": 37,
+      "hp_per_vp": 1.609,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 20.292,
+      "sum_best_ed_per_tl": 5.073,
+      "composite_tempo_score": 12.846
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U03",
+        "ST01-U04"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Barbatos Lupus Rex (ST01)",
+        "Char's Zaku II (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 44,
+      "hp_per_vp": 1.76,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 17.846,
+      "sum_best_ed_per_tl": 4.934,
+      "composite_tempo_score": 13.269
+    },
+    {
+      "unit_ids": [
+        "ST01-U03",
+        "ST01-U04",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam Barbatos Lupus Rex (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 42,
+      "hp_per_vp": 1.75,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 19.437,
+      "sum_best_ed_per_tl": 4.859,
+      "composite_tempo_score": 13.085
+    }
+  ],
+  "all_verified_unit_count": 27,
+  "all_verified_top_squads": [
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U06",
+        "EX02-U01"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Vidar (ST01)",
+        "Gundam Aerial (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 44,
+      "hp_per_vp": 1.76,
+      "avg_start_tl": 1.333,
+      "sum_best_base_ed": 18.612,
+      "sum_best_ed_per_tl": 5.779,
+      "composite_tempo_score": 15.292
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U05",
+        "ST01-U06"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Vidar (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 43,
+      "hp_per_vp": 1.792,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 18.625,
+      "sum_best_ed_per_tl": 5.603,
+      "composite_tempo_score": 14.506
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "DX01-U07",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Zaku I (DX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 44,
+      "hp_per_vp": 1.76,
+      "avg_start_tl": 2.667,
+      "sum_best_base_ed": 21.41,
+      "sum_best_ed_per_tl": 5.594,
+      "composite_tempo_score": 14.255
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U04",
+        "EX02-U01"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Aerial (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 17.825,
+      "sum_best_ed_per_tl": 5.582,
+      "composite_tempo_score": 14.631
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "DX01-U08",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "Rick Dom (DX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 45,
+      "hp_per_vp": 1.8,
+      "avg_start_tl": 3.0,
+      "sum_best_base_ed": 24.526,
+      "sum_best_ed_per_tl": 5.553,
+      "composite_tempo_score": 14.106
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "DX01-U04",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "GM (DX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 23.031,
+      "sum_best_ed_per_tl": 5.529,
+      "composite_tempo_score": 14.192
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "EX02-U01",
+        "EX02-U03"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "Gundam Aerial (EX02)",
+        "Darilbalde (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 42,
+      "hp_per_vp": 1.68,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 17.846,
+      "sum_best_ed_per_tl": 5.524,
+      "composite_tempo_score": 14.414
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "DX01-U07",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "Zaku I (DX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 42,
+      "hp_per_vp": 1.75,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 23.0,
+      "sum_best_ed_per_tl": 5.519,
+      "composite_tempo_score": 14.072
+    },
+    {
+      "unit_ids": [
+        "ST01-U04",
+        "ST01-U06",
+        "EX02-U01"
+      ],
+      "unit_names": [
+        "Char's Zaku II (ST01)",
+        "Gundam Vidar (ST01)",
+        "Gundam Aerial (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 41,
+      "hp_per_vp": 1.708,
+      "avg_start_tl": 1.333,
+      "sum_best_base_ed": 19.416,
+      "sum_best_ed_per_tl": 5.507,
+      "composite_tempo_score": 14.448
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "EX01-U02",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Torohachi (EX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 2.667,
+      "sum_best_base_ed": 19.828,
+      "sum_best_ed_per_tl": 5.498,
+      "composite_tempo_score": 13.963
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "EX02-U01",
+        "DX01-U01"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "Gundam Aerial (EX02)",
+        "Gundam (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 41,
+      "hp_per_vp": 1.64,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 19.221,
+      "sum_best_ed_per_tl": 5.459,
+      "composite_tempo_score": 14.018
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U05",
+        "EX02-U03"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Darilbalde (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 2.667,
+      "sum_best_base_ed": 16.268,
+      "sum_best_ed_per_tl": 5.423,
+      "composite_tempo_score": 13.812
+    },
+    {
+      "unit_ids": [
+        "ST01-U06",
+        "EX01-U02",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Gundam Vidar (ST01)",
+        "Torohachi (EX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX01",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 41,
+      "hp_per_vp": 1.708,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 21.418,
+      "sum_best_ed_per_tl": 5.423,
+      "composite_tempo_score": 13.779
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U04",
+        "ST01-U05"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Char's Zaku II (ST01)",
+        "Gundam Epyon (EW) (ST01)"
+      ],
+      "sets": [
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 42,
+      "hp_per_vp": 1.75,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 17.838,
+      "sum_best_ed_per_tl": 5.406,
+      "composite_tempo_score": 13.846
+    },
+    {
+      "unit_ids": [
+        "ST01-U05",
+        "EX02-U01",
+        "DX01-U08"
+      ],
+      "unit_names": [
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Aerial (EX02)",
+        "Rick Dom (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 2.333,
+      "sum_best_base_ed": 17.059,
+      "sum_best_ed_per_tl": 5.392,
+      "composite_tempo_score": 13.918
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "EX02-U01",
+        "DX01-U08"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Aerial (EX02)",
+        "Rick Dom (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 43,
+      "hp_per_vp": 1.792,
+      "avg_start_tl": 2.0,
+      "sum_best_base_ed": 17.044,
+      "sum_best_ed_per_tl": 5.387,
+      "composite_tempo_score": 14.074
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "PA01-U02",
+        "EX02-U01"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Guncannon (PA01)",
+        "Gundam Aerial (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "PA01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 17.038,
+      "sum_best_ed_per_tl": 5.386,
+      "composite_tempo_score": 14.238
+    },
+    {
+      "unit_ids": [
+        "ST01-U05",
+        "EX02-U01",
+        "DX01-U04"
+      ],
+      "unit_names": [
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Aerial (EX02)",
+        "GM (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 41,
+      "hp_per_vp": 1.64,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 15.563,
+      "sum_best_ed_per_tl": 5.368,
+      "composite_tempo_score": 14.003
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "EX02-U01",
+        "DX01-U04"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Aerial (EX02)",
+        "GM (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 41,
+      "hp_per_vp": 1.708,
+      "avg_start_tl": 1.333,
+      "sum_best_base_ed": 15.548,
+      "sum_best_ed_per_tl": 5.363,
+      "composite_tempo_score": 14.16
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "ST01-U05",
+        "DX01-U01"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 42,
+      "hp_per_vp": 1.68,
+      "avg_start_tl": 3.0,
+      "sum_best_base_ed": 17.643,
+      "sum_best_ed_per_tl": 5.358,
+      "composite_tempo_score": 13.415
+    },
+    {
+      "unit_ids": [
+        "ST01-U05",
+        "EX02-U01",
+        "DX01-U07"
+      ],
+      "unit_names": [
+        "Gundam Epyon (EW) (ST01)",
+        "Gundam Aerial (EX02)",
+        "Zaku I (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 24,
+      "vp_unused": 1,
+      "total_hp": 40,
+      "hp_per_vp": 1.667,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 15.533,
+      "sum_best_ed_per_tl": 5.358,
+      "composite_tempo_score": 13.883
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "PA01-U03",
+        "EX02-U01"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Guntank (PA01)",
+        "Gundam Aerial (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "PA01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 44,
+      "hp_per_vp": 1.76,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 15.526,
+      "sum_best_ed_per_tl": 5.356,
+      "composite_tempo_score": 14.278
+    },
+    {
+      "unit_ids": [
+        "ST01-U04",
+        "DX01-U08",
+        "DX01-U12"
+      ],
+      "unit_names": [
+        "Char's Zaku II (ST01)",
+        "Rick Dom (DX01)",
+        "Musai (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 44,
+      "hp_per_vp": 1.76,
+      "avg_start_tl": 3.333,
+      "sum_best_base_ed": 23.739,
+      "sum_best_ed_per_tl": 5.356,
+      "composite_tempo_score": 13.446
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "EX02-U01",
+        "EX02-U02"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Aerial (EX02)",
+        "Gundam Pharact (EX02)"
+      ],
+      "sets": [
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 25,
+      "vp_unused": 0,
+      "total_hp": 43,
+      "hp_per_vp": 1.72,
+      "avg_start_tl": 1.667,
+      "sum_best_base_ed": 15.544,
+      "sum_best_ed_per_tl": 5.355,
+      "composite_tempo_score": 14.176
+    },
+    {
+      "unit_ids": [
+        "ST01-U01",
+        "EX02-U01",
+        "DX01-U07"
+      ],
+      "unit_names": [
+        "Gundam (ST01)",
+        "Gundam Aerial (EX02)",
+        "Zaku I (DX01)"
+      ],
+      "sets": [
+        "DX01",
+        "EX02",
+        "ST01"
+      ],
+      "total_vp": 23,
+      "vp_unused": 2,
+      "total_hp": 40,
+      "hp_per_vp": 1.739,
+      "avg_start_tl": 1.333,
+      "sum_best_base_ed": 15.518,
+      "sum_best_ed_per_tl": 5.353,
+      "composite_tempo_score": 14.039
+    }
+  ]
+}

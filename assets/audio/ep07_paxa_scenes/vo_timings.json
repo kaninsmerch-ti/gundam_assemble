@@ -1,0 +1,384 @@
+{
+  "S01": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s01_trim.wav",
+    "duration": 12.191,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.944,
+        "end": 2.409,
+        "dur": 0.465
+      },
+      {
+        "start": 3.38,
+        "end": 3.511,
+        "dur": 0.13
+      },
+      {
+        "start": 5.475,
+        "end": 5.764,
+        "dur": 0.289
+      },
+      {
+        "start": 8.19,
+        "end": 8.513,
+        "dur": 0.322
+      },
+      {
+        "start": 8.513,
+        "end": 8.66,
+        "dur": 0.147
+      },
+      {
+        "start": 10.713,
+        "end": 10.86,
+        "dur": 0.146
+      },
+      {
+        "start": 11.968,
+        "end": 12.191,
+        "dur": 0.223
+      }
+    ]
+  },
+  "S02": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s02_trim.wav",
+    "duration": 20.024,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.478,
+        "end": 1.711,
+        "dur": 0.232
+      },
+      {
+        "start": 2.302,
+        "end": 2.422,
+        "dur": 0.121
+      },
+      {
+        "start": 2.598,
+        "end": 2.701,
+        "dur": 0.103
+      },
+      {
+        "start": 3.398,
+        "end": 3.773,
+        "dur": 0.375
+      },
+      {
+        "start": 5.88,
+        "end": 6.064,
+        "dur": 0.184
+      },
+      {
+        "start": 7.129,
+        "end": 7.418,
+        "dur": 0.289
+      },
+      {
+        "start": 9.276,
+        "end": 9.675,
+        "dur": 0.399
+      },
+      {
+        "start": 11.81,
+        "end": 12.257,
+        "dur": 0.447
+      },
+      {
+        "start": 12.27,
+        "end": 12.371,
+        "dur": 0.101
+      },
+      {
+        "start": 14.003,
+        "end": 14.174,
+        "dur": 0.171
+      },
+      {
+        "start": 14.55,
+        "end": 14.973,
+        "dur": 0.423
+      },
+      {
+        "start": 15.574,
+        "end": 15.676,
+        "dur": 0.102
+      },
+      {
+        "start": 17.588,
+        "end": 17.832,
+        "dur": 0.243
+      },
+      {
+        "start": 19.855,
+        "end": 20.024,
+        "dur": 0.169
+      }
+    ]
+  },
+  "S03": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s03_trim.wav",
+    "duration": 25.377,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.252,
+        "end": 1.704,
+        "dur": 0.452
+      },
+      {
+        "start": 4.269,
+        "end": 4.623,
+        "dur": 0.354
+      },
+      {
+        "start": 7.108,
+        "end": 7.26,
+        "dur": 0.151
+      },
+      {
+        "start": 8.914,
+        "end": 9.375,
+        "dur": 0.461
+      },
+      {
+        "start": 11.521,
+        "end": 11.902,
+        "dur": 0.382
+      },
+      {
+        "start": 14.355,
+        "end": 14.728,
+        "dur": 0.373
+      },
+      {
+        "start": 17.149,
+        "end": 17.587,
+        "dur": 0.437
+      },
+      {
+        "start": 20.423,
+        "end": 20.644,
+        "dur": 0.222
+      },
+      {
+        "start": 22.344,
+        "end": 22.5,
+        "dur": 0.156
+      },
+      {
+        "start": 22.819,
+        "end": 23.001,
+        "dur": 0.182
+      },
+      {
+        "start": 25.177,
+        "end": 25.377,
+        "dur": 0.199
+      }
+    ]
+  },
+  "S04": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s04_trim.wav",
+    "duration": 19.179,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 2.595,
+        "end": 3.026,
+        "dur": 0.431
+      },
+      {
+        "start": 3.595,
+        "end": 3.697,
+        "dur": 0.102
+      },
+      {
+        "start": 4.888,
+        "end": 5.176,
+        "dur": 0.289
+      },
+      {
+        "start": 6.65,
+        "end": 6.815,
+        "dur": 0.166
+      },
+      {
+        "start": 7.127,
+        "end": 7.266,
+        "dur": 0.139
+      },
+      {
+        "start": 7.387,
+        "end": 7.508,
+        "dur": 0.121
+      },
+      {
+        "start": 9.908,
+        "end": 10.177,
+        "dur": 0.269
+      },
+      {
+        "start": 10.177,
+        "end": 10.277,
+        "dur": 0.101
+      },
+      {
+        "start": 10.293,
+        "end": 10.406,
+        "dur": 0.113
+      },
+      {
+        "start": 12.742,
+        "end": 12.924,
+        "dur": 0.183
+      },
+      {
+        "start": 13.845,
+        "end": 14.23,
+        "dur": 0.384
+      },
+      {
+        "start": 16.21,
+        "end": 16.478,
+        "dur": 0.268
+      },
+      {
+        "start": 18.999,
+        "end": 19.179,
+        "dur": 0.18
+      }
+    ]
+  },
+  "S05": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s05_trim.wav",
+    "duration": 21.048,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 3.079,
+        "end": 3.395,
+        "dur": 0.316
+      },
+      {
+        "start": 4.521,
+        "end": 4.626,
+        "dur": 0.105
+      },
+      {
+        "start": 5.704,
+        "end": 6.037,
+        "dur": 0.333
+      },
+      {
+        "start": 7.714,
+        "end": 7.978,
+        "dur": 0.265
+      },
+      {
+        "start": 7.978,
+        "end": 8.094,
+        "dur": 0.116
+      },
+      {
+        "start": 9.427,
+        "end": 9.534,
+        "dur": 0.107
+      },
+      {
+        "start": 12.69,
+        "end": 12.94,
+        "dur": 0.25
+      },
+      {
+        "start": 14.442,
+        "end": 14.601,
+        "dur": 0.159
+      },
+      {
+        "start": 15.047,
+        "end": 15.469,
+        "dur": 0.421
+      },
+      {
+        "start": 19.665,
+        "end": 19.972,
+        "dur": 0.308
+      },
+      {
+        "start": 20.853,
+        "end": 21.048,
+        "dur": 0.195
+      }
+    ]
+  },
+  "S06": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\ep07_paxa_scenes\\trimmed\\ep07_s06_trim.wav",
+    "duration": 20.567,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.234,
+        "end": 1.662,
+        "dur": 0.428
+      },
+      {
+        "start": 2.626,
+        "end": 2.741,
+        "dur": 0.116
+      },
+      {
+        "start": 4.912,
+        "end": 5.364,
+        "dur": 0.453
+      },
+      {
+        "start": 7.771,
+        "end": 8.246,
+        "dur": 0.475
+      },
+      {
+        "start": 9.552,
+        "end": 9.685,
+        "dur": 0.133
+      },
+      {
+        "start": 11.398,
+        "end": 11.518,
+        "dur": 0.12
+      },
+      {
+        "start": 12.125,
+        "end": 12.558,
+        "dur": 0.433
+      },
+      {
+        "start": 13.208,
+        "end": 13.353,
+        "dur": 0.145
+      },
+      {
+        "start": 15.016,
+        "end": 15.32,
+        "dur": 0.304
+      },
+      {
+        "start": 15.332,
+        "end": 15.464,
+        "dur": 0.132
+      },
+      {
+        "start": 17.425,
+        "end": 17.827,
+        "dur": 0.402
+      },
+      {
+        "start": 20.393,
+        "end": 20.567,
+        "dur": 0.174
+      }
+    ]
+  }
+}

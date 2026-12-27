@@ -1,10 +1,45 @@
 # Thai TTS Voices Catalog & Tuning Guide
 
-Complete reference for **Gemini 3.8 Flash TTS** (Primary Studio Engine — used in **EP 02 V4**) and **free local `edge-tts`** ([generate_thai_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_thai_tts.py)), plus external Thai TTS alternatives.
+Complete reference for **PaxaLabs TTS (`paxa-tts-flash-v2` — Primary Studio Engine)**, **Gemini 3.8 Flash TTS** (Secondary Studio Engine — used in **EP 02 V4–EP 06**), and **free local `edge-tts`** ([generate_thai_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_thai_tts.py)), plus external Thai TTS alternatives.
 
 ---
 
-## 1. Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts` — Primary Studio Engine)
+## 1. PaxaLabs TTS (`paxa-tts-flash-v2` — Primary Studio Engine)
+
+Used in [prepare_episode_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/prepare_episode_tts.py) and [test_paxa_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/test_paxa_tts.py). Docs: https://paxalabs.com/th/docs. Native `24 kHz` WAV (`POST https://api.paxalabs.com/v1/tts`), handles Thai + English + Mandarin code-switching cleanly inside the same sentence, and reads `PAXA_API_KEY` (`pxa_...`) from environment or `.env` in either `Gundam Assemble` or `Affiliate Deals`.
+
+### A. Recommended Studio Voices (`paxa-tts-flash-v2`)
+| Voice ID | Gender | Character / Vibe | Best For |
+| :--- | :---: | :--- | :--- |
+| **`kluaytod`** *(Locked Default — Gundam)* | Male | Goofy, good-natured playful sidekick | Fun, lively Gunpla/tabletop reviews & hooks |
+| **`khaijiao`** | Male | High-energy esports / game commentator | Action combos, tier verdicts, hype highlights |
+| **`massaman`** | Male | Deep, cinematic leading man | Trailers, boss reveals (Zeong, Epyon, Wing Zero) |
+| **`mooping`** | Male | Energetic, street-style delivery | Casual peer-to-peer tips & hot takes |
+| **`khanomkrok`** | Male | Calm, warm elder / lead narrator | Documentary lore & deep rules breakdowns |
+| **`khanomchan`** *(Locked Default — Affiliate)* | Female | Sunny, lively chat voice for social clips | Product reviews, upbeat Reels |
+| **`nomyen`** | Female | Bright, natural bilingual lead | Alternative product review / lifestyle reads |
+| **`foithong`** | Female | Steady storyteller / narrator | Longer reads, expressive emotion tags |
+
+> List all 50+ live voices: `python scripts/test_paxa_tts.py --list-voices` (or `--gender m` / `--gender f`).
+
+### B. PaxaLabs Inline Tags (`[...]`) & Auto-Conversion
+`paxa-tts-flash-v2` uses square-bracket tags instead of Gemini's `<...>` tags (`prepare_episode_tts.py` converts Gemini tags automatically and retries without brackets if `400 tag_invalid` occurs):
+- **Direction/Style:** `[excited, punchy gamer tone]`, `[โฆษณาสินค้า น้ำเสียงกระฉับกระเฉง]`
+- **Pauses:** `[short pause]`, `[pause]`, `[long pause]`, or `[pause 300ms]` (max `500ms`)
+- **Sounds:** `[laughs]`, `[sighs]`, `[um]`, `[hmm]`, `[เอ่อ]`
+- **XML spans:** `<emph>word</emph>`, `<whisper>text</whisper>`
+
+### C. Quick Commands
+```powershell
+python "scripts/test_paxa_tts.py" --check
+python "scripts/test_paxa_tts.py" --list-voices --gender m
+python "scripts/test_paxa_tts.py" --voices kluaytod khaijiao massaman mooping
+python "scripts/prepare_episode_tts.py" --storyline "canva/Gundam Assemble/EP07/ep07-storyline.json"
+```
+
+---
+
+## 2. Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts` — Secondary Studio Engine)
 
 Used in [prepare_ep02_v4_fenrir_audio.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/prepare_ep02_v4_fenrir_audio.py) and [test_gemini_tts.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/test_gemini_tts.py). Outputs native `24 kHz` WAV (`audio/wav`) and handles mixed Thai + English Gundam names naturally.
 

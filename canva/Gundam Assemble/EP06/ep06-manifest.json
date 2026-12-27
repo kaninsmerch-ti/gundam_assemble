@@ -1,0 +1,473 @@
+{
+  "episode": "EP 06",
+  "title": "ST01-U05 Gundam Epyon (EW) — แปะดีบัฟเอง ซ้ำเอง +2 เต๋า!",
+  "voice": "paxa-tts-flash-v2:kluaytod (1.05x, vo_segments)",
+  "fps": 30,
+  "xfade_duration": 0.2,
+  "gap_between": 0.25,
+  "tail_pad": 0.3,
+  "bgm_volume": 0.14,
+  "bgm_file": "assets/audio/ep02_scenes/invideo_ready/ep02_lofi_bgm.wav",
+  "audio_dir": "assets/audio/ep06_paxa_scenes/trimmed",
+  "fonts_dir": "assets/fonts",
+  "output_mp4": "canva/Gundam Assemble/EP06/EP06-Gundam-Assemble-FINAL.mp4",
+  "output_srt": "canva/Gundam Assemble/EP06/EP06-Gundam-Assemble-FINAL.srt",
+  "ass_defaults": {
+    "display_mode": "soft_typewriter",
+    "style": "SubLine",
+    "anim": "pop",
+    "highlight_color": "&H0041B8F5&",
+    "chunk_fade_ms": 120,
+    "pos": [
+      480,
+      1215
+    ]
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "image": "assets/ep06-visuals/keyframes/ep06-s01-keyframe.jpg",
+      "motion": "zoom_in_slow",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s01_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s01.png",
+      "overlay_mode": "frame0_instant",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.02,
+          "anim": "frame0",
+          "chunks": [
+            "เจอตัวนี้ที",
+            "มีหัวร้อน!"
+          ],
+          "ass_text": "เจอตัวนี้ทีมีหัวร้อน!",
+          "text": "เจอตัวนี้ทีมีหัวร้อน!"
+        },
+        {
+          "start": 2.02,
+          "end": 3.99,
+          "anim": "pop",
+          "chunks": [
+            "Gundam Epyon",
+            "\\Nใน ",
+            "Gundam Assemble"
+          ],
+          "ass_text": "Gundam Epyon\\Nใน Gundam Assemble",
+          "text": "Gundam Epyon ใน Gundam Assemble"
+        },
+        {
+          "start": 3.99,
+          "end": 5.62,
+          "anim": "pop",
+          "chunks": [
+            "ทั้งดึง · ",
+            "ล็อกขา · ",
+            "ปลดอาวุธ!"
+          ],
+          "ass_text": "ทั้งดึง · ล็อกขา · ปลดอาวุธ!",
+          "text": "ทั้งดึง ล็อกขา ปลดอาวุธ"
+        },
+        {
+          "start": 5.62,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "แปะดีบัฟเอง",
+            "\\Nซ้ำเอง ",
+            "+2 เต๋าในตัวเดียว!"
+          ],
+          "ass_text": "แปะดีบัฟเอง\\Nซ้ำเอง +2 เต๋าในตัวเดียว!",
+          "text": "แปะดีบัฟเอง ซ้ำเองบวก 2 เต๋าในตัวเดียว!"
+        }
+      ],
+      "caption": "เจอตัวนี้ทีมีหัวร้อน! Gundam Epyon ใน Gundam Assemble ทั้งดึง ล็อกขา ปลดอาวุธ — แปะดีบัฟเอง ซ้ำเองบวก 2 เต๋าในตัวเดียว!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s02",
+      "video": "assets/ep06-visuals/clips/ep06-s02-7dice.mp4",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s02_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s02.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.99,
+          "anim": "slide_up",
+          "chunks": [
+            "เลือด 15 · ",
+            "9 VP",
+            "\\Nเริ่ม ",
+            "Timeline 3"
+          ],
+          "ass_text": "เลือด 15 · 9 VP\\Nเริ่ม Timeline 3",
+          "text": "สแตตเลือด 15 ราคา 9 VP เริ่ม Timeline 3"
+        },
+        {
+          "start": 3.99,
+          "end": 9.52,
+          "anim": "pop",
+          "chunks": [
+            "Heat Rod (Rng 2)",
+            "\\Nดึง 1 ก่อนทอย 3 เต๋า · ",
+            "คริปลดอาวุธ!"
+          ],
+          "ass_text": "Heat Rod (Rng 2)\\Nดึง 1 ก่อนทอย 3 เต๋า · คริปลดอาวุธ!",
+          "text": "อาวุธแรก Heat Rod ระยะ 2 ดึง 1 ช่องก่อนทอย 3 เต๋า คริปลดอาวุธ!"
+        },
+        {
+          "start": 9.52,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "Beam Sword ประชิด ",
+            "7 เต๋า",
+            "\\Nคริบวก ",
+            "1 ดาเมจ!"
+          ],
+          "ass_text": "Beam Sword ประชิด 7 เต๋า\\Nคริบวก 1 ดาเมจ!",
+          "text": "ส่วน Beam Sword ประชิด 7 เต๋า คริบวก 1 ดาเมจ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "สแตตเลือด 15 ราคา 9 VP เริ่ม Timeline 3 อาวุธแรก Heat Rod ระยะ 2 ดึง 1 ช่องก่อนทอย 3 เต๋า คริปลดอาวุธ ส่วน Beam Sword ประชิด 7 เต๋า คริบวก 1 ดาเมจ!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s03",
+      "video": "assets/ep06-visuals/clips/ep06-s03.mp4",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s03_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s03.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 1.31,
+          "anim": "slide_up",
+          "chunks": [
+            "3 Ability ",
+            "ตามการ์ด!"
+          ],
+          "ass_text": "3 Ability ตามการ์ด!",
+          "text": "3 Ability ตามการ์ด"
+        },
+        {
+          "start": 1.31,
+          "end": 4.59,
+          "anim": "pop",
+          "chunks": [
+            "1. No Escape ",
+            "(1 Energy)",
+            "\\Nแปะ Slow ระยะ 2"
+          ],
+          "ass_text": "1. No Escape (1 Energy)\\Nแปะ Slow ระยะ 2",
+          "text": "หนึ่ง No Escape จ่าย 1 Energy แปะ Slow ระยะ 2"
+        },
+        {
+          "start": 4.59,
+          "end": 8.22,
+          "anim": "pop",
+          "chunks": [
+            "2. Exploit Weakness",
+            "\\Nศัตรูติดสถานะ = ",
+            "+2 เต๋าฟรี!"
+          ],
+          "ass_text": "2. Exploit Weakness\\Nศัตรูติดสถานะ = +2 เต๋าฟรี!",
+          "text": "สอง Exploit Weakness ศัตรูติดสถานะตีบวก 2 เต๋าฟรี"
+        },
+        {
+          "start": 8.22,
+          "end": 10.37,
+          "anim": "pop",
+          "chunks": [
+            "3. Hover",
+            "\\Nบินข้ามพื้นที่!"
+          ],
+          "ass_text": "3. Hover\\Nบินข้ามพื้นที่!",
+          "text": "สาม Hover บินข้ามพื้นที่!"
+        },
+        {
+          "start": 10.37,
+          "end": 12.53,
+          "anim": "pop",
+          "chunks": [
+            "ชง Slow ",
+            "สับ 9 เต๋าได้เลย!"
+          ],
+          "ass_text": "ชง Slow สับ 9 เต๋าได้เลย!",
+          "text": "ชง Slow สับ 9 เต๋าได้เลย!"
+        },
+        {
+          "start": 12.53,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "ระวัง: เริ่ม Timeline 3",
+            "\\Nช้ากว่าตัวอื่นหน่อย!"
+          ],
+          "ass_text": "ระวัง: เริ่ม Timeline 3\\Nช้ากว่าตัวอื่นหน่อย!",
+          "text": "ระวังแค่เริ่ม Timeline 3 ช้ากว่าตัวอื่นหน่อยครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "3 Ability ตามการ์ด: หนึ่ง No Escape จ่าย 1 Energy แปะ Slow ระยะ 2 สอง Exploit Weakness ศัตรูติดสถานะตีบวก 2 เต๋าฟรี สาม Hover บินข้ามพื้นที่ ชง Slow สับ 9 เต๋าได้เลย ระวังแค่เริ่ม Timeline 3 ช้ากว่าตัวอื่นหน่อยครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s04",
+      "image": "assets/ep06-visuals/keyframes/ep06-s04-keyframe.jpg",
+      "motion": "zoom_in_calm",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s04_trim.wav",
+      "overlay_mode": "beat_cards",
+      "blur_backdrop": true,
+      "overlays": [
+        {
+          "path": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s04-a.png",
+          "start": 0.0,
+          "end": 10.44
+        },
+        {
+          "path": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s04-b.png",
+          "start": 10.44,
+          "end": 12.41
+        },
+        {
+          "path": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s04-c.png",
+          "start": 12.41,
+          "end": null
+        }
+      ],
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 2.32,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "blur_snap",
+          "chunks": [
+            "การ์ดคู่ใจ ST01 ",
+            "3 ใบ!"
+          ],
+          "ass_text": "การ์ดคู่ใจ ST01 3 ใบ!",
+          "text": "การ์ดคู่ใจ ST01 3 ใบ"
+        },
+        {
+          "start": 2.32,
+          "end": 7.72,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "War Edge ",
+            "ฟันกวาด 5 ช่อง",
+            "\\N8 เต๋า (TL 3)"
+          ],
+          "ass_text": "War Edge ฟันกวาด 5 ช่อง\\N8 เต๋า (TL 3)",
+          "text": "War Edge การ์ดไม้ตายฟันกวาด 5 ช่อง 8 เต๋าจ่ายแค่ Timeline 3"
+        },
+        {
+          "start": 7.72,
+          "end": 10.44,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "ศัตรูติดสถานะ",
+            "\\N{\\c&H0041B8F5&}เด้งเป็น 10 เต๋า!{\\c&H00FFFFFF&}"
+          ],
+          "ass_text": "ศัตรูติดสถานะ\\N{\\c&H0041B8F5&}เด้งเป็น 10 เต๋า!{\\c&H00FFFFFF&}",
+          "text": "ศัตรูติดสถานะเด้งเป็น 10 เต๋า!"
+        },
+        {
+          "start": 10.44,
+          "end": 12.41,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Armor Shatter",
+            "\\Nแปะ ",
+            "Fracture ฟรี!"
+          ],
+          "ass_text": "Armor Shatter\\Nแปะ Fracture ฟรี!",
+          "text": "เสริม Armor Shatter แปะ Fracture ฟรี"
+        },
+        {
+          "start": 12.41,
+          "end": null,
+          "display_mode": "soft_typewriter",
+          "style": "SubLine",
+          "anim": "pop",
+          "chunks": [
+            "Limiter Release",
+            "\\Nดันไปถึง ",
+            "13 เต๋า!"
+          ],
+          "ass_text": "Limiter Release\\Nดันไปถึง 13 เต๋า!",
+          "text": "และ Limiter Release ดันไปถึง 13 เต๋า!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 10.44,
+          "volume": 0.16
+        },
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_whoosh.wav",
+          "offset": 12.41,
+          "volume": 0.16
+        }
+      ],
+      "caption": "การ์ดคู่ใจ ST01 3 ใบ: War Edge การ์ดไม้ตายฟันกวาด 5 ช่อง 8 เต๋าจ่ายแค่ Timeline 3 ศัตรูติดสถานะเด้งเป็น 10 เต๋า เสริม Armor Shatter แปะ Fracture ฟรี และ Limiter Release ดันไปถึง 13 เต๋า!",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s05",
+      "video": "assets/ep06-visuals/clips/ep06-s05.mp4",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s05_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s05.png",
+      "overlay_mode": "slide_up",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.21,
+          "anim": "slide_up",
+          "chunks": [
+            "ทีม 23 VP ",
+            "ใน ST01 ล้วน!"
+          ],
+          "ass_text": "ทีม 23 VP ใน ST01 ล้วน!",
+          "text": "ทีม 23 VP ใน ST01 ล้วน"
+        },
+        {
+          "start": 3.21,
+          "end": 6.56,
+          "anim": "pop",
+          "chunks": [
+            "Vidar ยึดจุด TL 1",
+            "\\NChar แปะ ",
+            "Fracture"
+          ],
+          "ass_text": "Vidar ยึดจุด TL 1\\NChar แปะ Fracture",
+          "text": "Vidar ยึดจุด Timeline 1 Char แปะ Fracture"
+        },
+        {
+          "start": 6.56,
+          "end": 11.45,
+          "anim": "pop",
+          "chunks": [
+            "Epyon บินข้ามหินมาสับ",
+            "\\N+2 เต๋า & ",
+            "โบนัส +3 Dmg!"
+          ],
+          "ass_text": "Epyon บินข้ามหินมาสับ\\N+2 เต๋า & โบนัส +3 Dmg!",
+          "text": "ให้ Epyon บินข้ามหินมาสับทั้งบวก 2 เต๋าและโบนัส 3 ดาเมจ!"
+        },
+        {
+          "start": 11.45,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "มี PA01 คู่ Guncannon",
+            "\\Nกวาด Fracture 4 ช่องยิ่งโหด!"
+          ],
+          "ass_text": "มี PA01 คู่ Guncannon\\Nกวาด Fracture 4 ช่องยิ่งโหด!",
+          "text": "มี PA01 คู่ Guncannon กวาด Fracture 4 ช่องยิ่งโหดครับ"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_pop.wav",
+          "offset": 0.0,
+          "volume": 0.16
+        }
+      ],
+      "caption": "ทีม 23 VP ใน ST01 ล้วน: Vidar ยึดจุด Timeline 1 Char แปะ Fracture ให้ Epyon บินข้ามหินมาสับทั้งบวก 2 เต๋าและโบนัส 3 ดาเมจ มี PA01 คู่ Guncannon กวาด Fracture 4 ช่องยิ่งโหดครับ",
+      "transition_after": "smoothleft"
+    },
+    {
+      "id": "s06",
+      "video": "assets/ep06-visuals/clips/ep06-s06.mp4",
+      "audio_file": "assets/audio/ep06_paxa_scenes/trimmed/ep06_s06_trim.wav",
+      "overlay": "canva/Gundam Assemble/EP06/overlays_top/ep06-top-s06.png",
+      "overlay_mode": "pop",
+      "ass_subs": [
+        {
+          "start": 0.0,
+          "end": 3.53,
+          "style": "SubClimax",
+          "display_mode": "rapid_pop",
+          "anim": "climax",
+          "chunks": [
+            "สรุป: ",
+            "{\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}",
+            "\\NEpyon (EW)"
+          ],
+          "ass_text": "สรุป: {\\c&H0041B8F5&}A-TIER!{\\c&H00FFFFFF&}\\NEpyon (EW)",
+          "text": "สรุป Epyon EW ระดับ A-Tier"
+        },
+        {
+          "start": 3.53,
+          "end": 6.6,
+          "anim": "pop",
+          "chunks": [
+            "ตัวซ้ำสถานะโหดสุด",
+            "\\Nในกล่อง ST01!"
+          ],
+          "ass_text": "ตัวซ้ำสถานะโหดสุด\\Nในกล่อง ST01!",
+          "text": "ตัวซ้ำสถานะโหดสุดใน ST01!"
+        },
+        {
+          "start": 6.6,
+          "end": 10.7,
+          "anim": "pop",
+          "chunks": [
+            "เซฟไว้จัดทีมตาหน้า!",
+            "\\Nเมนต์บอก EP 07 ได้เลย:"
+          ],
+          "ass_text": "เซฟไว้จัดทีมตาหน้า!\\Nเมนต์บอก EP 07 ได้เลย:",
+          "text": "เซฟไว้จัดทีมตาหน้า แล้วเมนต์บอกหน่อยว่า EP 07"
+        },
+        {
+          "start": 10.7,
+          "end": null,
+          "anim": "pop",
+          "chunks": [
+            "อยากดู ",
+            "Wing Zero",
+            "\\Nหรือ ",
+            "RX-78-2?"
+          ],
+          "ass_text": "อยากดู Wing Zero\\Nหรือ RX-78-2?",
+          "text": "อยากดู Wing Zero หรือ RX-78-2 ครับ!"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "assets/audio/ep02_v2_scenes/invideo_ready/sfx_impact.wav",
+          "offset": 0.0,
+          "volume": 0.18
+        }
+      ],
+      "caption": "สรุป Epyon EW ระดับ A-Tier ตัวซ้ำสถานะโหดสุดใน ST01 เซฟไว้จัดทีมตาหน้า แล้วเมนต์บอกหน่อยว่า EP 07 อยากดู Wing Zero หรือ RX-78-2 ครับ!"
+    }
+  ]
+}

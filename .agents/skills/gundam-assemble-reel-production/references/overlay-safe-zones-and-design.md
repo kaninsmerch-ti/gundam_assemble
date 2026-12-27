@@ -267,3 +267,44 @@ When featuring `16:9` (or `4:3`) clips—such as a Gundam anime skill callback, 
   - **Top Panel (`Y: 0–472 px`) & Bottom Panel (`Y: 1080–1920 px`):** Dark-teal metallic mecha tech-grid (`#071A21`–`#0C2B36`) with subtle vertical panel ribs and `#2DD4BF` / `#38BDF8` corner L-brackets.
   - **Center Band 2 Window (`Y: 472–1080 px`, `1080×608 px`):** `100%` transparent cutout (`alpha = 0`), matching exact `16:9` (`1080×607.5`) framing inside Band 2.
   - **Layer Order in `render_reel.py`:** `16:9` media scaled/padded into `Y: 472–1080` → `mecha-tech-bezel-9x16.png` bezel frame → Band 1 PNG title (`Y: 292–460`) → Band 3 `libass` Thai captions (`pos(480, 1215)`).
+
+---
+
+## 3F. Statistical Showdown Motion-HUD Standard (Adapted from `@mathhammershowdowntv` `HZCWxaT2C1w`)
+
+Standard visual system for **`@tk.tabletop` Statistical Analysis / One-Shot Simulation Shorts** (`9:16`, `1080×1920`, `30 fps`, `$0` local HarfBuzz/Chromium + FFmpeg). Modeled directly on the proven layout, typography, pacing, and visual feedback loop of `https://youtube.com/shorts/HZCWxaT2C1w` (`Mathhammer Showdown`), strictly adapted for **Thai readability (`>= 26 px` floor)** and **cross-platform safe zones**:
+
+### 1. Palette Tokens (Obsidian & Warm Gold Theatre Arena)
+| Token | Hex | Role |
+| :--- | :--- | :--- |
+| **Arena Obsidian** | `#08080A` | Primary backdrop with subtle vertical gold beams & drifting dust motes |
+| **Showdown Gold** | `#ECCB69` | Line-2 headlines, solid Scenario pills, outlined Dice pills, `CRIT` tiles, `-4°` Climax Stamp |
+| **Crisp White** | `#FFFFFF` | Line-1 headlines, unit titles, modal headers |
+| **Soft Silver** | `#CBD5E1` | Sub-spec lines & reality-check bullets |
+| **HP Remaining** | `#6DC17E` | Active green segments on target's persistent HP bar |
+| **HP Lost** | `#4A1414` | Depleted dark-crimson segments (`#EF4444` text readout at `0/XX HP`) |
+| **Hit / Crit / Fracture Tiles** | `#38BDF8` / `#ECCB69` / `#F97316` | D10 outcome tiles (`-1 HIT`, `-3 CRIT`, `+3 FRAC`; `#171920` muted `MISS`) |
+
+### 2. Thai Typography Scale (`@font-face` Chromium/HarfBuzz ONLY — ZERO Pillow `draw.text()`)
+- **`Kanit ExtraBold` (`Kanit-ExtraBold.ttf`):** Massive `VS` (`190 px`), Modal `%` (`86 px`), `-4°` Climax Stamp (`56–64 px`), 2-line Question Headline (`48 px`), Scenario/Dice Pills (`27 px`), HP Readout (`35 px`).
+- **`Kanit Bold` (`Kanit-Bold.ttf`):** Compact brand tag (`22 px`), bar/tile sublabels.
+- **`Prompt SemiBold` (`Prompt-SemiBold.ttf`):** Sub-spec lines & reality-check bullets (**hard floor `26 px`**).
+
+### 3. Persistent `1080×1920` Coordinate Map (Zero Layout Jumping Across Scenarios)
+| Zone | Coordinates (`1080×1920`) | Purpose |
+| :--- | :--- | :--- |
+| **Compact Brand Bar** *(optional cue)* | `Y: 210–262 px` · `X: 60–885 px` | `GUNDAM MATH LAB` + slanted gold-bordered `EP XX` tag |
+| **Persistent 2-Line Question Headline** | `Y: 290–422 px` · `X: 60–885 px` | Left-aligned borderless `White` + `Gold` question locked in place across `S02–S05` |
+| **Scenario Pill Row + Spec Line** | `Y: 444–545 px` · `X: 60–885 px` | Left solid gold `SCENARIO` pill + Right outlined gold dice/cost pill + 1-line spec |
+| **Persistent Segmented HP Bar** | `Y: 564–684 px` · `X: 60–885 px` | Target name + `VP` left, `XX/12 HP` right, `12` distinct rectangular segments |
+| **Active Simulation / Chart Stage** | `Y: 706–1245 px` · `X: 60–885 px` | D10 outcome tiles, bar comparisons, modal verdict cards, `-4°` tilted climax stamp |
+| **Bottom Miniature Cutout Stage** | `Y: 1320–1880 px` · `X: 0–1080 px` | Pure visual cutouts (`RX-78-2` left, generic ally silhouettes center, target right turning **dark greyscale** at `0 HP`!). **ZERO key text/numbers here.** |
+
+### 4. Signature 5-Beat Visual Formula & Multi-Beat FFmpeg Rule
+1. **`S01` Diagonal `VS` Intro (`0 ms` Frame-0 Hook):** Gold-obsidian top vs crimson-obsidian bottom separated by a diagonal `#ECCB69` line, massive center `VS`, transparent studio miniature cutouts, and face-up Tactics Card visual.
+2. **`S02` Range / Combo Diagram:** Persistent arena header + expanding gold hex-ring highlighting generic allies (`เพื่อน 1`, `เพื่อน 2`) + bottom ally cutouts popping in as dice rise (`7 → 9 → 11`).
+3. **`S03` Escalating Base Simulation:** Identical header & HP bar coordinates across `0 / 1 / 2` allies with illustrative D10 outcome tiles, live HP bar depletion, and gold-bordered Modal Verdict Card (`11.0%`).
+4. **`S04` Boosters → Kill Cascade → `-4°` Climax Stamp:** FFmpeg `render_bar_strip_ffmpeg` bar wipes (`24.5% → 41.1% → 42.7%`) → `11d + Fracture (+3)` tile cascade dropping HP to `0/12` + defeated greyscale target cutout → semi-opaque dark scrim + full-width **`-4°` tilted gold stamp (`75.2% โอกาสยิงดับ!`)**.
+5. **`S05` Verdict Hold & Reality Check:** Side-by-side KPI cards + concise gameplay constraint bullets + `-4°` tilted verdict stamp (`ทำได้จริง · แต่เกิดยาก!`) + CTA.
+- **Clean Multi-Beat Compositing Rule:** Render each scenario beat as a short, clean standalone sub-MP4 and stitch with FFmpeg `concat` so old scenario pills, HP counts, and dice tiles **never ghost or bleed** under the next beat.
+- **Cutout Rule (Preserve White Armor):** Extract official studio miniature cutouts with `scripts/extract_miniature_cutouts.py` using **4-connected border BFS flood-fill** (`remove_interior_holes=False` on white-armored units like `RX-78-2`, `True` only on non-white units like `Char's Zaku II`, `Epyon`, `Vidar`) + 1-pixel edge de-fringing.
