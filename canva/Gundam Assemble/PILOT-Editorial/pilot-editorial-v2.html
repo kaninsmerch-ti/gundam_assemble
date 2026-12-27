@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: 'KanitEB';
+    src: url('file:///C:/Time/Project/Gundam%20Assemble/assets/fonts/Kanit-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'KanitB';
+    src: url('file:///C:/Time/Project/Gundam%20Assemble/assets/fonts/Kanit-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'PromptSB';
+    src: url('file:///C:/Time/Project/Gundam%20Assemble/assets/fonts/Prompt-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  :root {
+    --red: #C8231B;
+    --ink: #111111;
+    --paper-hi: #EFEFEF;
+    --paper-mid: #D6D6D6;
+    --paper-lo: #BCBCBC;
+    --black: #000000;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #000;
+    font-family: 'PromptSB', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+
+  #stage {
+    position: relative; width: 1080px; height: 1920px; overflow: hidden;
+    background: #000;
+  }
+
+  .scene {
+    position: absolute; inset: 0; width: 1080px; height: 1920px;
+    overflow: hidden;
+    transform-origin: 50% 50%;
+    will-change: transform, clip-path, filter;
+    backface-visibility: hidden;
+  }
+
+  .cam {
+    position: absolute; inset: 0; width: 1080px; height: 1920px;
+    transform-origin: 50% 52%;
+    will-change: transform;
+  }
+
+  /* Polarity Surfaces */
+  .paper-bg {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 48% 42%, var(--paper-hi) 0%, var(--paper-mid) 56%, var(--paper-lo) 100%);
+  }
+  .paper-vig {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 86%, rgba(0,0,0,0.22) 100%),
+      linear-gradient(180deg, rgba(0,0,0,0.14) 0%, rgba(0,0,0,0) 12%, rgba(0,0,0,0) 88%, rgba(0,0,0,0.20) 100%);
+  }
+  .void-bg { position: absolute; inset: 0; background: #000000; }
+
+  /* Typography */
+  .micro {
+    font-family: 'PromptSB', sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.35;
+  }
+  .tier-top {
+    font-family: 'PromptSB', sans-serif;
+    font-size: 46px;
+    line-height: 1.24;
+    letter-spacing: -0.015em;
+  }
+  .tier-bot {
+    font-family: 'KanitEB', sans-serif;
+    font-size: 88px;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+  }
+
+  /* Kinetic baseline mask reveal */
+  .mask-line {
+    overflow: hidden;
+    display: block;
+    padding-top: 8px;
+    padding-bottom: 10px;
+    margin-top: -8px;
+    margin-bottom: -10px;
+  }
+  .mask-inner {
+    display: block;
+    will-change: transform;
+  }
+
+  /* Cutouts */
+  .unit {
+    position: absolute;
+    pointer-events: none;
+    will-change: transform, opacity;
+    transform-origin: 50% 62%;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  /* Giant 2.5D Parallax strips */
+  .para-strip {
+    position: absolute; left: 0; white-space: nowrap;
+    font-family: 'KanitEB', sans-serif;
+    letter-spacing: -0.03em;
+    will-change: transform;
+    pointer-events: none;
+    line-height: 1;
+  }
+
+  /* Flash overlay for polarity slam */
+  #flash {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    z-index: 90;
+    background: #FFFFFF;
+  }
+</style>
+</head>
+<body>
+<!-- Hidden SVG directional motion-blur filters (updated dynamically per frame in seek()) -->
+<svg width="0" height="0" style="position:absolute;">
+  <defs>
+    <filter id="blur-x" x="-30%" y="-10%" width="160%" height="120%">
+      <feGaussianBlur id="blur-x-node" in="SourceGraphic" stdDeviation="0 0" />
+    </filter>
+    <filter id="blur-y" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur id="blur-y-node" in="SourceGraphic" stdDeviation="0 0" />
+    </filter>
+  </defs>
+</svg>
+
+<div id="stage">
+
+  <!-- ===================== B01: LIGHT HOOK (Frame-0 Instant!) ===================== -->
+  <section id="s1" class="scene" style="z-index:10;">
+    <div class="paper-bg"></div><div class="paper-vig"></div>
+    <div id="s1-cam" class="cam">
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <rect id="s1-frame" x="68" y="215" width="820" height="1565" fill="none" stroke="rgba(0,0,0,0.24)" stroke-width="1.2" stroke-dasharray="4770" stroke-dashoffset="0"/>
+        <circle id="s1-red-dot" cx="965" cy="1710" r="46" fill="var(--red)"/>
+        <g id="s1-circle-g" transform="translate(480 1185)">
+          <circle cx="0" cy="0" r="248" fill="var(--red)"/>
+        </g>
+      </svg>
+
+      <!-- Rotating dotted orbital ring -->
+      <div id="s1-orbit" style="position:absolute;left:160px;top:865px;width:640px;height:640px;transform-origin:50% 50%;will-change:transform;">
+        <svg width="640" height="640" viewBox="0 0 640 640">
+          <circle cx="320" cy="320" r="298" fill="none" stroke="#C8231B" stroke-width="5" stroke-dasharray="4 18" stroke-linecap="round"/>
+          <circle cx="320" cy="320" r="268" fill="none" stroke="rgba(17,17,17,0.34)" stroke-width="1.5"/>
+          <circle cx="320" cy="22" r="8" fill="#C8231B"/>
+          <circle cx="618" cy="320" r="6" fill="#111111"/>
+        </svg>
+      </div>
+
+      <div class="micro" style="position:absolute;left:88px;top:234px;color:#111;">
+        EX01 // RX-0 · GUNDAM ASSEMBLE<br/>
+        <span style="opacity:0.65;">SCALE 1/360 · 48×42MM HEX</span>
+      </div>
+      <div id="s1-ep" style="position:absolute;left:804px;top:232px;width:62px;height:62px;border:1.5px solid rgba(0,0,0,0.44);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'KanitEB';font-size:20px;color:#111;">01</div>
+
+      <img id="s1-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-bw.png" style="width:795px;left:84px;top:886px;" />
+
+      <div style="position:absolute;left:180px;top:1716px;opacity:0.84;"><svg width="286" height="42" viewBox="0 0 233 42" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="6" height="42" fill="#141414"/><rect x="13" y="0" width="9" height="42" fill="#141414"/><rect x="29" y="0" width="3" height="42" fill="#141414"/><rect x="42" y="0" width="12" height="42" fill="#141414"/><rect x="61" y="0" width="6" height="42" fill="#141414"/><rect x="77" y="0" width="3" height="42" fill="#141414"/><rect x="93" y="0" width="3" height="42" fill="#141414"/><rect x="103" y="0" width="6" height="42" fill="#141414"/><rect x="122" y="0" width="6" height="42" fill="#141414"/><rect x="135" y="0" width="3" height="42" fill="#141414"/><rect x="154" y="0" width="3" height="42" fill="#141414"/><rect x="167" y="0" width="3" height="42" fill="#141414"/><rect x="183" y="0" width="3" height="42" fill="#141414"/><rect x="196" y="0" width="6" height="42" fill="#141414"/><rect x="209" y="0" width="9" height="42" fill="#141414"/><rect x="225" y="0" width="6" height="42" fill="#141414"/></svg></div>
+      <div class="micro" style="position:absolute;left:492px;top:1728px;color:#141414;font-size:13px;opacity:0.75;">UNIT DOSSIER · DESTROY</div>
+
+      <!-- Safe-zone kinetic text -->
+      <div style="position:absolute;left:86px;top:350px;width:780px;">
+        <span class="mask-line"><span id="s1-t1" class="mask-inner tier-top" style="color:var(--ink);">Unicorn Gundam ไม่ได้โหดเพราะ</span></span>
+        <span class="mask-line" style="margin-top:-2px;">
+          <span id="s1-t2" class="mask-inner" style="display:flex;align-items:baseline;gap:14px;">
+            <span class="tier-bot" style="color:var(--ink);font-size:108px;">ยิงแรง</span>
+            <span id="s1-dot" style="width:24px;height:24px;border-radius:50%;background:var(--red);display:inline-block;transform:translateY(-6px);"></span>
+          </span>
+        </span>
+        <div id="s1-rule" style="width:260px;height:7px;background:var(--red);margin-top:8px;transform-origin:0% 50%;will-change:transform;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== B02: LIGHT CLOSE-UP BUST + RED SQUARE ===================== -->
+  <section id="s2" class="scene" style="z-index:20;">
+    <div class="paper-bg"></div><div class="paper-vig"></div>
+    <div id="s2-cam" class="cam">
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <circle id="s2-arc1" cx="480" cy="220" r="460" fill="none" stroke="rgba(0,0,0,0.40)" stroke-width="1.2" stroke-dasharray="2891" stroke-dashoffset="0"/>
+        <circle id="s2-arc2" cx="480" cy="1760" r="520" fill="none" stroke="rgba(0,0,0,0.40)" stroke-width="1.2" stroke-dasharray="3268" stroke-dashoffset="0"/>
+        <rect id="s2-sq-out" x="210" y="708" width="540" height="540" fill="none" stroke="#C8231B" stroke-width="2.5"/>
+        <rect id="s2-sq-in" x="252" y="750" width="456" height="456" fill="#C8231B"/>
+        <line x1="78" y1="1540" x2="882" y2="1540" stroke="rgba(0,0,0,0.42)" stroke-width="1.2"/>
+      </svg>
+
+      <div id="s2-ntd" class="para-strip" style="top:1554px;font-size:245px;color:rgba(12,12,12,0.16);">NT-D &nbsp;&nbsp; NT-D &nbsp;&nbsp; NT-D &nbsp;&nbsp; NT-D</div>
+
+      <div class="micro" style="position:absolute;left:86px;top:244px;color:#111;">ARCH / UC 0096 · LONDO BELL</div>
+      <div id="s2-star" style="position:absolute;left:744px;top:292px;width:104px;height:104px;transform-origin:50% 50%;will-change:transform;"><svg width="104" height="104" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <g transform="translate(60,60)" stroke="#111111" stroke-width="19" stroke-linecap="butt">
+        <line x1="0" y1="-48" x2="0" y2="48"/>
+        <line x1="-41.5" y1="-24" x2="41.5" y2="24"/>
+        <line x1="41.5" y1="-24" x2="-41.5" y2="24"/>
+      </g>
+    </svg></div>
+
+      <!-- Dramatic Close-Up Bust Crop (different scale/framing from B01!) -->
+      <img id="s2-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-bw.png" style="width:1180px;left:-140px;top:668px;" />
+
+      <!-- Safe-zone bottom spec bar above NT-D -->
+      <div class="micro" style="position:absolute;left:86px;top:1506px;color:#111;font-size:15px;opacity:0.86;">RX-0 · DESTROY MODE · 10 VP · 14 HP · TL 3</div>
+
+      <div style="position:absolute;left:84px;top:336px;width:780px;">
+        <span class="mask-line"><span id="s2-t1" class="mask-inner tier-top" style="color:var(--ink);">แต่มันคือตัว 10 VP ที่</span></span>
+        <span class="mask-line"><span id="s2-t2" class="mask-inner tier-bot" style="color:var(--red);font-size:94px;">ปิดสกิลสวน</span></span>
+        <div id="s2-pill" style="display:inline-block;margin-top:14px;padding:7px 18px;background:var(--ink);color:#FFFFFF;font-family:'KanitB';font-size:27px;letter-spacing:0.06em;will-change:clip-path;">
+          NEWTYPE DESTROYER · ONGOING
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== B03: DARK VOID + RESPONSE LOCKED ===================== -->
+  <section id="s3" class="scene" style="z-index:30;">
+    <div class="void-bg"></div>
+    <div id="s3-cam" class="cam">
+      <div id="s3-glow" style="position:absolute;inset:0;background:radial-gradient(circle at 52% 66%, rgba(255,255,255,0.13) 0%, rgba(0,0,0,0) 48%);"></div>
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <polyline points="770,295 878,295 878,470" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+        <line x1="78" y1="1756" x2="290" y2="1756" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+        <circle cx="848" cy="1756" r="6" fill="#C8231B"/>
+      </svg>
+
+      <div class="micro" style="position:absolute;left:420px;top:246px;color:#FFFFFF;opacity:0.86;border:1px solid rgba(255,255,255,0.35);padding:5px 14px;">DISCOVER // ABILITY 02</div>
+      <div id="s3-star" style="position:absolute;left:82px;top:248px;width:100px;height:100px;transform-origin:50% 50%;will-change:transform;"><svg width="100" height="100" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <g transform="translate(60,60)" stroke="#FFFFFF" stroke-width="19" stroke-linecap="butt">
+        <line x1="0" y1="-48" x2="0" y2="48"/>
+        <line x1="-41.5" y1="-24" x2="41.5" y2="24"/>
+        <line x1="41.5" y1="-24" x2="-41.5" y2="24"/>
+      </g>
+    </svg></div>
+
+      <div id="s3-para" class="para-strip" style="top:785px;font-size:230px;color:rgba(255,255,255,0.13);">RESPONSE &nbsp;&nbsp; RESPONSE &nbsp;&nbsp; RESPONSE</div>
+      <div id="s3-strike" style="position:absolute;left:40px;top:905px;width:1000px;height:10px;background:#C8231B;transform-origin:0% 50%;will-change:transform;opacity:0.9;"></div>
+
+      <img id="s3-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-rim.png" style="width:920px;left:110px;top:915px;" />
+
+      <div style="position:absolute;left:84px;top:388px;width:790px;">
+        <span class="mask-line"><span id="s3-t1" class="mask-inner tier-top" style="color:#E5E5E5;">สกิล Newtype Destroyer</span></span>
+        <span class="mask-line"><span id="s3-t2" class="mask-inner tier-bot" style="color:#FFFFFF;font-size:78px;line-height:1.18;">ศัตรูกด Response</span></span>
+        <span class="mask-line"><span id="s3-t3" class="mask-inner tier-bot" style="color:#FFFFFF;font-size:78px;line-height:1.18;">ไม่ได้เลย</span></span>
+        <div id="s3-badge" style="display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:11px 26px;background:var(--red);color:#FFFFFF;font-family:'KanitEB';font-size:32px;letter-spacing:0.05em;box-shadow:0 12px 30px rgba(200,35,27,0.48);will-change:clip-path,transform;">
+          <span>✕</span>
+          <span style="text-decoration:line-through;text-decoration-thickness:3px;">RESPONSE</span>
+          <span>LOCKED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== B04: DARK FULL-COLOR REVEAL ===================== -->
+  <section id="s4" class="scene" style="z-index:40;">
+    <div class="void-bg"></div>
+    <div id="s4-cam" class="cam">
+      <div id="s4-aura" style="position:absolute;inset:0;background:radial-gradient(circle at 46% 68%, rgba(200,35,27,0.42) 0%, rgba(200,35,27,0.10) 34%, rgba(0,0,0,0) 62%);transform-origin:46% 68%;will-change:transform,opacity;"></div>
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <polyline points="72,300 72,240 165,240" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+        <polyline points="884,300 884,240 792,240" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+        <circle id="s4-reticle" cx="480" cy="1260" r="355" fill="none" stroke="rgba(200,35,27,0.34)" stroke-width="1.8" stroke-dasharray="8 16" style="transform-origin:480px 1260px;"/>
+      </svg>
+
+      <div class="micro" style="position:absolute;left:92px;top:248px;color:#FFFFFF;opacity:0.9;">PSYCHO-FRAME // <span style="color:var(--red);">ACTIVE</span></div>
+      <div class="micro" style="position:absolute;left:678px;top:248px;color:#FFFFFF;opacity:0.78;">RNG 4 · HEX</div>
+
+      <div id="s4-para" class="para-strip" style="top:770px;font-size:218px;color:rgba(255,255,255,0.12);">BEAM MAGNUM &nbsp;&nbsp; BEAM MAGNUM &nbsp;&nbsp; BEAM MAGNUM</div>
+
+      <img id="s4-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-color.png" style="width:940px;left:50px;top:882px;" />
+
+      <div style="position:absolute;left:84px;top:336px;width:790px;">
+        <span class="mask-line"><span id="s4-t1" class="mask-inner tier-top" style="color:#E5E5E5;font-size:43px;">Beam Magnum · 4 ช่อง · 8 เต๋า</span></span>
+        <span class="mask-line"><span id="s4-t2" class="mask-inner tier-bot" style="color:#FFFFFF;font-size:80px;margin-top:2px;">คริแรง + บัฟเพื่อน</span></span>
+        <div id="s4-rule" style="width:570px;height:8px;background:var(--red);margin-top:14px;transform-origin:0% 50%;will-change:transform;"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+          <div id="s4-chip1" style="padding:9px 18px;border:1.5px solid rgba(255,255,255,0.48);background:rgba(15,15,18,0.88);font-family:'PromptSB';font-size:27px;color:#FFFFFF;will-change:transform,opacity;">
+            TL 4 · คริ <span style="color:#FF5A52;">+1 ดาเมจ/Upgrade</span>
+          </div>
+          <div id="s4-chip2" style="padding:9px 18px;border:1.5px solid rgba(200,35,27,0.85);background:rgba(200,35,27,0.26);font-family:'PromptSB';font-size:27px;color:#FFFFFF;will-change:transform,opacity;">
+            บัฟเพื่อน Rng 3
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== B05: LIGHT BRUTALIST MONOLITH ===================== -->
+  <section id="s5" class="scene" style="z-index:50;">
+    <div class="paper-bg"></div><div class="paper-vig"></div>
+    <div id="s5-cam" class="cam">
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <line x1="78" y1="215" x2="78" y2="1800" stroke="rgba(0,0,0,0.52)" stroke-width="1.5"/>
+        <line x1="882" y1="215" x2="882" y2="415" stroke="rgba(0,0,0,0.52)" stroke-width="1.5"/>
+        <line x1="480" y1="215" x2="882" y2="215" stroke="rgba(0,0,0,0.52)" stroke-width="1.5"/>
+        <circle cx="842" cy="242" r="5" fill="#111"/><circle cx="858" cy="242" r="5" fill="#111"/><circle cx="874" cy="242" r="5" fill="#111"/>
+      </svg>
+
+      <!-- Rising Monolith + Perched Miniature -->
+      <div id="s5-mono" style="position:absolute;inset:0;will-change:transform;">
+        <svg style="position:absolute;inset:0;" width="1080" height="1920">
+          <rect x="260" y="1308" width="440" height="650" fill="#0A0A0A"/>
+          <polygon points="260,1308 300,1272 660,1272 700,1308" fill="#C4C4C4" stroke="#111" stroke-width="1"/>
+        </svg>
+        <div class="micro" style="position:absolute;left:98px;top:1244px;color:#111;font-size:14px;">ARCH / EX01-U01</div>
+        <img id="s5-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-bw.png" style="width:595px;left:184px;top:756px;" />
+      </div>
+
+      <div style="position:absolute;left:110px;top:1816px;width:96px;height:14px;background:#111;border-radius:7px;"></div>
+
+      <div style="position:absolute;left:98px;top:330px;width:765px;">
+        <span class="mask-line"><span id="s5-t1" class="mask-inner tier-top" style="color:var(--ink);">แต่แลกด้วยราคา</span></span>
+        <span class="mask-line"><span id="s5-t2" class="mask-inner tier-bot" style="color:var(--ink);font-size:86px;margin-top:2px;">10 VP · Start TL 3</span></span>
+        <div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:26px;">
+          <div id="s5-p1" style="padding:10px 24px;background:var(--red);color:#FFFFFF;font-family:'PromptSB';font-size:29px;will-change:clip-path;">
+            แพงที่สุดในกล่อง EX01
+          </div>
+          <div id="s5-p2" style="padding:10px 24px;background:var(--ink);color:#FFFFFF;font-family:'PromptSB';font-size:29px;will-change:clip-path;">
+            เริ่มเดินช้ากว่าเพื่อน
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== B06: DARK LEFT-PROFILE CLIMAX + DUAL PARALLAX ===================== -->
+  <section id="s6" class="scene" style="z-index:60;">
+    <div class="void-bg"></div>
+    <div id="s6-cam" class="cam">
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 30% 66%, rgba(200,35,27,0.44) 0%, rgba(200,35,27,0.10) 35%, rgba(0,0,0,0) 64%);"></div>
+      <svg style="position:absolute;inset:0;" width="1080" height="1920">
+        <line x1="650" y1="305" x2="880" y2="305" stroke="rgba(255,255,255,0.75)" stroke-width="2"/>
+        <circle cx="848" cy="405" r="34" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+        <circle cx="848" cy="436" r="34" fill="rgba(255,255,255,0.88)"/>
+      </svg>
+      <div class="micro" style="position:absolute;left:735px;top:270px;color:#FFFFFF;font-size:15px;">NEXT →</div>
+
+      <!-- Dual opposing 2.5D parallax strips -->
+      <div id="s6-para1" class="para-strip" style="top:860px;font-size:224px;color:rgba(255,255,255,0.14);">RX-0 UNICORN &nbsp;&nbsp; RX-0 UNICORN &nbsp;&nbsp; RX-0 UNICORN</div>
+      <div id="s6-para2" class="para-strip" style="top:1148px;font-size:224px;color:rgba(200,35,27,0.30);">DESTROY MODE &nbsp;&nbsp; DESTROY MODE &nbsp;&nbsp; DESTROY MODE</div>
+
+      <!-- Dramatic Left-Anchored Close-Up Full-Color Hero (distinct from B04!) -->
+      <img id="s6-unit" class="unit" src="file:///C:/Time/Project/Gundam%20Assemble/assets/miniature-references/cutouts/EX01-U01-unicorn-color.png" style="width:1090px;left:-175px;top:820px;" />
+
+      <!-- Two-phase masked swap (ZERO ghosting!) -->
+      <div style="position:absolute;left:84px;top:372px;width:725px;height:290px;overflow:hidden;">
+        <div id="s6-phaseA" style="position:absolute;inset:0;will-change:transform;">
+          <div class="tier-top" style="color:#E5E5E5;">ตัวแบกกล่อง EX01</div>
+          <div class="tier-bot" style="color:#FFFFFF;font-size:98px;margin-top:4px;">บอสตัวจริง</div>
+          <div id="s6-rule" style="width:270px;height:8px;background:var(--red);margin-top:12px;transform-origin:0% 50%;will-change:transform;"></div>
+        </div>
+        <div id="s6-phaseB" style="position:absolute;inset:0;will-change:transform;">
+          <div class="tier-top" style="color:#E5E5E5;">ตอนหน้าอยากดูตัวไหน</div>
+          <div style="display:flex;align-items:baseline;gap:14px;margin-top:4px;">
+            <span class="tier-bot" style="color:#FFFFFF;font-size:92px;">เมนต์บอกเลย</span>
+            <span style="width:24px;height:24px;border-radius:50%;background:var(--red);display:inline-block;transform:translateY(-6px);"></span>
+          </div>
+          <div style="display:inline-block;margin-top:16px;padding:8px 20px;background:var(--red);color:#FFFFFF;font-family:'KanitB';font-size:27px;letter-spacing:0.04em;">
+            @tk.tabletop · GUNDAM ASSEMBLE
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="flash"></div>
+</div>
+
+<script>
+const CFG = {"starts": [0.0, 4.387, 8.028, 14.024, 20.944, 26.521], "durs": [4.387, 3.641, 5.996, 6.92, 5.577, 7.229], "total_dur": 33.75, "cues": {"b03_badge_t": 4.073, "b04_spec_t": 2.911, "b05_p1_t": 0.45, "b05_p2_t": 2.834, "b06_swap_t": 4.354}};
+window.DURATION = CFG.total_dur;
+
+// Smooth easing curves (After-Effects Graph Editor grade)
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const prog = (t, t0, d) => clamp((t - t0) / Math.max(0.0001, d));
+const lerp = (a, b, u) => a + (b - a) * u;
+const expoOut = (u) => (u >= 1 ? 1 : 1 - Math.pow(2, -10 * u));
+const quintOut = (u) => 1 - Math.pow(1 - u, 5);
+const cubicOut = (u) => 1 - Math.pow(1 - u, 3);
+const quartInOut = (u) => (u < 0.5 ? 8 * u * u * u * u : 1 - Math.pow(-2 * u + 2, 4) / 2);
+const backOutSubtle = (u) => {
+  const c1 = 1.15, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2);
+};
+
+// Bell curve peaking at 1.0 mid-transition for velocity-coupled motion blur
+const blurBell = (t, tStart, dur) => {
+  if (t <= tStart || t >= tStart + dur) return 0;
+  const u = (t - tStart) / dur;
+  return Math.sin(Math.PI * u) * Math.sin(Math.PI * u);
+};
+
+const el = (id) => document.getElementById(id);
+const bxNode = el('blur-x-node');
+const byNode = el('blur-y-node');
+const flashEl = el('flash');
+
+const B = CFG.starts; // [b01..b06 start times]
+const D = CFG.durs;   // [b01..b06 durations]
+const C = CFG.cues;   // mid-beat cue offsets
+
+const s1 = el('s1'), s2 = el('s2'), s3 = el('s3'), s4 = el('s4'), s5 = el('s5'), s6 = el('s6');
+
+function resetBlur() {
+  bxNode.setAttribute('stdDeviation', '0 0');
+  byNode.setAttribute('stdDeviation', '0 0');
+}
+
+window.seek = function(t) {
+  t = clamp(t, 0, CFG.total_dur);
+  resetBlur();
+  flashEl.style.opacity = '0';
+
+  // Transition windows (overlap around cut point)
+  const T12 = [B[1] - 0.14, 0.28]; // Upward whip-slide
+  const T23 = [B[2] - 0.11, 0.22]; // Scale-punch polarity slam
+  const T34 = [B[3] - 0.14, 0.28]; // Horizontal whip-pan R -> L
+  const T45 = [B[4] - 0.08, 0.28]; // Editorial curtain drop
+  const T56 = [B[5] - 0.14, 0.28]; // Horizontal whip-pan L -> R
+
+  // Visibility defaults
+  const show = (node, vis) => { node.style.visibility = vis ? 'visible' : 'hidden'; };
+  show(s1, t < T12[0] + T12[1] + 0.02);
+  show(s2, t >= T12[0] - 0.02 && t < T23[0] + T23[1] + 0.02);
+  show(s3, t >= B[2] - 0.02 && t < T34[0] + T34[1] + 0.02);
+  show(s4, t >= T34[0] - 0.02 && t < T45[0] + T45[1] + 0.02);
+  show(s5, t >= T45[0] - 0.02 && t < T56[0] + T56[1] + 0.02);
+  show(s6, t >= T56[0] - 0.02);
+
+  // ---------------- B01: LIGHT HOOK (Frame-0 instant readability!) ----------------
+  if (s1.style.visibility === 'visible') {
+    const lt = t;
+    const settle = expoOut(prog(lt, 0, 0.50));
+    const push = prog(lt, 0, D[0]);
+    const camS = lerp(1.06, 1.0, settle) * lerp(1.0, 1.032, push);
+    el('s1-cam').style.transform = `scale(${camS.toFixed(5)})`;
+
+    const cirS = lerp(0.86, 1.0, expoOut(prog(lt, 0, 0.55)));
+    el('s1-circle-g').setAttribute('transform', `translate(480 1185) scale(${cirS.toFixed(4)})`);
+    el('s1-orbit').style.transform = `rotate(${(lt * 16).toFixed(3)}deg)`;
+    el('s1-frame').setAttribute('stroke-dashoffset', (4770 * (1 - expoOut(prog(lt, 0, 0.72)))).toFixed(1));
+
+    const ux = lerp(52, -16, expoOut(prog(lt, 0, 0.60))) - lt * 6;
+    el('s1-unit').style.transform = `translate3d(${ux.toFixed(2)}px, ${(lerp(18, 0, settle)).toFixed(2)}px, 0)`;
+
+    // Frame-0 text already legible (~95% settled at t=0), snaps cleanly to 0px
+    el('s1-t1').style.transform = `translate3d(0, ${(lerp(6, 0, expoOut(prog(lt, 0, 0.22)))).toFixed(2)}%, 0)`;
+    el('s1-t2').style.transform = `translate3d(0, ${(lerp(6, 0, expoOut(prog(lt, 0, 0.26)))).toFixed(2)}%, 0)`;
+    el('s1-dot').style.transform = `translateY(-6px) scale(${lerp(0.6, 1.0, backOutSubtle(prog(lt, 0.08, 0.32))).toFixed(3)})`;
+    el('s1-rule').style.transform = `scaleX(${expoOut(prog(lt, 0.12, 0.48)).toFixed(4)})`;
+
+    // Whip-slide OUT upward into B02
+    const w12 = quartInOut(prog(t, T12[0], T12[1]));
+    s1.style.transform = `translate3d(0, ${(lerp(0, -1920, w12)).toFixed(2)}px, 0)`;
+    if (w12 > 0 && w12 < 1) {
+      const bv = blurBell(t, T12[0], T12[1]) * 20;
+      byNode.setAttribute('stdDeviation', `0 ${bv.toFixed(2)}`);
+      s1.style.filter = 'url(#blur-y)';
+    } else {
+      s1.style.filter = 'none';
+    }
+  }
+
+  // ---------------- B02: LIGHT CLOSE-UP BUST ----------------
+  if (s2.style.visibility === 'visible') {
+    const lt = Math.max(0, t - B[1] + 0.14);
+    const drift = prog(t, B[1], D[1]);
+    const scaleIn = lerp(1.06, 1.0, expoOut(prog(lt, 0, 0.45))) * lerp(1.0, 1.03, drift);
+    el('s2-cam').style.transform = `scale(${scaleIn.toFixed(5)})`;
+
+    el('s2-arc1').setAttribute('stroke-dashoffset', (2891 * (1 - expoOut(prog(lt, 0, 0.65)))).toFixed(1));
+    el('s2-arc2').setAttribute('stroke-dashoffset', (3268 * (1 - expoOut(prog(lt, 0, 0.72)))).toFixed(1));
+    el('s2-star').style.transform = `rotate(${(lt * 48).toFixed(2)}deg)`;
+    el('s2-ntd').style.transform = `translate3d(${(-80 - lt * 78).toFixed(2)}px, 0, 0)`;
+
+    const uScale = lerp(1.06, 0.96, cubicOut(prog(lt, 0, D[1] + 0.2)));
+    const uY = lerp(52, -10, expoOut(prog(lt, 0, 0.55)));
+    el('s2-unit').style.transform = `translate3d(0, ${uY.toFixed(2)}px, 0) scale(${uScale.toFixed(4)})`;
+
+    el('s2-t1').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.06, 0.34))).toFixed(2)}%, 0)`;
+    el('s2-t2').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.13, 0.38))).toFixed(2)}%, 0)`;
+    const pW = expoOut(prog(lt, 0.26, 0.34));
+    el('s2-pill').style.clipPath = `inset(0 ${((1 - pW) * 100).toFixed(2)}% 0 0)`;
+
+    // Transition IN from B01 (whip-slide up) & OUT to B03 (scale punch slam)
+    const w12 = quartInOut(prog(t, T12[0], T12[1]));
+    const p23 = prog(t, T23[0], 0.11);
+    const outScale = lerp(1.0, 1.18, Math.pow(p23, 2.2));
+    s2.style.transform = `translate3d(0, ${(lerp(1920, 0, w12)).toFixed(2)}px, 0) scale(${outScale.toFixed(4)})`;
+    if (w12 > 0 && w12 < 1) {
+      s2.style.filter = 'url(#blur-y)';
+    } else {
+      s2.style.filter = 'none';
+    }
+  }
+
+  // Polarity Slam flash right on B02 -> B03 cut
+  if (t >= B[2] - 0.035 && t <= B[2] + 0.09) {
+    const fu = t < B[2] ? prog(t, B[2] - 0.035, 0.035) : (1 - prog(t, B[2], 0.09));
+    flashEl.style.background = t < B[2] + 0.01 ? '#C8231B' : '#FFFFFF';
+    flashEl.style.opacity = (fu * 0.55).toFixed(3);
+  }
+
+  // ---------------- B03: DARK VOID + RESPONSE LOCKED ----------------
+  if (s3.style.visibility === 'visible') {
+    const lt = Math.max(0, t - B[2]);
+    const push = prog(lt, 0, D[2]);
+    const punch = blurBell(lt, C.b03_badge_t, 0.18) * 0.028;
+    const camS = lerp(1.12, 1.0, expoOut(prog(lt, 0, 0.42))) + punch + push * 0.022;
+    el('s3-cam').style.transform = `scale(${camS.toFixed(5)})`;
+
+    el('s3-star').style.transform = `rotate(${(lt * 52).toFixed(2)}deg)`;
+    el('s3-para').style.transform = `translate3d(${(-720 + lt * 96).toFixed(2)}px, 0, 0)`;
+
+    const ux = lerp(-64, 18, expoOut(prog(lt, 0, 0.58))) + lt * 12;
+    el('s3-unit').style.transform = `translate3d(${ux.toFixed(2)}px, 0, 0)`;
+
+    el('s3-t1').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.04, 0.30))).toFixed(2)}%, 0)`;
+    el('s3-t2').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.11, 0.34))).toFixed(2)}%, 0)`;
+    el('s3-t3').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.18, 0.36))).toFixed(2)}%, 0)`;
+
+    const bU = expoOut(prog(lt, C.b03_badge_t, 0.28));
+    el('s3-badge').style.clipPath = `inset(0 ${((1 - bU) * 100).toFixed(2)}% 0 0)`;
+    el('s3-badge').style.transform = `scale(${lerp(0.92, 1.0, backOutSubtle(prog(lt, C.b03_badge_t, 0.26))).toFixed(3)})`;
+    el('s3-strike').style.transform = `scaleX(${expoOut(prog(lt, C.b03_badge_t - 0.04, 0.26)).toFixed(4)})`;
+
+    // Whip-pan OUT R -> L into B04
+    const w34 = quartInOut(prog(t, T34[0], T34[1]));
+    s3.style.transform = `translate3d(${(lerp(0, -1080, w34)).toFixed(2)}px, 0, 0)`;
+    if (w34 > 0 && w34 < 1) {
+      const bh = blurBell(t, T34[0], T34[1]) * 24;
+      bxNode.setAttribute('stdDeviation', `${bh.toFixed(2)} 0`);
+      s3.style.filter = 'url(#blur-x)';
+    } else {
+      s3.style.filter = 'none';
+    }
+  }
+
+  // ---------------- B04: DARK FULL-COLOR REVEAL ----------------
+  if (s4.style.visibility === 'visible') {
+    const lt = Math.max(0, t - B[3] + 0.14);
+    const push = prog(t, B[3], D[3]);
+    const specZoom = expoOut(prog(t - B[3], C.b04_spec_t, 0.65)) * 0.045;
+    const camS = lerp(1.04, 1.0, expoOut(prog(lt, 0, 0.45))) + specZoom + push * 0.015;
+    el('s4-cam').style.transform = `scale(${camS.toFixed(5)})`;
+
+    el('s4-reticle').style.transform = `rotate(${(lt * 11).toFixed(2)}deg)`;
+    const auraS = 1 + 0.08 * Math.sin(lt * 2.2);
+    el('s4-aura').style.transform = `scale(${auraS.toFixed(3)})`;
+    el('s4-para').style.transform = `translate3d(${(-40 - lt * 108).toFixed(2)}px, 0, 0)`;
+
+    const ux = lerp(90, -12, expoOut(prog(lt, 0, 0.56))) - lt * 10;
+    const us = lerp(1.12, 1.02, cubicOut(prog(lt, 0, D[3])));
+    el('s4-unit').style.transform = `translate3d(${ux.toFixed(2)}px, 0, 0) scale(${us.toFixed(4)})`;
+
+    el('s4-t1').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.08, 0.30))).toFixed(2)}%, 0)`;
+    el('s4-t2').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.15, 0.34))).toFixed(2)}%, 0)`;
+    el('s4-rule').style.transform = `scaleX(${expoOut(prog(lt, 0.22, 0.48)).toFixed(4)})`;
+
+    const c1 = expoOut(prog(t - B[3], C.b04_spec_t, 0.30));
+    const c2 = expoOut(prog(t - B[3], C.b04_spec_t + 0.14, 0.30));
+    el('s4-chip1').style.opacity = c1.toFixed(3);
+    el('s4-chip1').style.transform = `translate3d(0, ${(lerp(24, 0, c1)).toFixed(2)}px, 0)`;
+    el('s4-chip2').style.opacity = c2.toFixed(3);
+    el('s4-chip2').style.transform = `translate3d(0, ${(lerp(24, 0, c2)).toFixed(2)}px, 0)`;
+
+    // Whip-pan IN from B03
+    const w34 = quartInOut(prog(t, T34[0], T34[1]));
+    s4.style.transform = `translate3d(${(lerp(1080, 0, w34)).toFixed(2)}px, 0, 0)`;
+    if (w34 > 0 && w34 < 1) {
+      s4.style.filter = 'url(#blur-x)';
+    } else {
+      s4.style.filter = 'none';
+    }
+  }
+
+  // ---------------- B05: LIGHT BRUTALIST MONOLITH ----------------
+  if (s5.style.visibility === 'visible') {
+    const lt = Math.max(0, t - B[4] + 0.08);
+    const drift = prog(t, B[4], D[4]);
+    el('s5-cam').style.transform = `scale(${lerp(1.0, 1.03, drift).toFixed(5)})`;
+
+    // Curtain drop IN from top
+    const c45 = expoOut(prog(t, T45[0], T45[1]));
+    s5.style.clipPath = `inset(0 0 ${((1 - c45) * 100).toFixed(2)}% 0)`;
+
+    // Monolith rises smoothly from bottom
+    const monoY = lerp(340, 0, expoOut(prog(lt, 0.02, 0.56)));
+    el('s5-mono').style.transform = `translate3d(0, ${monoY.toFixed(2)}px, 0)`;
+
+    el('s5-t1').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.12, 0.32))).toFixed(2)}%, 0)`;
+    el('s5-t2').style.transform = `translate3d(0, ${lerp(115, 0, expoOut(prog(lt, 0.19, 0.36))).toFixed(2)}%, 0)`;
+
+    const p1 = expoOut(prog(t - B[4], C.b05_p1_t, 0.28));
+    const p2 = expoOut(prog(t - B[4], C.b05_p2_t, 0.28));
+    el('s5-p1').style.clipPath = `inset(0 ${((1 - p1) * 100).toFixed(2)}% 0 0)`;
+    el('s5-p2').style.clipPath = `inset(0 ${((1 - p2) * 100).toFixed(2)}% 0 0)`;
+
+    // Whip-pan OUT L -> R into B06
+    const w56 = quartInOut(prog(t, T56[0], T56[1]));
+    s5.style.transform = `translate3d(${(lerp(0, 1080, w56)).toFixed(2)}px, 0, 0)`;
+    if (w56 > 0 && w56 < 1) {
+      const bh = blurBell(t, T56[0], T56[1]) * 24;
+      bxNode.setAttribute('stdDeviation', `${bh.toFixed(2)} 0`);
+      s5.style.filter = 'url(#blur-x)';
+    } else {
+      s5.style.filter = 'none';
+    }
+  }
+
+  // ---------------- B06: DARK LEFT-PROFILE CLIMAX + DUAL PARALLAX ----------------
+  if (s6.style.visibility === 'visible') {
+    const lt = Math.max(0, t - B[5] + 0.14);
+    const localB6 = t - B[5];
+    const camS = lerp(1.06, 1.0, expoOut(prog(lt, 0, 0.50))) + prog(localB6, 0, D[5]) * 0.025;
+    el('s6-cam').style.transform = `scale(${camS.toFixed(5)})`;
+
+    el('s6-para1').style.transform = `translate3d(${(-20 - lt * 132).toFixed(2)}px, 0, 0)`;
+    el('s6-para2').style.transform = `translate3d(${(-1380 + lt * 128).toFixed(2)}px, 0, 0)`;
+
+    const ux = lerp(-64, 58, cubicOut(prog(lt, 0, D[5] + 0.2)));
+    el('s6-unit').style.transform = `translate3d(${ux.toFixed(2)}px, 0, 0)`;
+
+    // Two-phase masked swap (ZERO ghosting!)
+    const sw = quartInOut(prog(localB6, C.b06_swap_t - 0.08, 0.26));
+    const phAIn = expoOut(prog(lt, 0.08, 0.34));
+    const phAY = lerp(108, 0, phAIn) + lerp(0, -115, sw);
+    const phBY = lerp(115, 0, expoOut(prog(localB6, C.b06_swap_t, 0.32)));
+    el('s6-phaseA').style.transform = `translate3d(0, ${phAY.toFixed(2)}%, 0)`;
+    el('s6-phaseB').style.transform = `translate3d(0, ${phBY.toFixed(2)}%, 0)`;
+    el('s6-rule').style.transform = `scaleX(${expoOut(prog(lt, 0.18, 0.45)).toFixed(4)})`;
+
+    // Whip-pan IN from B05 (L -> R)
+    const w56 = quartInOut(prog(t, T56[0], T56[1]));
+    s6.style.transform = `translate3d(${(lerp(-1080, 0, w56)).toFixed(2)}px, 0, 0)`;
+    if (w56 > 0 && w56 < 1) {
+      s6.style.filter = 'url(#blur-x)';
+    } else {
+      s6.style.filter = 'none';
+    }
+  }
+};
+
+// Paint Frame 0 immediately
+window.seek(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "episode_code": "PILOT_UNICORN",
+  "title": "EX01-U01 Unicorn Gundam (Destroy Mode) — Swiss-Minimalist Editorial Motion Pilot",
+  "unit_id": "EX01-U01",
+  "source_verified_stats": {
+    "vp": 10,
+    "hp": 14,
+    "start_tl": 3,
+    "weapon_1": "Beam Saber [TL:2 | Rng:1 | Str:4] Critical / After Combat Damage: Gain 1 Strength Upgrade.",
+    "weapon_2": "Beam Magnum [TL:4 | Rng:4 | Str:8] Critical: Damage +1 for each Upgrade on this unit (max. +4).",
+    "ability_1": "Psycho-Frame Synchrony (RESPONSE, Energy 1): Before Attack Roll: Another attacker within Range 3 gets Strength +1 this attack for each Strength Upgrade on this unit.",
+    "ability_2": "Newtype Destroyer (ONGOING): Enemies can't use RESPONSE abilities while this unit is attacking or being attacked."
+  },
+  "vo_style": "Sharp, confident Thai tabletop hobbyist narrating a sleek minimalist motion dossier. Crisp pacing, clear emphasis, natural tone.",
+  "scenes": [
+    {
+      "id": "b01",
+      "polarity": "LIGHT",
+      "role": "Hook — Frame-0 Contrast Statement",
+      "vo_thai": "ยูนิคอร์น กันดั้ม ใน กันดั้ม แอสเซมเบิล [short pause] ไม่ได้โหดเพราะยิงแรง",
+      "vo_phonetic": "ยูนิคอร์น กันดั้ม ใน กันดั้ม แอสเซมเบิล ไม่ได้โหดเพราะยิงแรง",
+      "vo_style": "Sharp, confident Thai tabletop hobbyist narrating a sleek minimalist motion dossier. Crisp pacing, clear emphasis, natural tone."
+    },
+    {
+      "id": "b02",
+      "polarity": "LIGHT",
+      "role": "Setup — 10 VP Rule-Breaker Reframe",
+      "vo_thai": "แต่มันคือตัวสิบวีพี [short pause] ที่ปิดสกิลสวนของศัตรูทั้งเกม",
+      "vo_phonetic": "แต่มันคือตัวสิบวีพี ที่ปิดสกิลสวนของศัตรูทั้งเกม",
+      "vo_style": "Sharp, confident Thai tabletop hobbyist delivering a surprising reveal. Tight cadence, strong emphasis."
+    },
+    {
+      "id": "b03",
+      "polarity": "DARK",
+      "role": "Ability Highlight — Newtype Destroyer",
+      "vo_thai": "สกิล นิวไทป์ เดสทรอยเยอร์ [short pause] ทำให้ศัตรูที่สู้ด้วย กดรีสปอนส์ไม่ได้เลย",
+      "vo_phonetic": "สกิล นิวไทป์ เดสทรอยเยอร์ ทำให้ศัตรูที่สู้ด้วย กดรีสปอนส์ไม่ได้เลย",
+      "vo_style": "Crisp, focused Thai tabletop narrator explaining a powerful game-locking ability with subtle intensity."
+    },
+    {
+      "id": "b04",
+      "polarity": "DARK",
+      "role": "Color Reveal — Beam Magnum & Ally Buff",
+      "vo_thai": "แถม บีมแม็กนั่ม สี่ช่องแปดเต๋า [short pause] ติดคริบวกดาเมจตามอัปเกรด และบัฟเพื่อนระยะสาม",
+      "vo_phonetic": "แถม บีมแม็กนั่ม สี่ช่องแปดเต๋า ติดคริบวกดาเมจตามอัปเกรด และบัฟเพื่อนระยะสาม",
+      "vo_style": "Excited yet controlled Thai hobbyist unveiling the full-color powerhouse payoff. Clear punchy rhythm."
+    },
+    {
+      "id": "b05",
+      "polarity": "LIGHT",
+      "role": "Honest Caveat — High Cost & Slow TL",
+      "vo_thai": "แต่ข้อแลกเปลี่ยนคือราคาแพงสิบวีพี [short pause] เริ่มไทม์ไลน์สาม เดินช้าหน่อย",
+      "vo_phonetic": "แต่ข้อแลกเปลี่ยนคือราคาแพงสิบวีพี เริ่มไทม์ไลน์สาม เดินช้าหน่อย",
+      "vo_style": "Honest, grounded friend-at-a-hobby-desk tone giving a fair caveat without losing momentum."
+    },
+    {
+      "id": "b06",
+      "polarity": "DARK",
+      "role": "Climax Verdict + Evergreen CTA",
+      "vo_thai": "ถ้าอยากได้ตัวแบกกล่อง อีเอ็กซ์ศูนย์หนึ่ง [short pause] นี่แหละบอสตัวจริง [short pause] ตอนหน้าอยากดูตัวไหน เมนต์บอกเลย",
+      "vo_phonetic": "ถ้าอยากได้ตัวแบกกล่อง อีเอ็กซ์ศูนย์หนึ่ง นี่แหละบอสตัวจริง ตอนหน้าอยากดูตัวไหน เมนต์บอกเลย",
+      "vo_style": "Strong decisive climax verdict followed by a warm, snappy invite to comment for the next episode."
+    }
+  ]
+}

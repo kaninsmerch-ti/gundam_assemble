@@ -1,0 +1,37 @@
+{
+  "fps": 30,
+  "transFrames": 12,
+  "totalFrames": 1013,
+  "totalDurationS": 33.767,
+  "beatIds": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06"
+  ],
+  "beatStartFrames": [
+    0,
+    132,
+    241,
+    421,
+    629,
+    796
+  ],
+  "beatDurFrames": [
+    132,
+    109,
+    180,
+    208,
+    167,
+    217
+  ],
+  "cueFrames": {
+    "b03_badge": 122,
+    "b04_spec": 87,
+    "b05_p1": 14,
+    "b05_p2": 85,
+    "b06_swap": 131
+  }
+}

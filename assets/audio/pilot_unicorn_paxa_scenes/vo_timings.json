@@ -1,0 +1,169 @@
+{
+  "B01": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b01_trim.wav",
+    "duration": 4.307,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 2.65,
+        "end": 2.759,
+        "dur": 0.109
+      },
+      {
+        "start": 4.147,
+        "end": 4.307,
+        "dur": 0.16
+      }
+    ]
+  },
+  "B02": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b02_trim.wav",
+    "duration": 3.561,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 3.384,
+        "end": 3.561,
+        "dur": 0.177
+      }
+    ]
+  },
+  "B03": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b03_trim.wav",
+    "duration": 5.916,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 1.984,
+        "end": 2.164,
+        "dur": 0.179
+      },
+      {
+        "start": 2.35,
+        "end": 2.452,
+        "dur": 0.102
+      },
+      {
+        "start": 3.89,
+        "end": 4.073,
+        "dur": 0.182
+      },
+      {
+        "start": 4.135,
+        "end": 4.242,
+        "dur": 0.107
+      },
+      {
+        "start": 5.789,
+        "end": 5.916,
+        "dur": 0.127
+      }
+    ]
+  },
+  "B04": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b04_trim.wav",
+    "duration": 6.84,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 0.472,
+        "end": 0.578,
+        "dur": 0.106
+      },
+      {
+        "start": 1.435,
+        "end": 1.552,
+        "dur": 0.117
+      },
+      {
+        "start": 2.294,
+        "end": 2.407,
+        "dur": 0.113
+      },
+      {
+        "start": 2.736,
+        "end": 2.911,
+        "dur": 0.175
+      },
+      {
+        "start": 4.663,
+        "end": 4.778,
+        "dur": 0.115
+      },
+      {
+        "start": 5.057,
+        "end": 5.242,
+        "dur": 0.185
+      },
+      {
+        "start": 6.692,
+        "end": 6.84,
+        "dur": 0.148
+      }
+    ]
+  },
+  "B05": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b05_trim.wav",
+    "duration": 5.497,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 0.569,
+        "end": 0.675,
+        "dur": 0.107
+      },
+      {
+        "start": 2.636,
+        "end": 2.834,
+        "dur": 0.199
+      },
+      {
+        "start": 4.282,
+        "end": 4.391,
+        "dur": 0.108
+      },
+      {
+        "start": 5.358,
+        "end": 5.497,
+        "dur": 0.139
+      }
+    ]
+  },
+  "B06": {
+    "wav": "C:\\Time\\Project\\Gundam Assemble\\assets\\audio\\pilot_unicorn_paxa_scenes\\trimmed\\pilot_unicorn_b06_trim.wav",
+    "duration": 7.149,
+    "engine": "cached",
+    "pauses": [
+      {
+        "start": 0.931,
+        "end": 1.043,
+        "dur": 0.111
+      },
+      {
+        "start": 1.343,
+        "end": 1.519,
+        "dur": 0.175
+      },
+      {
+        "start": 2.579,
+        "end": 2.703,
+        "dur": 0.123
+      },
+      {
+        "start": 4.194,
+        "end": 4.354,
+        "dur": 0.16
+      },
+      {
+        "start": 5.896,
+        "end": 6.098,
+        "dur": 0.203
+      },
+      {
+        "start": 7.004,
+        "end": 7.149,
+        "dur": 0.145
+      }
+    ]
+  }
+}

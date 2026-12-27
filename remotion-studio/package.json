@@ -1,0 +1,22 @@
+{
+  "name": "gundam-assemble-remotion-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local $0 Remotion Studio for Gundam Assemble Thai vertical motion graphics",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:v3": "remotion render PilotUnicornV3 \"../canva/Gundam Assemble/PILOT-Editorial/PILOT-Remotion-Unicorn-V3.mp4\" --concurrency=8 --crf=17"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/motion-blur": "^4.0.290",
+    "@remotion/transitions": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -28,3 +28,11 @@ raw-footage/
 # Local secrets / API keys
 .env
 .env.*
+
+# Node / Remotion / Motion skill runtime caches
+node_modules/
+remotion-studio/out/
+remotion-studio/build/
+.sound-effects/
+sound-effects-cache/
+motion/work/
