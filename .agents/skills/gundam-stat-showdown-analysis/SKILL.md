@@ -22,6 +22,9 @@ For full quantified specs, easing tables, Latin-vs-Thai optical sizes, and Micro
 - [Overlay Safe Zones & Editorial Design](../gundam-assemble-reel-production/references/overlay-safe-zones-and-design.md) (§3F)
 - [Social Reel QA Gatekeeper](../social-reel-qa/SKILL.md)
 - [Thai Voiceover Director & Audio QA](../thai-voiceover-director-qa/SKILL.md)
+- [Sound Effects — Phase 4 CC0 SFX Pass](../sound-effects/SKILL.md)
+- [Full-Color Remotion Motion Reel](../gundam-remotion-motion-reel/SKILL.md)
+- [Motion Design Principles](../motion-design/SKILL.md)
 
 ---
 
@@ -67,7 +70,8 @@ Use `scripts/render_ep07_stat_animations.py` as the reference code blueprint:
 - **Clean Multi-Beat Rule:** Render each scenario beat as a **standalone sub-MP4** and join with FFmpeg `concat` so old pills, HP values, and tiles **never ghost or bleed** under the next beat.
 - **Fast Bars:** Use `render_bar_strip_ffmpeg` (pure FFmpeg `lavfi` + `geq`) for rounded solid progress bars — never tiny `< 100 px` Edge-headless windows.
 - **Visual-Reset Cadence:** Trigger a visible change every **`1.5–2.5s`** (tile pop `80–120 ms`, bar wipe `600–900 ms`, card/modal pop `150–220 ms`, `-4°` stamp slam `120–160 ms`).
-- **Audio & Micro-SFX Layer:** Pair tile pops (`Click`, `-16 dB`), crit/fracture (`Ping`, `-13 dB`), scenario swaps (`Whoosh`, `-16 dB`), and `0 HP` KO / `-4°` stamp (`Impact`, `-11 dB`) over Thai VO (`-14` to `-15 LUFS`) + ducked BGM (`-18` to `-22 dB`).
+- **Audio & Micro-SFX Layer:** Pair tile pops (`Click`, `-16 dB`), crit/fracture (`Ping`, `-13 dB`), scenario swaps (`Whoosh`, `-16 dB`), and `0 HP` KO / `-4°` stamp (`Impact`, `-11 dB`) over Thai VO (`-14` to `-15 LUFS`) + ducked BGM (`-18` to `-22 dB`). Use [sound-effects](../sound-effects/SKILL.md) for bundled CC0 Micro-SFX picks, beat alignment, and loudness checks.
+- **Optional Complex HUD/Chart Upgrade:** For complex animated HUD, hex-lane, dice-cascade, or morphing chart beats, build them in `remotion-studio/` using [gundam-remotion-motion-reel](../gundam-remotion-motion-reel/SKILL.md) (`spring()` + local Thai `FontFace`) and [motion-design](../motion-design/SKILL.md) principles instead of a separate Playwright `motion-broll` stack.
 - **Zero-Cost Assets:** Export matching full-frame 9:16 preview PNGs (`assets/analytics-charts/`) and 4-frame progression QA sheets (`qa/*-anim-qa.jpg`).
 
 ### Stage 5 — Multimodal QA Gate (Mandatory Before Showing User)
