@@ -10,8 +10,8 @@
 
 | สินทรัพย์ | ไฟล์ (Rendered ผ่าน HarfBuzz/Chromium) | ขนาด / Safe Zone |
 | :--- | :--- | :--- |
-| **Avatar / Profile Picture** | [tk-tabletop-avatar.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-avatar.png) | `1000×1000 px` (Hex Crest + Gold Wing Emblem + Black-Gold Die + `TK TABLETOP` — คมชัดแม้ครอปวงกลมเล็ก 36px) |
-| **Channel Banner** | [tk-tabletop-banner.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-banner.png) | `2560×1440 px` (Multi-Game `TK TABLETOP` Safe Zone `1546×423 px` เห็นครบทั้งมือถือ/เดสก์ท็อป/ทีวี · เจนซ้ำ/เปลี่ยนโมเดลได้จาก [generate_channel_branding.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_channel_branding.py)) |
+| **Avatar / Profile Picture** | [tk-tabletop-avatar.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-avatar.png) | `1000×1000 px` (Generic Tabletop Hex Crest + Crown + D20 + `TK TABLETOP` — ไม่ล็อกเกม คมชัดแม้ครอปวงกลม 36px) |
+| **Channel Banner** | [tk-tabletop-banner.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-banner.png) | `2560×1440 px` (Minimalist Dark-Matte Obsidian + Hex Grid + `TK TABLETOP` Lockup ใน Safe Zone `1546×423 px` · เจนซ้ำได้จาก [generate_channel_branding.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_channel_branding.py)) |
 
 ### Copy-Paste YouTube Channel Bio (`About / Description`)
 ```text
