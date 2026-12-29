@@ -10,25 +10,25 @@
 
 | สินทรัพย์ | ไฟล์ (Rendered ผ่าน HarfBuzz/Chromium) | ขนาด / Safe Zone |
 | :--- | :--- | :--- |
-| **Avatar / Profile Picture** | [tk-tabletop-avatar.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-avatar.png) | `800×800 px` (Hex + D10 + Data Bars + `TK DATA LAB`) |
-| **Channel Banner** | [tk-tabletop-banner.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-banner.png) | `2560×1440 px` (ข้อความทั้งหมดอยู่ในกรอบกลาง `1546×423 px` เห็นครบทั้งมือถือ/เดสก์ท็อป/ทีวี) |
+| **Avatar / Profile Picture** | [tk-tabletop-avatar.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-avatar.png) | `1000×1000 px` (Hex Crest + Gold Wing Emblem + Black-Gold Die + `TK TABLETOP` — คมชัดแม้ครอปวงกลมเล็ก 36px) |
+| **Channel Banner** | [tk-tabletop-banner.png](file:///c:/Time/Project/Gundam%20Assemble/assets/channel-branding/tk-tabletop-banner.png) | `2560×1440 px` (Multi-Game `TK TABLETOP` Safe Zone `1546×423 px` เห็นครบทั้งมือถือ/เดสก์ท็อป/ทีวี · เจนซ้ำ/เปลี่ยนโมเดลได้จาก [generate_channel_branding.py](file:///c:/Time/Project/Gundam%20Assemble/scripts/generate_channel_branding.py)) |
 
 ### Copy-Paste YouTube Channel Bio (`About / Description`)
 ```text
-ห้องแล็บกลยุทธ์และสถิติ Gundam Assemble (ภาษาไทย) — วิเคราะห์การจัดทีม (Team Comp), การเลือกการ์ด Tactics, แผนการเล่นรายแมพ, กติกาแข่ง Challenger Cup และคำนวณโอกาส D10 ด้วย Python Simulation (n = 100,000 รอบ)
+ห้องแล็บกลยุทธ์และสถิติเกมโต๊ะ (Tabletop Wargames, Miniatures & Board Games) — วิเคราะห์เมต้า การจัดทีม จัดเด็ค แผนการเล่น และความน่าจะเป็นด้วยตัวเลขจริง ไม่เดา ไม่ไบแอส
 
-สิ่งที่คุณจะได้จากช่องนี้:
+ซีซั่นนี้เจาะลึก Gundam Assemble แบบจัดเต็ม:
 • จัดทีม 3 ตัว & เด็ค 9 การ์ด (และ 3 ทีม 12 หุ่น 36 การ์ดไม่ซ้ำสำหรับ Challenger Cup)
-• เจาะลึกกลยุทธ์ 5 แผนที่จริง + สูตรเลือกหุ่น/ตัด Sideboard 4→3 ก่อนลงโต๊ะ
-• เทียบดาเมจเฉลี่ย (ED/TL), ความคุ้มค่า HP/VP และ P(Kill) ด้วยเลขจริง ไม่เดา ไม่ไบแอส
+• กลยุทธ์รายแมพ + สูตรตัดสินใจเลือกหุ่น/ตัด Sideboard 4→3 ก่อนลงโต๊ะ
+• คำนวณสถิติลูกเต๋า (D10 Math & Python Simulation n = 100,000 รอบ)
 
-อัปโหลด Shorts 32–45 วิ (5 คลิป/สัปดาห์) และคลิปยาว 16:9 เจาะลึกเมต้าทุก 2 สัปดาห์
-พูดคุย / ขอให้คำนวณคอมโบหรือแมตช์อัปไหน คอมเมนต์ใต้คลิปได้เลยครับ!
+อัปโหลด Shorts 32–45 วิ และคลิปยาว 16:9 เจาะลึกเมต้าทุกสัปดาห์
+อยากให้วิเคราะห์เกมโต๊ะ ทีม หรือคอมโบไหน คอมเมนต์ใต้คลิปได้เลยครับ!
 ```
 
 ### Channel Keywords (ใส่ใน YouTube Studio → Settings → Channel)
 ```text
-Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Assemble ไทย, Gundam Assemble Challenger Cup, จัดทีม Gundam Assemble, การ์ด Tactics Gundam Assemble, กลยุทธ์แมพ Gundam Assemble, สถิติบอร์ดเกม, Tabletop Math, Wargame Probability, D10 Math, Gundam Assemble Meta, บอร์ดเกมกันดั้ม, Gunpla Tabletop
+TK Tabletop, บอร์ดเกม, Tabletop Wargame, กลยุทธ์บอร์ดเกม, สถิติบอร์ดเกม, Tabletop Math, Wargame Probability, Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Assemble ไทย, Challenger Cup, จัดทีม Gundam Assemble, การ์ด Tactics, Miniatures Wargame, Board Game Strategy
 ```
 
 ### โครงสร้าง Playlists & Shorts-to-Long-Form Funnel
