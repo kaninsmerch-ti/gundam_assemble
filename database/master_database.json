@@ -1,5 +1,5 @@
 {
-    "database_version": "2026-12-13",
+    "database_version": "2026-12-29",
     "summary_counts": {
         "sets": 18,
         "units": 63,
@@ -5675,10 +5675,11 @@
     "official_data_portal": {
         "portal_url": "https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/",
         "enrich_gameplay_url": "https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/enrich-gameplay/",
-        "last_audited": "2026-12-13",
-        "core_rulebook": "GUNDAM ASSEMBLE Official Core Rulebook (Ver. 1.1)",
+        "last_audited": "2026-12-29",
+        "core_rulebook": "GUNDAM ASSEMBLE Official Core Rulebook (Ver. 1.3, updated 2026-12-11)",
         "dx01_new_rules_announcement": "2026-11-27 (adds Battleship/Carrier rules and Impassable Terrain rules applying to DX01 and online scenarios)",
         "printable_2d_maps": [
+            "Operation Shattered Vortex (OP01, A4 & Letter printable PDF)",
             "Operation Gravedigger (A4 & Letter printable PDF)",
             "Operation Lockdown (A4 & Letter printable PDF)",
             "Azure Fang (A4 & Letter printable PDF)",
@@ -5692,9 +5693,13 @@
             "Official Rock Terrain STL (FDM 3D-printable hexagonal rock/elevation terrain files)"
         ],
         "organized_play_and_beginner_docs": [
-            "Learn to Play Event Detailed Guide (Level 1 introductory store sessions with pre-assembled demo sets & exclusive Wing Gundam Zero EW promo card)",
-            "Learn to Play Quick Demo Script",
-            "Organized Play Reference Guides (Level 1 to Level 3 progression into Friendly Battles)"
+            "Organised Play Reference Guide (OPRG L1-L3, v1.0.1 - Wave 1, Sept 18 2026 - Jan 31 2027)",
+            "Challenger Cup Tournament Format Document (v1.0 / v1.1_EN) & Detailed Event Guide (v1.0 / v1.1_EN)",
+            "Friendly Cup Tournament Format Document (v1.0_EN) & Detailed Event Guide (v1.0_EN)",
+            "Hobby Award and Best Painted Force Standards (v1.0, effective Oct 31 2026)",
+            "Friendly Battle Event Format (v1.1) & Standard Friendly Battle / Duel Night Operations Manual",
+            "Learn to Play Event Format & Detailed Guide (Level 1 introductory store sessions with pre-assembled demo sets & exclusive Wing Gundam Zero EW promo card)",
+            "Learn to Play Quick Demo Script"
         ],
         "store_marketing_materials": [
             "Standees",
@@ -5778,6 +5783,211 @@
         "human_hand_anchor": {
             "adult_index_fingertip_width_mm": "16-18",
             "notes": "Fingertip width is ~1/3 of a 48mm hex base; thumb-and-index easily pinches a ~50-65mm mini by its hex base (unlike 125-130mm 1/144 HG Gunpla)"
+        }
+    },
+    "competitive_organized_play": {
+        "last_verified": "2026-12-29",
+        "knowledge_doc": "database/CHALLENGER_CUP_COMPETITIVE_RULES.md",
+        "official_platform": {
+            "name": "BANDAI TABLETOP GAMES (BTG)",
+            "url": "https://www.bandai-tabletop-games.com/user/",
+            "challenger_cup_announcement_url": "https://global.bandai-hobby.net/en-us/site/gundam-assemble/for-players/20261117_challengercup/",
+            "judge_contact": "judge@gundam-assemble.com",
+            "judge_portal": "https://www.gundam-assemble-op.com"
+        },
+        "event_levels": [
+            {
+                "level": "L1",
+                "format": "Learn to Play",
+                "squad_rule": "Store pre-assembled demo kit",
+                "clock": "None"
+            },
+            {
+                "level": "L2",
+                "format": "Standard Friendly Battle",
+                "squad_rule": "1 Squad (3 MS + 9 Tactics), changeable between rounds",
+                "clock": "Recommended 60 min (no chess clock)"
+            },
+            {
+                "level": "L2",
+                "format": "Duel Night",
+                "squad_rule": "1 Squad (3 MS + 9 Tactics), Bo3, changeable between games",
+                "clock": "Recommended 60 min/game"
+            },
+            {
+                "level": "L3",
+                "format": "Friendly Cup",
+                "squad_rule": "1 Squad (3 MS + 9 Tactics), locked for all 3 Swiss rounds",
+                "clock": "Optional side event format"
+            },
+            {
+                "level": "L3",
+                "format": "Challenger Cup",
+                "squad_rule": "3 Registered Squads (4 MS + 12 Tactics each = 12 MS / 36 Tactics); secret 3/9 pre-match cut",
+                "clock": "Mandatory 30:00/player chess clock"
+            },
+            {
+                "level": "L3",
+                "format": "Challenger Cup Plus",
+                "squad_rule": "Same 3 Registered Squads (4/12 each); cycle through all 3 across 4+ Swiss rounds before repeating",
+                "clock": "Mandatory 30:00/player chess clock"
+            }
+        ],
+        "challenger_cup_vol1": {
+            "event_window": "2027-02-27 to 2027-03-31 (varies by region)",
+            "registration_open_scheduled": "2027-01-08 (BTG advance lottery; results up to 3 days prior)",
+            "player_capacity": {
+                "min": 4,
+                "max": 32
+            },
+            "check_in_cutoff_minutes_before_r1": 30,
+            "swiss_rounds": 3,
+            "match_format": "Best-of-One (Bo1)",
+            "swiss_to_top_cut_break_min_minutes": 30,
+            "eligible_use_grace_days": 7,
+            "roster_rules": {
+                "registered_squads": 3,
+                "units_per_registered_squad": 4,
+                "tactics_per_registered_squad": 12,
+                "total_units_required": 12,
+                "total_unique_tactics_required": 36,
+                "pre_match_selected_units": 3,
+                "pre_match_selected_tactics": 9,
+                "cross_squad_unit_duplication": false,
+                "cross_squad_tactics_duplication": false,
+                "mass_produced_rule": "Multiple copies allowed within ONE squad, but the same named Mass Produced Mobile Suit may appear in at most ONE of the 3 registered squads.",
+                "open_information": true,
+                "standalone_selection_legality": "The chosen 3 MS + 9 Tactics must be legal on their own; the unselected 4th MS cannot unlock Signature or Trait/Faction cards.",
+                "round_assignment": "Lock 1 squad each to Swiss R1/R2/R3 before event; Top Cut qualifiers lock all 3 squads to Top 8 / Top 4 / Final before Top Cut pairings are revealed."
+            },
+            "top_cut_scaling": [
+                {
+                    "players": "4-8",
+                    "swiss_rounds": 3,
+                    "top_cut": "None (final standings after Swiss)",
+                    "estimated_hours": 4
+                },
+                {
+                    "players": "9-16",
+                    "swiss_rounds": 3,
+                    "top_cut": "Top 2 Final",
+                    "estimated_hours": 5
+                },
+                {
+                    "players": "17-24",
+                    "swiss_rounds": 3,
+                    "top_cut": "Top 4 Playoff",
+                    "estimated_hours": 6
+                },
+                {
+                    "players": "25-32",
+                    "swiss_rounds": 3,
+                    "top_cut": "Top 8 Playoff",
+                    "estimated_hours": 8
+                }
+            ],
+            "scoring_and_tiebreakers": {
+                "win_points": 3,
+                "natural_bye_points": 3,
+                "draw_points": 1,
+                "loss_points": 0,
+                "swiss_tiebreakers": [
+                    "Match Points",
+                    "Opponent Match Win % (OMW%)",
+                    "Opponents' Opponent Match Win % (OOMW%)",
+                    "Supervised Random Tiebreak"
+                ],
+                "swiss_time_call": "Complete current activation, stabilize state, higher VP wins; tied VP = Draw (1 pt).",
+                "top_cut_time_call": "Complete current activation, stabilize state, higher VP wins; if VP tied, the player who took the SECOND turn wins."
+            },
+            "chess_clock": {
+                "mandatory": true,
+                "pre_match_minutes": 5,
+                "game_minutes_total": 60,
+                "personal_bank_minutes": 30,
+                "response_thinking_rule": "Non-active player must switch the clock to their own side when pausing to consider a Response or optional interrupt.",
+                "late_to_table_loss_minutes": 5,
+                "zero_time_penalty": "Not an automatic loss. Immediately remove all of the timed-out player's Timeline Tokens from the Timeline Track for the remainder of the match. No voluntary activations, actions, cards, or optional decisions allowed; only compulsory effects resolve. Opponent finishes on remaining clock."
+            },
+            "scenario_pool": [
+                {
+                    "code": "ST01 Scenario 1",
+                    "name": "Operation Sleeping Leviathan",
+                    "swiss": "Randomized ~1/3 of tables",
+                    "top_cut_stage": "Top 8",
+                    "scoring_summary": "4 Objectives (2 inner fortress = 5 VP each, 2 outer flanks = 8 VP each) over 2 Phases; Height 0/1/2 elevation."
+                },
+                {
+                    "code": "DX01 Scenario 3",
+                    "name": "Operation Lockdown",
+                    "swiss": "Randomized ~1/3 of tables",
+                    "top_cut_stage": "Top 4",
+                    "scoring_summary": "4 Objectives (1 center = 8 VP, 3 outskirts = 5 VP each) over 2 Phases; features 9 Impassable Terrain tokens."
+                },
+                {
+                    "code": "OP01 Scenario 1",
+                    "name": "Operation Shattered Vortex",
+                    "swiss": "Randomized ~1/3 of tables",
+                    "top_cut_stage": "Final (Top 2)",
+                    "scoring_summary": "5 Objectives (1 Central Singularity + 4 Outer Stabilization Nodes, 5 VP each/Phase). Instant Objective Flip on enemy-held objectives. Controlling all 4 outer nodes once/game = +8 VP + bypass next Pulse. Controlling Center at R5/R10 grants 1 Data Core (2=3 VP, 3=6 VP, 4=10 VP) and choice of Singularity Pulse (P1R5 +/-1 Speed; P1R10 2 dmg or Disarm on/adj Obj; P2R5 destroy 1 enemy Upgrade or -1 Energy all; P2R10 6 dmg within Range 2 or Range 3+)."
+                }
+            ],
+            "prizes": {
+                "participation": "Tactics Card [DX02-T28 Grapple] (legal in official events 7 days after DX02 release)",
+                "top_4": "GUNDAM ASSEMBLE 10-sided die (Red)",
+                "best_painted_force": "GUNDAM ASSEMBLE 10-sided die (Red)",
+                "friendly_cup_side_event_winner": "GUNDAM ASSEMBLE 10-sided die (Red)",
+                "champion_grand_prize": "Official Acrylic Trophy Base (miniature not included)"
+            },
+            "best_painted_force": {
+                "models_required": "All 12 Mobile Suits registered across the player's 3 Squads",
+                "self_painted_required": true,
+                "commission_painted_allowed_for_award": false,
+                "commission_painted_allowed_for_play": true,
+                "display_boards_scored": false,
+                "rubric_total_points": 30,
+                "criteria": [
+                    {
+                        "name": "Technical execution and finish",
+                        "max_points": 10
+                    },
+                    {
+                        "name": "Force cohesion and consistency",
+                        "max_points": 5
+                    },
+                    {
+                        "name": "Colour and visual design",
+                        "max_points": 5
+                    },
+                    {
+                        "name": "Basing and modelling",
+                        "max_points": 5
+                    },
+                    {
+                        "name": "Overall visual impact",
+                        "max_points": 5
+                    }
+                ],
+                "tiebreak_order": [
+                    "Technical execution and finish",
+                    "Overall visual impact",
+                    "Force cohesion and consistency",
+                    "Final panel decision"
+                ]
+            },
+            "l3_component_and_integrity_rules": {
+                "painting_required_to_play": false,
+                "opaque_sleeves_mandatory": true,
+                "spare_sleeves_required": true,
+                "proxies_allowed": false,
+                "printed_tactics_cards_allowed": false,
+                "third_party_conversion_bits_max_percent": 20,
+                "official_bases_required": true,
+                "private_strategic_notes_allowed": false,
+                "intentional_draws_allowed": false,
+                "swiss_random_list_checks_min": "10% of field rounded up (min 4 players)",
+                "top_cut_list_checks": "100% of qualifiers before bracket pairings reveal"
+            }
         }
     }
 }

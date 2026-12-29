@@ -45,11 +45,12 @@ Use this quick-reference sheet when writing scripts so your Timeline numbers, D1
 
 Reference URL: `https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/` (and `/data/enrich-gameplay/`)
 
-- **Free Printable 2D Scenario Maps (A4 & Letter PDF):** *Operation Gravedigger*, *Operation Lockdown*, *Azure Fang*, and *Sleeping Leviathan*.
+- **Free Printable 2D Scenario Maps (A4 & Letter PDF):** *Operation Shattered Vortex* (`OP01`), *Operation Gravedigger* (`DX01`), *Operation Lockdown* (`DX01`), *Azure Fang* (`ST01`), and *Sleeping Leviathan* (`ST01`).
 - **Free Printable 2D Token Sheets (A4):** `ST01` and `DX01` backup token sheets.
 - **Free Official 3D-Printable Terrain (STL):** Official **Rock Terrain STL** files for FDM 3D printers (personal use, ages 15+, IP retained by Bandai Spirits).
-- **Official Rules & Beginner Docs:**
-  - *Official Core Rulebook (Ver. 1.1)* + Nov 27, 2026 **DX01 New Rules** (adds **Carrier** mechanics and **Impassable Terrain**, also used in *Operation Lockdown* & *Operation Gravedigger*).
+- **Official Rules & Organized Play Docs:**
+  - *Official Core Rulebook (Ver. 1.3, updated Dec 11, 2026)* + Nov 27, 2026 **DX01 New Rules** (adds **Carrier** mechanics and **Impassable Terrain**, also used in *Operation Lockdown* & *Operation Gravedigger*).
+  - *Organised Play Reference Guide (OPRG L1–L3, v1.0.1)*, *Challenger Cup Tournament Format & Detailed Event Guide (v1.1)*, *Friendly Cup Format (v1.0)*, and *Hobby Award & Best Painted Force Standards (v1.0)*.
   - **Learn to Play Events (Level 1):** Free local-store intro demos using pre-assembled demo kits + participation promo *Wing Gundam Zero (EW)* Limited Design Ver. card (`ST01-U02` / `ST1-U002`).
 - **Official Card Errata Notices (No Physical Replacements Issued — Great PSA Reel Material!):**
   - `ST01-U05` **Gundam Epyon (EW):** Signature Tag & Weapon 1 Range text corrections.
@@ -80,3 +81,18 @@ Reference URL: `https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/
 1. **Aggro Tempo Core:** `Gundam Vidar` + `Char's Zaku II` + Elite Mobile Suit filler (high action efficiency, upgrade removal, Fracture + Burst Saber execution).
 2. **Witch from Mercury Slingshot (`ST01` + `EX02`):** `Gundam Aerial` + `Darilbalde` + `Char's Zaku II` (Aerial manipulates energy/positioning to deliver Darilbalde into instant-kill range).
 3. **One Year War Hazard Zoning (`ST01` + `DX01`):** `Zeong` + `Mine Layer Zaku` + `Char's Zaku II` (ranged zone denial + knockbacks into mines).
+
+---
+
+## 5. Competitive Play Quick Reference (`Challenger Cup` — Level 3)
+
+> Full official rules, scenario breakdowns, box-buy-in math, 30-point paint rubric, and Reel idea bank: **[`database/CHALLENGER_CUP_COMPETITIVE_RULES.md`](database/CHALLENGER_CUP_COMPETITIVE_RULES.md)**
+
+- **Vol. 1 Window & Registration:** **Feb 27 – Mar 31, 2027** (BTG lottery opens **Jan 8, 2027**; `4–32` players; check-in closes **30 min before Round 1**).
+- **3-Squad Roster (`12 MS + 36 Unique Tactics`):** Register **3 Squads of `4 MS + 12 Tactics` each** in BTG and pre-assign one to Swiss R1 / R2 / R3 (and later Top 8 / Top 4 / Final). **Zero duplicate Mobile Suits or Tactics Cards across Squads** (same-named `Mass Produced` MS may appear in max **1** of the 3 Squads).
+- **Pre-Match `4/12 → 3/9` Cut (`5 min`):** Lists are **Open Information**. Before each match, secretly cut to **`3 MS + 9 Tactics`** that are **100% legal standalone** (cannot use the benched 4th unit to satisfy Signature/Faction tags), reveal simultaneously, verify, and shuffle.
+- **Tournament Structure:** **3 Fixed Swiss Bo1 rounds** (`Win 3 / Draw 1 / Loss 0`; tiebreakers: `MP -> OMW% -> OOMW%`) + Top Cut (`4–8`: None · `9–16`: Top 2 · `17–24`: Top 4 · `25–32`: Top 8; Top Cut ties go to the **second-turn player**).
+- **Mandatory Chess Clock (`30:00` per player / `60 min` game):** Clock runs even when the non-active player pauses to think about Responses. Hitting **`0:00`** removes **all Timeline Tokens from the track** (no voluntary actions allowed; not an automatic loss if still ahead on VP). **`5:00` late to table = Match Loss**.
+- **Vol. 1 Scenarios (3 Maps):** Swiss randomized across tables; Top Cut fixed: **Top 8** `ST01` *Operation Sleeping Leviathan* -> **Top 4** `DX01` *Operation Lockdown* (9 Impassable Terrain) -> **Final** `OP01` *Operation Shattered Vortex* (Instant Objective Flips, 4 Singularity Pulses, Data Cores up to `+10 VP`).
+- **L3 Component Rules & Prizes:** **Opaque sleeves + spares mandatory**; **no proxies / no private notes / no IDs**; painting optional to play (`≤20%` 3rd-party bits on conversions); **7-day release grace period** for L3 legality. **Vol. 1 Prizes:** Participation = `DX02-T28 Grapple` promo; Top 4 / Best Painted (30-pt rubric across all 12 self-painted MS) / Friendly Cup Winner = **Red D10**; Champion = **Acrylic Trophy Base**.
+
