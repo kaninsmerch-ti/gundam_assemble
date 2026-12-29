@@ -5988,6 +5988,58 @@
                 "swiss_random_list_checks_min": "10% of field rounded up (min 4 players)",
                 "top_cut_list_checks": "100% of qualifiers before bracket pairings reveal"
             }
+        },
+        "strategy_and_deckbuilding_doc": "database/COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md",
+        "squad_and_deck_math_verified": {
+            "core_rulebook_version": "1.3 (2026-12-11)",
+            "no_squad_vp_cap": true,
+            "vp_meaning": "Bounty scored by opponent when defeating your Mobile Suit (not a squad point limit).",
+            "released_3v3_mobile_suits_count": 25,
+            "standard_legal_tactics_cards_count": 75,
+            "operation_star_one_exclusive_tactics_count": 6,
+            "tactics_tag_breakdown": {
+                "generic_no_tag": 24,
+                "faction_white_tag": 26,
+                "faction_white_tag_splashable_any_ally": 15,
+                "signature_black_tag": 25
+            },
+            "finite_9_card_deck_draw_probabilities": {
+                "opening_hand_3_of_9": {
+                    "1_of": 0.333,
+                    "2_of_role": 0.583,
+                    "3_of_role": 0.762,
+                    "both_of_2_card_combo": 0.083
+                },
+                "natural_2_phase_6_of_9": {
+                    "1_of": 0.667,
+                    "2_of_role": 0.917,
+                    "3_of_role": 0.988,
+                    "both_of_2_card_combo": 0.417
+                },
+                "with_1_extra_draw_7_of_9": {
+                    "1_of": 0.778,
+                    "2_of_role": 0.972,
+                    "3_of_role": 1.0,
+                    "both_of_2_card_combo": 0.583
+                },
+                "with_2_extra_draws_8_of_9": {
+                    "1_of": 0.889,
+                    "2_of_role": 1.0,
+                    "3_of_role": 1.0,
+                    "both_of_2_card_combo": 0.778
+                }
+            },
+            "challenger_cup_solo_tag_cut_rule": "In a 4-MS / 12-Tactics pool, if only 1 unit carries a required Signature or Faction tag, include at most 3 cards requiring that tag if you want the option to bench that unit during the 12->9 pre-match cut.",
+            "dual_white_tag_unlockers": [
+                "EX01-U01 Unicorn Gundam (Earth Federation + Londo Bell = 14 cards)",
+                "EX01-U03 Delta Plus (Earth Federation + Londo Bell = 14 cards)"
+            ],
+            "tagless_units_as_of_dx01": [
+                "ST01-U02 Wing Gundam Zero (EW)",
+                "ST01-U03 Gundam Barbatos Lupus Rex",
+                "ST01-U05 Gundam Epyon (EW)",
+                "ST01-U06 Gundam Vidar"
+            ]
         }
     }
 }

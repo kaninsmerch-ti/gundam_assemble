@@ -245,13 +245,15 @@ Because `Starter Set 01 [ST01]` alone only has **6 MS + 18 Tactics**, a single S
 | **`PA01`** Paint Pack 01 | **3** | **9** | ~\$50 | Adds `Gundam [EMS]` (S-Tier tank) + `Guncannon`/`Guntank` |
 | **`EX01`** Expansion 01 (*Unicorn*) | **3** | **9** | ~\$40 | Adds `Unicorn` + `Delta Plus` + `Torohachi` |
 | **`EX02`** Expansion 02 (*WFM*) | **3** | **9** | ~\$40 | Adds `Aerial` + `Pharact` + `Darilbalde` (complete RWS core) |
-| **`DX01`** Deluxe Set 01 (*OYW*) | **10** *(+2 Carriers, +Zeong Head)* | **36** | ~\$100 | Instant 36 Tactics + *Operation Lockdown* map/Impassable Terrain! |
+| **`DX01`** Deluxe Set 01 (*OYW*) | **10** *(+2 Carriers, +Zeong Head)* | **30** *(+6 Star One-only)* | ~\$100 | Instant 30 standard Tactics + *Operation Lockdown* map/Impassable Terrain! |
 | **`EX03–05`** *(Jan–Feb 2027)* | 2–3 each | ~9 each | ~\$40 each | Legal if released ≥7 days before your store's Vol. 1 event |
 
 **3 Best Legal Entry Paths (As of Dec 2026):**
 1. **Strict Minimum Budget Path (`ST01` + `EX01` + `EX02` ≈ \$115):** Exactly **12 MS + 36 Tactics**. Zero flex room — every single card and mini you own must be registered!
-2. **Best Value / Highest Flexibility Path (`ST01` + `DX01` ≈ \$135):** **16 standalone MS + 54 Tactics** (+ *Operation Lockdown* official map & Impassable Terrain tokens!). Only ~\$20 more than Path 1 for 18 spare Tactics cards and 4 spare units!
+2. **Best Value / Highest Flexibility Path (`ST01` + `DX01` ≈ \$135):** **16 standalone MS + 48 standard-legal Tactics** *(plus 6 Star One-only Tactics & *Operation Lockdown* official map/Impassable Terrain tokens!)*. Only ~\$20 more than Path 1 for 12 spare standard Tactics cards and 4 spare units!
 3. **Competitive Meta Tryhard Path (`ST01` + `EX01` + `EX02` + `PA01` or `DX01`):** Unlocks `Gundam [EMS]` + `Witch from Mercury` + `Londo Bell` + `Zeong` hazard core so you can run **3 legitimately top-tier squads** without weak filler.
+
+> **Full Competitive Playbook (All 25 Units, 36-Card Zero-Overlap Blueprint, 15 Splashable White-Tag Cards, 6-of-9 Draw Math & Map Strategies):** See **[`COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md`](COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md)**.
 
 ### 8.2 Strategic Meta Shifts Created by Challenger Cup Rules
 1. **"Anti-Spam" Power Distribution:** In single-squad formats, everyone spams the exact same top 3 S-Tier units (`Vidar` + `Char's Zaku II` + `Gundam [EMS]`/`Unicorn`). Challenger Cup forces a strategic macro choice:

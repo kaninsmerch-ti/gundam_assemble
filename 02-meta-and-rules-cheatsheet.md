@@ -86,8 +86,11 @@ Reference URL: `https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/
 
 ## 5. Competitive Play Quick Reference (`Challenger Cup` — Level 3)
 
-> Full official rules, scenario breakdowns, box-buy-in math, 30-point paint rubric, and Reel idea bank: **[`database/CHALLENGER_CUP_COMPETITIVE_RULES.md`](database/CHALLENGER_CUP_COMPETITIVE_RULES.md)**
+> Full official rules & tournament procedures: **[`database/CHALLENGER_CUP_COMPETITIVE_RULES.md`](database/CHALLENGER_CUP_COMPETITIVE_RULES.md)**
+> Full team composition, Tactics deck math (`6-of-9`, 15 Splashable White-Tag cards, D10 card value) & strategy playbook: **[`database/COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md`](database/COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md)**
 
+- **No Hard VP Cap (Core Rulebook v1.3 p.41):** Squad building has **zero VP point cap** — VP is purely the bounty your opponent scores when destroying your Mobile Suit (creating a risk-reward balance between `9–10 VP` carries vs `5–7 VP` `Underdog Strike` / `Grunt's Guard` tempo squads).
+- **White-Tag vs Black-Tag Deck Rule:** **15 of 26 Faction (White-Tag) cards are Splashable** onto ANY ally once 1 unit with that trait is in your squad (`Formative Strength`, `Sayla's Encouragement`, `Formation Defense`, `BIT Shield`, `Linked Strike`, `Colony Suppression`, `Zeon Fortification`, etc.). **6-of-9 Finite Deck Math:** 1-of key card = `66.7%` natural draw; 2-of-role = `91.7%`; 2-card combo = `41.7%`.
 - **Vol. 1 Window & Registration:** **Feb 27 – Mar 31, 2027** (BTG lottery opens **Jan 8, 2027**; `4–32` players; check-in closes **30 min before Round 1**).
 - **3-Squad Roster (`12 MS + 36 Unique Tactics`):** Register **3 Squads of `4 MS + 12 Tactics` each** in BTG and pre-assign one to Swiss R1 / R2 / R3 (and later Top 8 / Top 4 / Final). **Zero duplicate Mobile Suits or Tactics Cards across Squads** (same-named `Mass Produced` MS may appear in max **1** of the 3 Squads).
 - **Pre-Match `4/12 → 3/9` Cut (`5 min`):** Lists are **Open Information**. Before each match, secretly cut to **`3 MS + 9 Tactics`** that are **100% legal standalone** (cannot use the benched 4th unit to satisfy Signature/Faction tags), reveal simultaneously, verify, and shuffle.
