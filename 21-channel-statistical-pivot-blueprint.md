@@ -15,27 +15,28 @@
 
 ### Copy-Paste YouTube Channel Bio (`About / Description`)
 ```text
-วิเคราะห์ Gundam Assemble & Tabletop Wargame ด้วยสถิติ ความน่าจะเป็น (D10 Math) และ Python Monte Carlo Simulation (n = 100,000 รอบ) — พิสูจน์เมต้าด้วยตัวเลขจริง ไม่เดา ไม่ไบแอส
+ห้องแล็บกลยุทธ์และสถิติ Gundam Assemble (ภาษาไทย) — วิเคราะห์การจัดทีม (Team Comp), การเลือกการ์ด Tactics, แผนการเล่นรายแมพ, กติกาแข่ง Challenger Cup และคำนวณโอกาส D10 ด้วย Python Simulation (n = 100,000 รอบ)
 
-สิ่งที่คุณจะเจอในช่องนี้:
-• เทียบดาเมจเฉลี่ยต่อเทิร์น (ED/TL) และกราฟ P(Kill) แบบยุติธรรม
-• ผ่ากล่อง & จัดทีม 25 VP ด้วยคณิตศาสตร์จริง (Combinatorics)
-• บทวิเคราะห์ Tier แบบตรงไปตรงมา (กล้าให้ B-TIER เมื่อเลขไม่ถึง!)
+สิ่งที่คุณจะได้จากช่องนี้:
+• จัดทีม 3 ตัว & เด็ค 9 การ์ด (และ 3 ทีม 12 หุ่น 36 การ์ดไม่ซ้ำสำหรับ Challenger Cup)
+• เจาะลึกกลยุทธ์ 5 แผนที่จริง + สูตรเลือกหุ่น/ตัด Sideboard 4→3 ก่อนลงโต๊ะ
+• เทียบดาเมจเฉลี่ย (ED/TL), ความคุ้มค่า HP/VP และ P(Kill) ด้วยเลขจริง ไม่เดา ไม่ไบแอส
 
-อัปโหลด Shorts 35–48 วิ (สรุปไว + กราฟจริง) และคลิปยาว 16:9 เจาะลึกทั้งกล่อง
-ติดต่อ / ร่วมถกข้อมูล: คอมเมนต์ใต้คลิปได้เลยครับ
+อัปโหลด Shorts 32–45 วิ (5 คลิป/สัปดาห์) และคลิปยาว 16:9 เจาะลึกเมต้าทุก 2 สัปดาห์
+พูดคุย / ขอให้คำนวณคอมโบหรือแมตช์อัปไหน คอมเมนต์ใต้คลิปได้เลยครับ!
 ```
 
 ### Channel Keywords (ใส่ใน YouTube Studio → Settings → Channel)
 ```text
-Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Assemble ไทย, สถิติบอร์ดเกม, Tabletop Math, Wargame Probability, Monte Carlo Simulation, Gundam Assemble Meta, D10 Math, ST01 Gundam Assemble, จัดทีม 25 VP, รีวิวยูนิตกันดั้ม, Gunpla Tabletop
+Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Assemble ไทย, Gundam Assemble Challenger Cup, จัดทีม Gundam Assemble, การ์ด Tactics Gundam Assemble, กลยุทธ์แมพ Gundam Assemble, สถิติบอร์ดเกม, Tabletop Math, Wargame Probability, D10 Math, Gundam Assemble Meta, บอร์ดเกมกันดั้ม, Gunpla Tabletop
 ```
 
 ### โครงสร้าง Playlists & Shorts-to-Long-Form Funnel
-1. **`ST01 Math Lab — ผ่ากล่อง Starter Set 01`** *(รวม Shorts ทุกตัวใน ST01 + Long-Form #1)*
-2. **`D10 Probability Myths — จริงหรือหลอก?`** *(รวมคลิป Myth → Math → Verdict เช่น Zero System, Handguns vs Burst Saber)*
-3. **`25 VP Optimal Squads — จัดทีมด้วย Python`** *(คลิปยาว + สรุปคอมโบ)*
-4. **กฎ Funnel (`Related Video`):** ทันทีที่ปล่อย **Long-Form #1 (`16:9`, 7–9 นาที)** เพื่อเปิดแท็บ `Videos` ให้ตั้งค่า **Related Video** ของ Shorts ทุกคลิปใน `ST01` ชี้กลับมาที่คลิปยาวนั้น พร้อมอัปเกรดเวลา Shorts จาก `1:29–1:44` เป็น **`35–48 วินาที`** เพื่อดัน Completion Rate!
+1. **`Challenger Cup Prep — เตรียมลงแข่งจริง`** *(กติกา 12 หุ่น 36 การ์ด, นาฬิกาหมากรุก 30 นาที, สูตรตัด Sideboard `4→3`)*
+2. **`Team Comp & Tactics Deck Lab`** *(จัดทีมเมต้า, 15 การ์ดแท็กขาวข้ามสังกัด, กฎเด็ค `6-of-9`, Mythbuster ไม่มีลิมิต VP)*
+3. **`Map Strategy Guide — เจาะลึก 5 แผนที่แข่งจริง`** *(Sleeping Leviathan, Lockdown, Shattered Vortex, Azure Fang, Gravedigger)*
+4. **`D10 Math Showdown — สถิติ 100,000 รอบ`** *(เทียบการ์ด & คอมโบด้วย Python เช่น `Interference` vs `Quick Block`, `Epic Shot`, `Zero System`)*
+5. **กฎ Funnel (`Related Video`):** ทันทีที่ปล่อย **Long-Form #1 (`16:9`, 8–12 นาที)** เพื่อเปิดแท็บ `Videos` ให้ตั้งค่า **Related Video** ของ Shorts ทุกคลิปชี้กลับมาที่คลิปยาวนั้น พร้อมอัปเกรดเวลา Shorts จาก `1:29–1:44` เป็น **`32–45 วินาที`** เพื่อดัน Completion Rate!
 
 ---
 
@@ -47,7 +48,7 @@ Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Ass
 | **`ED/TL`** | `ED ÷ Timeline Cost` | เทียบอาวุธ `TL 2 / TL 3 / TL 4` แบบแฟร์ที่สุด |
 | **`ED vs 1-Shield`** | ดาเมจเฉลี่ยเมื่ออีกฝั่งมี Shield ลด `1` ต่อการโจมตี (ต่ำสุด `0`) | เผยจุดตายของอาวุธตีหลายฮิต (เช่น `Vidar Handguns`!) |
 | **`P(Kill 12 / 15 HP)`** | ความน่าจะเป็น One-Shot ศัตรู `12 HP` หรือ `15 HP` จาก Simulation `100,000` รอบ | ตัวเลขเข้าใจง่าย เห็นปุ๊บเถียง/เซฟปั๊บ |
-| **`HP/VP`** | `HP ÷ VP` | วัดความคุ้มค่าความอึดต่อแต้มทีม `25 VP` |
+| **`HP/VP`** | `HP ÷ VP` *(ยิ่งสูง = ยิ่งอึดเมื่อเทียบกับแต้มค่าหัว VP ที่คู่แข่งจะได้ตอนเราตาย)* | วัดความคุ้มค่าความเสี่ยงค่าหัว (Bounty Durability) เพราะเกมนี้ไม่มีลิมิต VP ตอนจัดทีม! |
 | **`CV` (Volatility)** | `SD ÷ ED` (ยิ่งต่ำยิ่งเสถียร ยิ่งสูงยิ่งวัดดวง) | แยกตัว "สายชัวร์" กับตัว "สายพนันคริ" |
 
 ---
@@ -76,7 +77,7 @@ Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Ass
 • Bazooka + Checkmate (2+ Hit): ED 7.88 | CV 0.15 (นิ่งขึ้นมาก!)
 • + Char Kick (+1 auto dmg): ED 8.88 | ED/TL 2.22
 
-คำถามชวนถก: ถ้าต้องเลือกระหว่าง Char (7 VP) กับ Vidar (7 VP) ในทีม 25 VP คุณล็อกใครลงก่อน? 👇
+คำถามชวนถก: ถ้าต้องเลือกระหว่าง Char (7 VP) กับ Vidar (7 VP) เป็นตัวหลักคุมค่าหัวต่ำ คุณล็อกใครลงก่อน? 👇
 ```
 
 ### คลิปเดิม #2: Gundam Vidar (`jjRPz3e4wb0` · ปัจจุบัน `118 views` / `1 like` / `1:29`)
@@ -100,20 +101,21 @@ Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Ass
 • Burst Saber (8d, TL 4): ED 7.27 | ED/TL 1.82 | vs 1-Shield: 6.27 | CV 0.22
 • + AV Type-E (9d, TL 4): ED 8.03 | ED/TL 2.01
 
-📌 คลิปถัดไปจะเอา RX-78-2 (ST01) และ Wing Zero EW มาผ่ากราฟเต็มๆ กดติดตามรอเลยครับ!
+📌 คลิปถัดไปจะเจาะลึกกติกาแข่ง Challenger Cup + กลยุทธ์เลือกการ์ด Tactics กดติดตามรอเลยครับ!
 ```
 
 ---
 
 ## 4. แผน 5 คลิปแรกหลัง Pivot (4 Shorts `38–45s` + 1 Long-Form `16:9` เปิดแท็บ `Videos`)
+*(อัปเดตล่าสุด 29 ธ.ค. 2026: สำหรับแผนเต็ม 60 วันสู่ 1,000+ ผู้ติดตามที่ผสาน Competitive Team Comp / Tactics / Map Strategy ดูที่ [`22-goal-1000-subs-growth-blueprint.md`](22-goal-1000-subs-growth-blueprint.md) และ [`23-first-10-breakthrough-shorts-scripts.md`](23-first-10-breakthrough-shorts-scripts.md))*
 
 | # | รูปแบบ & ความยาว | Stat Hook (`Myth → Math → Verdict`) | ตัวเลขจริงจาก Engine | กราฟพร้อมใช้ |
 | :-: | :--- | :--- | :--- | :--- |
-| **1** | **Short · `85.28s` (`1.05×`)** (`EP 07` Pilot — **FINAL READY**) | *"คอมโบ Epic Shot ของ RX-78-2 จะมีโอกาส One-Shot Char's Zaku II HP 12 ได้กี่ %?!"* | `0/1 เพื่อน = 0%` · `2 เพื่อน 11d = 11.0%` · `11d + Fracture = 75.2% (54.4% vs 1-Shield)` | [FINAL MP4](file:///c:/Time/Project/Gundam%20Assemble/canva/Gundam%20Assemble/EP07/EP07-Gundam-Assemble-FINAL.mp4) · [s01](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s01-vs-intro-9x16.png), [s02](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s02-range3-diagram-9x16.png), [s03](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s03-epic-shot-allies-9x16.png), [s04](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s04-upgrade-vs-fracture-9x16.png), [s05](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s05-verdict-summary-9x16.png) · Skill: [gundam-stat-showdown-analysis](file:///c:/Time/Project/Gundam%20Assemble/.agents/skills/gundam-stat-showdown-analysis/SKILL.md) |
+| **1** | **Short · `85.28s` (`1.05×`)** (`EP 07` Pilot — **FINAL READY** · แนะนำตัดฉบับ `42s` เพิ่มด้วย) | *"คอมโบ Epic Shot ของ RX-78-2 จะมีโอกาส One-Shot Char's Zaku II HP 12 ได้กี่ %?!"* | `0/1 เพื่อน = 0%` · `2 เพื่อน 11d = 11.0%` · `11d + Fracture = 75.2% (54.4% vs 1-Shield)` | [FINAL MP4](file:///c:/Time/Project/Gundam%20Assemble/canva/Gundam%20Assemble/EP07/EP07-Gundam-Assemble-FINAL.mp4) · [s01](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s01-vs-intro-9x16.png), [s02](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s02-range3-diagram-9x16.png), [s03](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s03-epic-shot-allies-9x16.png), [s04](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s04-upgrade-vs-fracture-9x16.png), [s05](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/ep07-s05-verdict-summary-9x16.png) · Skill: [gundam-stat-showdown-analysis](file:///c:/Time/Project/Gundam%20Assemble/.agents/skills/gundam-stat-showdown-analysis/SKILL.md) |
 | **2** | **Short · `~40s`** | *"Zero System คริ 7–10 แรงขึ้นจริงกี่ %?! เทียบ Twin Buster Rifle 20% vs 40% Crit (100,000 รอบ)"* | `6d` control `9+` = `5.39 ED` → `7+` = `6.55 ED (+21.5%)` · `12d` = `12.08 ED / 66.4% Kill 12 HP` | *(เจนจาก `gundam_stats_engine.py`)* |
 | **3** | **Short · `~40s`** | *"Handguns 3d×2 vs Burst Saber 8d: ทำไมโล่ 1 ใบทำให้ปืนคู่ Vidar ดาเมจหาย 46%?!"* | `4.14 → 2.22 DMG (-46.4%)` vs `Burst Saber 7.27 → 6.27` | [st01-vidar-16x9](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/st01-vidar-handguns-vs-saber-16x9.png) |
-| **4** | **Short · `~45s`** | *"จัดอันดับ 12 ทีม ST01 (≤ 25 VP) ด้วย Python: ทีมไหน `Sum ED/TL` สูงสุดแบบไม่ใช้ความรู้สึก?"* | `#1: RX-78-2 + Epyon + Vidar = 24 VP (Sum ED/TL 5.60, HP 43)` | [st01-master-scatter-16x9](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/st01-master-scatter-16x9.png) |
-| **5** | **Long-Form #1 · `16:9` · `7–9 นาที`** | **ผ่ากล่อง ST01 ด้วย Python Simulation 100,000 รอบ: ตัวไหนเก่งจริง ตัวไหนกับดัก และทีม 25 VP ที่เลขดีที่สุด!** | ใช้ครบทั้ง 6 ตัว + คอมโบหลัก + 12 ทีม `<= 25 VP` + Top Cross-Set (`RX-78-2 + Vidar + Aerial = 5.78`) | เปิดแท็บ `Videos` + ผูก `Related Video` ให้ Shorts #1–4 |
+| **4** | **Short · `~45s`** | *"จัดอันดับ 12 ทีม ST01 (สายคุมค่าหัวต่ำ ≤ 25 VP) ด้วย Python: ทีมไหน `Sum ED/TL` สูงสุดแบบไม่ใช้ความรู้สึก?"* | `#1: RX-78-2 + Epyon + Vidar = 24 VP (Sum ED/TL 5.60, HP 43)` *(หมายเหตุ: กฎจริงไม่มีลิมิต VP แต่คุมค่าหัวต่ำช่วยกันแจกแต้ม!)* | [st01-master-scatter-16x9](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/st01-master-scatter-16x9.png) |
+| **5** | **Long-Form #1 · `16:9` · `7–10 นาที`** | **ผ่ากล่อง ST01 ด้วย Python Simulation 100,000 รอบ: ตัวไหนเก่งจริง ตัวไหนกับดัก และทีมคุมค่าหัวต่ำที่เลขดีที่สุด!** | ใช้ครบทั้ง 6 ตัว + คอมโบหลัก + ทีม ST01 ที่ค่า `ED/TL` & `HP/VP` ดีที่สุด + Top Cross-Set (`RX-78-2 + Vidar + Aerial = 5.78`) | เปิดแท็บ `Videos` + ผูก `Related Video` ให้ Shorts #1–4 |
 
 ### โครงสร้างสคริปต์ Long-Form #1 (`16:9` · `7–9 นาที`)
 1. `0:00–0:45` **Intro & Methodology:** ทำไมไม่ใช้ความรู้สึกตัดสิน Tier — โชว์โค้ด Python `n=100,000`, กฎ D10 `4+ Hit / 9+ Crit`, และผล Sanity Check ตรงสูตรคณิตศาสตร์ `100%`
@@ -122,7 +124,7 @@ Gundam Assemble, กันดั้มแอสเซมเบิล, Gundam Ass
    - `Vidar`: ทำไม `Handguns` โดนโล่หัก `46%` ([st01-vidar-handguns-vs-saber-16x9.png](file:///c:/Time/Project/Gundam%20Assemble/assets/analytics-charts/st01-vidar-handguns-vs-saber-16x9.png))
    - `Wing Zero`: `Zero System` เพิ่มดาเมจ `+21.5%` และ `P(Crit)` `73.6% → 95.2%`
    - `RX-78-2` vs `Epyon`: เลข Base สูสี แต่แพ้ `Utility` + `Exploit Weakness` + `Deactivate ≠ Destroy`
-4. `4:30–6:15` **จัดอันดับทีม ST01 (12 รูปแบบ ≤ 25 VP):** เทียบ `#1` (`RX-78-2 + Epyon + Vidar = 5.60`) vs `#6` (`RX-78-2 + Char + Vidar = 22 VP, Start TL 1.67 เร็วสุด!`)
+4. `4:30–6:15` **จัดอันดับทีม ST01 (สายคุมค่าหัวต่ำ ≤ 25 VP vs ไม่มีลิมิต):** เทียบ `#1` (`RX-78-2 + Epyon + Vidar = 24 VP, 5.60`) vs `#6` (`RX-78-2 + Char + Vidar = 22 VP, Start TL 1.67 เร็วสุด!`)
 5. `6:15–7:30` **Cross-Set Preview (`EX01 / EX02 / DX01`):** ทำไม `RX-78-2 + Vidar + Aerial` ทำลายสถิติ `Sum ED/TL = 5.78` และเกริ่นตอนหน้า!
 
 ---
