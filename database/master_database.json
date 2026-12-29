@@ -6040,6 +6040,7 @@
                 "ST01-U05 Gundam Epyon (EW)",
                 "ST01-U06 Gundam Vidar"
             ]
-        }
+        },
+        "map_strategy_and_unit_picks_doc": "database/MAP_STRATEGY_AND_UNIT_PICK_DECISIONS.md"
     }
 }

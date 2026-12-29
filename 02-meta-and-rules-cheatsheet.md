@@ -88,6 +88,7 @@ Reference URL: `https://global.bandai-hobby.net/en-us/site/gundam-assemble/data/
 
 > Full official rules & tournament procedures: **[`database/CHALLENGER_CUP_COMPETITIVE_RULES.md`](database/CHALLENGER_CUP_COMPETITIVE_RULES.md)**
 > Full team composition, Tactics deck math (`6-of-9`, 15 Splashable White-Tag cards, D10 card value) & strategy playbook: **[`database/COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md`](database/COMPETITIVE_STRATEGY_AND_DECKBUILDING_GUIDE.md)**
+> Map-by-map strategies & Unit Pick / `4→3` Sideboard decision trees (All 5 official 3v3 maps): **[`database/MAP_STRATEGY_AND_UNIT_PICK_DECISIONS.md`](database/MAP_STRATEGY_AND_UNIT_PICK_DECISIONS.md)**
 
 - **No Hard VP Cap (Core Rulebook v1.3 p.41):** Squad building has **zero VP point cap** — VP is purely the bounty your opponent scores when destroying your Mobile Suit (creating a risk-reward balance between `9–10 VP` carries vs `5–7 VP` `Underdog Strike` / `Grunt's Guard` tempo squads).
 - **White-Tag vs Black-Tag Deck Rule:** **15 of 26 Faction (White-Tag) cards are Splashable** onto ANY ally once 1 unit with that trait is in your squad (`Formative Strength`, `Sayla's Encouragement`, `Formation Defense`, `BIT Shield`, `Linked Strike`, `Colony Suppression`, `Zeon Fortification`, etc.). **6-of-9 Finite Deck Math:** 1-of key card = `66.7%` natural draw; 2-of-role = `91.7%`; 2-card combo = `41.7%`.

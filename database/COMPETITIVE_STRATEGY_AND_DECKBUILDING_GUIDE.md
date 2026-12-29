@@ -4,7 +4,7 @@
 > **Card Pool Audited:** All **25 playable 3v3 Mobile Suits** & **75 standard-legal Tactics Cards** across `ST01`, `PA01`, `EX01`, `EX02`, and `DX01` *(plus `EX03`/`EX04` preview impact; excludes 2 Carriers `White Base`/`Musai`, 1 Sub-Unit `Zeong Head`, and 6 `Operation Star One`-only Tactics Cards `DX01-T31`–`T36`)*.
 > **Sources Synthesized:** Official Core Rulebook (`Ver. 1.3`, Dec 11, 2026), Challenger Cup Tournament Format (`v1.0`/`v1.1`), OPRG (`v1.0.1`), `alphaside.tech` ranked competitive meta (Top 20 & 140+ game player reports), Japanese competitive Timeline analysis (`note.com`), and exact Python hypergeometric + D10 math computed against [`database/master_database.json`](master_database.json).
 
-Use this playbook alongside [`CHALLENGER_CUP_COMPETITIVE_RULES.md`](CHALLENGER_CUP_COMPETITIVE_RULES.md) and [`SYNERGY_MATRIX_AND_REEL_IDEAS.md`](SYNERGY_MATRIX_AND_REEL_IDEAS.md) to produce **unique, high-IQ competitive content** for `@tk.tabletop`.
+Use this playbook alongside [`CHALLENGER_CUP_COMPETITIVE_RULES.md`](CHALLENGER_CUP_COMPETITIVE_RULES.md), [`MAP_STRATEGY_AND_UNIT_PICK_DECISIONS.md`](MAP_STRATEGY_AND_UNIT_PICK_DECISIONS.md), and [`SYNERGY_MATRIX_AND_REEL_IDEAS.md`](SYNERGY_MATRIX_AND_REEL_IDEAS.md) to produce **unique, high-IQ competitive content** for `@tk.tabletop`.
 
 ---
 
